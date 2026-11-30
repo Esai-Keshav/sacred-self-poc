@@ -446,6 +446,20 @@ def test_v5_examples_have_no_semicolons_or_dashes():
         assert ";" not in text and "\u2014" not in text, example["thought"]
 
 
+@pytest.mark.parametrize("perspective", ["willingness", "love_joy"])
+def test_prompt_does_not_ask_to_resonate_with_the_difficulty(perspective):
+    prompt = build_system_prompt(perspective)
+    assert "Do not acknowledge, name or restate the difficulty" in prompt
+    for old_rule in (
+        "Briefly acknowledge the experience",
+        "Acknowledge the difficulty in at most",
+        "Name the feeling at most once",
+        "Name the feeling in their own words",
+        "Name the hurt briefly",
+    ):
+        assert old_rule not in prompt, old_rule
+
+
 def test_willingness_prompt_has_willingness_rules():
     prompt = build_system_prompt("willingness")
     for heading in (

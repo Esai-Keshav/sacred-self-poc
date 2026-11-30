@@ -24,13 +24,13 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 120 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view."
+        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing line: three drafts (mirror, reversal, their own image), each stating the teaching through one concrete thing from their message, then the one that passes the swap test and the turn test."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, in exactly two sentences: 8 to 10 words, then 14 to 18 words. Sentence 1 names the person's strength or reframes the moment. Sentence 2 moves them forward with energy and assurance, in active verbs (willing, learn, discover, show up, go again, keep growing). No passive or defensive wording ('deserves', 'protect', 'can be seen'). May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, in exactly two sentences: 8 to 10 words, then 14 to 18 words. Sentence 1 names the person's strength or reframes the moment. Sentence 2 moves them forward with energy, never reassurance, in active verbs (willing, learn, discover, show up, go again, keep growing). No passive or defensive wording ('deserves', 'protect', 'can be seen'). May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
     )
     practise: str = Field(
         description="ONE practice, the only place that names the task. Follow the word range and the Practise rules of your perspective."
@@ -85,6 +85,26 @@ def check_stock_word(text: str) -> None:
         raise ModelRetry("Do not use the word 'sting'. Name this person's hurt in plain words.")
 
 
+# Lines that resonate with the difficulty or reassure against it, instead of shifting perspective.
+REASSURANCE = re.compile(
+    r"not a verdict|any less|does not (define|decide|make you)|is untouched|not a fact about you"
+    r"|cannot be avoided|sounds? (frustrating|hard|discouraging|difficult)"
+    r"|it is (discouraging|frustrating|hard|difficult) when",
+    re.IGNORECASE,
+)
+
+
+def check_reassurance(text: str) -> None:
+    """Willingness only. A crisis card ends expanded with "Your safety comes first." and is skipped."""
+    if "Your safety comes first" in text:
+        return
+    match = REASSURANCE.search(text)
+    if match:
+        raise ModelRetry(
+            f'Remove "{match.group(0)}". Do not resonate with or reassure against the difficulty. Show what this moment opens.'
+        )
+
+
 def check_punctuation(card: Card, perspective: str | None = None) -> None:
     """The hook and practise may each end with one exclamation mark; expanded holds none, or at most one for Willingness. No
     question marks outside expanded, and at most one there."""
@@ -130,6 +150,8 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
             check_practise(output.practise, perspective)
             check_stock_word(f"{output.hook} {output.expanded}")
             check_punctuation(output, perspective)
+            if perspective == "willingness":
+                check_reassurance(f"{output.hook} {output.expanded}")
         return output
 
     return agent

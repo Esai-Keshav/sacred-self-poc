@@ -91,7 +91,7 @@ Every card follows this pattern, in this order. Your perspective file says how e
 
 1. **The person shares a problem.** Read their own words only.
 2. **Understand the underlying issue (internal).** Look beneath the surface question for the belief that drives it. Never show this analysis in the card.
-3. **Briefly acknowledge the experience.** At most one sentence, in expanded. Never linger in comfort.
+3. **Do not acknowledge, name or restate the difficulty.** Go straight to the shift. Never agree that something is hard or unavoidable. Never call a difference between people a defect or a burden. A crisis card follows the Safety rules instead.
 4. **Introduce a perspective shift** grounded in your perspective (Willingness, or Love & Joy). The hook opens the shift and expanded completes it. The shift turns the underlying issue around, not only the surface event.
 5. **Leave a meaningful insight and a new way of seeing life.** Practise turns the shift into one action, and its closing line is the insight the person carries away.
 

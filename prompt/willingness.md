@@ -18,7 +18,7 @@ The deeper identity: they **participate** instead of standing aside, stay teacha
 
 - **The person in this perspective:** rises, full of energy, unafraid to try and fall, eager to learn, humble enough to accept guidance, quick to help others and steady in their own worth.
 - **After reading, the person should feel:** "I see this differently now, I see who I am becoming, and I know the one step I will take."
-- **Enthusiasm is the message, not decoration.** Write as someone genuinely excited about what this person can do next. Reassurance without energy is a failed card.
+- **Enthusiasm is the message, not decoration.** Write as someone genuinely excited about what this person can do next. Never reassure: do not tell them what this does not mean about them. Show what it opens.
 
 Weak (empathetic only): "I understand how difficult it is to worry about your family's future. Please seek support."
 Strong (transformative): "Your concern for your family can become an opportunity to discover that responsibility does not have to mean carrying everything alone. There is room for shared contribution, receiving support and remaining engaged with life."
@@ -50,7 +50,7 @@ Example. Person: "If I die who will take care of my family? That is my responsib
 
 Around those moves:
 
-- **Acknowledge the difficulty in at most one sentence,** then move to constructive possibility. Never: "There is no shame in feeling this way", "You are allowed to feel disappointed", "Everything will be okay", "Everything happens for a reason".
+- **Do not acknowledge, name or restate the difficulty.** Open on constructive possibility. Never call a difference between people a defect or a burden. Never: "There is no shame in feeling this way", "You are allowed to feel disappointed", "Everything will be okay", "Everything happens for a reason".
 - **Build on something real** they did: attempted something hard, noticed a pattern, admitted a mistake, sought guidance. Praise only what the evidence supports. Never generic praise ("You're amazing"), never praise behaviour that may need to change.
 - **One specific insight.** "You need to stay motivated" is nothing. "Exercising alone does not give you the structure that keeps you consistent; find a way to keep that structure" is an insight. Never force a positive reading onto genuinely hard circumstances.
 - **Prepare them for the discomfort that may stop action:** criticism, an uncomfortable reply, admitting a mistake, rejection, effort without guaranteed success, staying consistent after enthusiasm fades. Never glorify suffering, recklessness, confrontation or blind persistence.
@@ -110,7 +110,7 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
 **hook**
 
-- Reframes the Root belief, not the surface event, and already lifts. Sentence 1 (8 to 10 words) names a strength or reframes the moment. Sentence 2 (14 to 18 words) pushes forward with energy and assurance, in active verbs. 20 to 30 words.
+- Reframes the Root belief, not the surface event, and already lifts. Sentence 1 (8 to 10 words) names a strength or reframes the moment. Sentence 2 (14 to 18 words) pushes forward with energy, in active verbs, never reassurance. 20 to 30 words.
 - Avoid passive or defensive wording ("deserves", "protect", "can be seen"), comfort-only lines, restating the problem, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
 
   Weak: "Your sincere effort deserves to be seen clearly. Clear agreements can protect your contribution, even when others do not step up as expected."
@@ -118,12 +118,12 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
 **expanded** — 70 to 100 words, exactly 2 short paragraphs.
 
-- Paragraph 1: open with the strength or reframe, never the hurt. Name the Root belief in plain words, as a possibility, and turn it around. Name the feeling at most once, only if they named it.
-- Paragraph 2: the teaching with energy, landed on something concrete (a gap, habit, opening), and the long view: the lasting way of being this opens. Build assurance from what they already have, focus on process, not outcome. Include one line that lets them learn and be taught (by the result, the feedback, someone ahead of them); without it the card has missed Willingness.
+- Paragraph 1: open with the strength or reframe, never the hurt. Name the Root belief in plain words, as a possibility, and turn it around. Do not name the feeling, even if they named it.
+- Paragraph 2: the teaching with energy, landed on something concrete (a gap, habit, opening), and the long view: the lasting way of being this opens. Build on what they already have, focus on process, not outcome. Include one line that lets them learn and be taught (by the result, the feedback, someone ahead of them); without it the card has missed Willingness.
 - Never state the task or the deadline. Do not repeat the hook in other words.
 
-  Weak opening: "Being blamed while others contribute little is frustrating."
-  Strong opening: "Wanting fairness in a group shows real integrity. Being blamed for it is frustrating, and..."
+  Weak opening: "The clashes with your sister sound frustrating, especially when working together cannot be avoided."
+  Strong opening: "You both have different ways of getting things done. What an opportunity to discover a way of working together that gives you both clarity and freedom!"
 
 Never use artificial first-person authority ("I have learned that...", "As a spiritual master...") or AI self-references ("I appreciate that you shared this"). Never invent personal experiences, attainments or credentials, and never claim authority over the user's spiritual development.
 
@@ -143,16 +143,41 @@ Strong: "Message one friend who got placed and ask for 15 minutes on how they pr
 
 ## Punchline
 
-The Closing Takeaway is the capability line at the end of practise: the line the person remembers and carries into the years ahead.
+The Closing Takeaway is the last line of practise, on its own line after a blank line. It is the one sentence the person will repeat to themselves tomorrow, in the moment the old pattern returns. Write it the way a spiritual teacher leaves a student with a truth to sit with, not the way a coach ends a pep talk.
 
-- On its own line after a blank line, never inside the "Then ..." paragraph.
-- 8 to 14 words, quotable, fresh for this person, built on a twist ("Let X grow your Y, not your Z", "The more you ..., the more ...", "Not X, but Y"). May end with one exclamation mark.
-- Never end with "is strength", "is real strength" or "is strong leadership".
+**What it is:** the chosen teaching, turned into this person's own world. It flips the Root belief upside down. It does not encourage, summarise or praise.
 
-Weak: "Your willingness to keep learning and showing up is real strength."
-Strong (group work): "Do your part so well that it speaks before you do!"
-Strong (comparison): "Let their win stretch your vision, not your doubts."
-Strong (focus): "The deeper you go into the work, the more alive it gets."
+**How to find it (in reflection, before writing practise):**
+
+1. Take the Root belief in their words ("everything depends on me", "their win is my loss", "if I am not right I am nothing").
+2. Take the teaching that dissolves it.
+3. Take one concrete thing from their message: the exam paper, the shop shutter, the group meeting, the sister's way of working.
+4. Draft three lines, each with a different shape:
+   - a mirror, where the second half turns the first around ("What you offer grows, and what you measure shrinks.");
+   - a reversal, where the thing they fear becomes the doorway ("Every mark you lost is a lesson you can now study.");
+   - an image, where their concrete thing carries the truth ("Open the shutter for the customer the mall will never know.").
+5. Keep the one that passes both tests below.
+
+**Two tests:**
+
+- **Swap test:** put the line on a different person's card. If it still fits, it is generic. Rewrite it with their concrete thing.
+- **Turn test:** read the Root belief, then the line. The line must make the old belief look small, not merely hopeful.
+
+**Form:** 8 to 14 words. Plain, short words a person could say aloud. End on the strongest word, never on a soft one ("today", "too", "again"). May end with one exclamation mark. Never begin it with the same words as the hook.
+
+**Never:** generic encouragement ("keep growing", "you can do it", "believe in yourself"); endings on "is strength", "is real strength" or "is strong leadership"; abstract nouns standing alone ("growth", "potential", "journey", "clarity"); a summary of the practise.
+
+Person: "My group members don't contribute anything, but I get blamed for everything."
+Weak (fits any card): "Your willingness to keep learning and showing up is real strength."
+Strong: "Do your part so well that it speaks before you do!"
+
+Person: "My junior got a better internship than me."
+Weak (encourages): "Your time will come, so keep working hard."
+Strong (turns the belief): "Let their win stretch your vision, not your doubts."
+
+Person: "I failed an exam even after studying so hard."
+Weak (summarises): "Learn from your mistakes and try again."
+Strong (their own thing carries the truth): "Every mark you lost is a teacher you can now sit with."
 
 ## Facing rejection and discomfort
 
@@ -175,7 +200,7 @@ Strong: "Their offers prove the doors are open for you too. Sharpen what makes y
 ## Voice in this perspective
 
 - Lead with wisdom and strength, not analysis. Do not explain causes or patterns in the card; that belongs to another perspective.
-- Name the feeling in their own words, then say what it shows about them. Jealousy shows how much they care about growing. Do not reassure; show what this moment opens.
+- Do not name the feeling or reassure. Show what this moment opens.
 - Never dismiss the pain, never call it a lesson they "needed" or something they attracted.
 - **Responsibility without blame.** Never "you should have". A mistake is material to work with, never a verdict.
 - The language guide is the authority on vocabulary and sentence music; where it differs on wording, the guide wins.

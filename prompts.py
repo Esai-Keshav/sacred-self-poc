@@ -369,8 +369,8 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Wanting fairness shows real integrity, and that same integrity can hold the '
-            'whole group together. Blame is not a verdict on you. It is life showing you '
-            'where clarity is missing.\n\nSo let your work be your offering, done fully '
+            'whole group together. Blame shows you exactly where clarity is missing, '
+            'and you can bring it.\n\nSo let your work be your offering, done fully '
             'whether or not others match it. Your part is your own share and an honest '
             'word, not their effort. Release the need to be seen as right. When you stop '
             'carrying the outcome, you meet the group with a steady heart.'
@@ -393,8 +393,8 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'A business can close without your effort being lost. You gave fully, and that '
-            'giving was real. The result was never fully in your hands, and it never '
-            'decides your worth.\n\nSo release this outcome instead of carrying it. Every '
+            'giving was real. The result was never fully in your hands, and its lessons '
+            'are now fully in them.\n\nSo release this outcome instead of carrying it. Every '
             'skill, every hard lesson and the courage to begin are still with you. Life is '
             'teaching you to give your whole heart and hold the result lightly. Be willing '
             'to begin again from that freedom, and see what becomes possible.'
@@ -417,14 +417,14 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Effort is yours, and the result is not. You gave this exam your sincere work, '
-            'and that sincerity is untouched by one mark. Now become a curious student of '
+            'and that sincerity can now work for you. So become a curious student of '
             'your own attempt. Was it understanding, memory, time or exam pressure?\n\nEvery '
             'gap you find is life refining you, not rejecting you. The discipline and '
             'knowledge you built are still yours. Be willing to learn from this result with'
             ' humility, and your next attempt grows from a deeper place.'
         ),
         "hook": (
-            'This result is a teacher, not a verdict on you. Your effort built real '
+            'This result is a teacher, so study it closely. Your effort built real '
             'knowledge, so let this exam show you exactly where to grow!'
         ),
         "practise": (
@@ -440,8 +440,8 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Saying yes to their choice is where your freedom begins. Affection cannot be '
-            'earned or won through comparison. Their choice tells you what they feel, not '
-            'what you are worth.\n\nLove that is free to choose is the only love worth '
+            'earned or won through comparison. Their choice tells you what they feel, and '
+            'your own heart is free to choose too.\n\nLove that is free to choose is the only love worth '
             'having, for them and one day for you. You are still someone who can love '
             'deeply, enjoy friends and build a full life. Each thought you release gives '
             'that life back to you.'
@@ -462,16 +462,16 @@ EXAMPLES_V5: list[dict] = [
             "Sometimes I feel I'm just not good enough."
         ),
         "expanded": (
-            'That thought is not a fact about you. It is a measuring habit, and it grows '
-            'loud whenever you compare. Your worth is not set by one skill, one result or '
-            "one person's opinion.\n\nLook at what is already in you, your effort, your "
+            'That thought is a measuring habit, and it grows '
+            'loud whenever you compare. So stop measuring and start using what is already '
+            "in your hands.\n\nLook at what is already in you, your effort, your "
             'experience and your ability to learn. You do not need to be perfect before you'
             ' take part. Life never asked you to be anyone else. Be willing to discover '
             'your own gifts by using them.'
         ),
         "hook": (
-            'Your worth was never something you had to earn. Life gave it before you '
-            'achieved anything, so offer your gifts freely and let them grow.'
+            'Your gifts grow only when you start using them. Life gave them before you '
+            'achieved anything, so offer them freely and watch them grow.'
         ),
         "practise": (
             'Instead of listing what you lack, write down five things you are good at, from'
@@ -487,14 +487,14 @@ EXAMPLES_V5: list[dict] = [
         "expanded": (
             'Choosing to face this now is the beginning of honesty. You feared letting your'
             ' parents down, and hiding the result felt easier. But look closely. Is it '
-            'their reaction you are avoiding?\n\nA mistake is not your character. It is a '
-            'moment life is giving you to set right. Be willing to meet their '
+            'their reaction you are avoiding?\n\nThis mistake is your moment to set things '
+            'right. Be willing to meet their '
             'disappointment, as long as you are safe. Honesty is an offering, and its '
             'result is not yours to control. What is yours is the courage to speak it.'
         ),
         "hook": (
-            'Taking responsibility for a mistake takes real courage. One lie cannot sum you'
-            ' up, and honesty now can begin to make things right.'
+            'Taking responsibility for a mistake takes real courage. Speak the truth now, '
+            'and let your honesty begin to make things right again.'
         ),
         "practise": (
             'Choose a calm moment to tell your parents the truth, if you feel safe doing '
@@ -508,7 +508,7 @@ EXAMPLES_V5: list[dict] = [
             'My junior got a better internship than me. I feel jealous.'
         ),
         "expanded": (
-            'Their win is not a measure of your worth. It is a window into what is possible'
+            'Their win is a window into what is possible'
             " for you too. Each of us has our own way of shining, and another person's "
             'success takes nothing from yours.\n\nSo turn comparison into curiosity. Their '
             'path holds lessons you can learn with humility. Be curious about the openings '
@@ -516,7 +516,7 @@ EXAMPLES_V5: list[dict] = [
             'experiences to offer. Let their success become your teacher, not your measure.'
         ),
         "hook": (
-            'Their success does not make you any less capable. Celebrate their opportunity,'
+            'Their success shows you what is possible for you. Celebrate their opportunity,'
             ' stay excited about yours, and keep growing toward what you want!'
         ),
         "practise": (

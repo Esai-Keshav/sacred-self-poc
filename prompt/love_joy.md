@@ -77,7 +77,7 @@ The hook is one heart-opening realisation that carries warmth or joy, such as se
 
 ## Expanded in this perspective
 
-1. Open with what is good or human in the situation. Name the hurt briefly after that.
+1. Open with what is good or human in the situation. Do not name or restate the hurt, and never write a line that only resonates with it. A difference between people is never a defect or a burden.
 2. Recontextualise: name the core of the issue, and show it in a larger frame where no one is the enemy.
 3. End with joy: name one specific good the person can still enjoy or appreciate today.
 

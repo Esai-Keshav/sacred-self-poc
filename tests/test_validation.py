@@ -12,6 +12,7 @@ from agent import (
     check_hook_length,
     check_practise,
     check_punctuation,
+    check_reassurance,
     check_stock_word,
     word_count,
 )
@@ -78,6 +79,32 @@ def test_stock_word_retries(text):
 @pytest.mark.parametrize("text", ["You keep resisting.", "An interesting day.", "A lasting bond."])
 def test_stock_word_ignores_longer_words(text):
     check_stock_word(text)
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Blame is not a verdict on you.",
+        "Their success does not make you any less capable.",
+        "The clashes sound frustrating, especially when working together cannot be avoided.",
+        "It is discouraging when sickness interrupts the rhythm you have built.",
+    ],
+)
+def test_reassurance_retries(text):
+    with pytest.raises(ModelRetry, match="reassure"):
+        check_reassurance(text)
+
+
+def test_reassurance_allows_reframe_and_crisis_card():
+    check_reassurance("You both have different ways of getting things done. What an opportunity!")
+    check_reassurance("Your worth is not a verdict on providing. Your safety comes first.")
+
+
+def test_v5_examples_have_no_reassurance():
+    from prompts import EXAMPLES_V5
+
+    for example in EXAMPLES_V5:
+        check_reassurance(f"{example['hook']} {example['expanded']}")
 
 
 def test_plain_card_passes_punctuation_check():
