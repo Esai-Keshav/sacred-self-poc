@@ -10,7 +10,6 @@ from agent import (
     Card,
     check_expanded,
     check_hook_length,
-    check_no_gender,
     check_practise,
     check_punctuation,
     check_stock_word,
@@ -20,6 +19,7 @@ from agent import (
 
 def card(**overrides) -> Card:
     fields = {
+        "reflection": "notes",
         "expanded": "A calm body of text.",
         "hook": " ".join(["word"] * config.HOOK_MIN_WORDS),
         "practise": " ".join(["word"] * config.PRACTISE_MIN_WORDS),
@@ -80,21 +80,6 @@ def test_stock_word_ignores_longer_words(text):
     check_stock_word(text)
 
 
-@pytest.mark.parametrize(
-    "text", ["She left you out.", "Tell him today.", "It was her dinner.", "His words hurt."]
-)
-def test_gendered_pronoun_retries(text):
-    with pytest.raises(ModelRetry, match="gender"):
-        check_no_gender(text)
-
-
-@pytest.mark.parametrize(
-    "text", ["Your friend left you out.", "They may not know.", "The other day, here at home."]
-)
-def test_neutral_text_passes_gender_check(text):
-    check_no_gender(text)
-
-
 def test_plain_card_passes_punctuation_check():
     check_punctuation(card())
 
@@ -109,9 +94,13 @@ def test_hook_exclamation_mark_not_at_end_retries(hook):
         check_punctuation(card(hook=hook))
 
 
-def test_exclamation_mark_in_expanded_retries():
+def test_one_exclamation_mark_in_expanded_is_accepted():
+    check_punctuation(card(expanded="What an opportunity! Go on."), "willingness")
+
+
+def test_two_exclamation_marks_in_expanded_retry():
     with pytest.raises(ModelRetry, match="exclamation"):
-        check_punctuation(card(expanded="Wow!"))
+        check_punctuation(card(expanded="Wow! Go!"), "willingness")
 
 
 def test_practise_may_end_with_one_exclamation_mark():
@@ -142,8 +131,8 @@ def test_two_questions_in_expanded_retry():
 @pytest.mark.parametrize(
     ("args", "reason"),
     [
-        ({"expanded": "a", "hook": "b", "practise": "c"}, "The hook is too long."),
-        ({"expanded": "a", "practise": "c"}, "hook: Field required"),
+        ({"reflection": "r", "expanded": "a", "hook": "b", "practise": "c"}, "The hook is too long."),
+        ({"reflection": "r", "expanded": "a", "practise": "c"}, "hook: Field required"),
     ],
 )
 def test_run_prints_retry_reason_when_retries_run_out(monkeypatch, capsys, args, reason):

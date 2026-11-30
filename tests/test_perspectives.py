@@ -6,7 +6,7 @@ import db
 from agent import Card, UserError, get_cards
 from prompts import build_system_prompt
 
-CARD = Card(expanded="a body", hook="a hook", practise="a step")
+CARD = Card(reflection="notes", expanded="a body", hook="a hook", practise="a step")
 
 
 class FakeUsage:
@@ -49,9 +49,11 @@ def test_love_joy_prompt_has_common_rules_and_not_willingness_voice():
     assert "I can see this with more compassion." in prompt
     assert "the reader must reach Love & Joy" in prompt
     assert "experience joy" in prompt
+    assert "Takes no position" in prompt
+    assert "Recontextualises, never attacks" in prompt
     assert "must reach Willingness" not in prompt
     assert "# Willingness bot" not in prompt
-    assert "High-Energy Willingness Voice" not in prompt
+    assert "Spiritual Coaching Willingness Voice" not in prompt
     assert "## Examples" not in prompt
     assert "{HOOK_MIN}" not in prompt
 

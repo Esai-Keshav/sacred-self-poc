@@ -60,6 +60,56 @@ def grade(card: dict, model=None) -> Grade:
     return get_judge(model).run_sync(card_text(card)).output
 
 
+class SpiritualGrade(BaseModel):
+    """The reviewer's 7 dimensions for a Willingness card, each 1-10."""
+
+    perspective_transformation: int = Field(ge=1, le=10, description="Is the resistance dissolved by a new way of seeing, not managed?")
+    spiritual_depth: int = Field(ge=1, le=10, description="Does it rest on a spiritual truth (life as teacher, effort as offering, saying yes to life), not psychological reassurance?")
+    alignment_with_willingness: int = Field(ge=1, le=10, description="Does the person end saying yes, learning and offering, not merely acting?")
+    avoiding_overvalidation: int = Field(ge=1, le=10, description="10 = no feeling named and no complaint repeated")
+    personal_responsibility: int = Field(ge=1, le=10, description="Is their inner response clearly theirs, without blame?")
+    conciseness_and_precision: int = Field(ge=1, le=10, description="Does every sentence add something new?")
+    memorable_conclusion: int = Field(ge=1, le=10, description="Is the final line a quotable spiritual truth, not generic encouragement?")
+    weakest_line: str = Field(description="Exact line from the card that scores lowest")
+    why: str = Field(description="One sentence on the biggest gap")
+
+
+SPIRITUAL_RUBRIC = """You are a senior spiritual coach reviewing a Willingness card. Be strict: 10 is rare, 5 means mostly psychological.
+Psychological comfort, coping tips, emotional acknowledgement, invented timeframes and generic encouragement score low.
+A real shift in how the person sees their situation, grounded in a spiritual truth, with a profound closing line, scores high.
+Quote the weakest line exactly."""
+
+
+def spiritual_grade(card: dict, model=None) -> SpiritualGrade:
+    judge = Agent(model or config.MODEL_NAME, output_type=SpiritualGrade, system_prompt=SPIRITUAL_RUBRIC)
+    return judge.run_sync(card_text(card)).output
+
+
+class LoveGrade(BaseModel):
+    """The LOVE CHARACTERISTICS feedback for a Love & Joy card, each 1-10."""
+
+    unconditional: int = Field(ge=1, le=10, description="Is love offered without conditions on anyone or the outcome?")
+    heart_not_mind: int = Field(ge=1, le=10, description="Does it speak from felt warmth, not analysis or argument?")
+    non_positional: int = Field(ge=1, le=10, description="Does it take no side and cast no one as the villain?")
+    recontextualises: int = Field(ge=1, le=10, description="Is the negative dissolved by a larger frame, not attacked or explained away?")
+    core_and_totality: int = Field(ge=1, le=10, description="Does it name the core of the issue and see it across time and process?")
+    augments_good: int = Field(ge=1, le=10, description="Does it find what is already good and make it bigger (real joy)?")
+    inclusive_expansion: int = Field(ge=1, le=10, description="Does the reader's sense of self widen to include the other?")
+    weakest_line: str = Field(description="Exact line from the card that scores lowest")
+    why: str = Field(description="One sentence on the biggest gap")
+
+
+LOVE_RUBRIC = """You are a senior spiritual coach reviewing a Love & Joy card against the characteristics of unconditional love. Be strict: 10 is rare.
+Taking sides, explaining or arguing, consolation, generic positivity and psychological coping score low.
+Heart-felt warmth that takes no position, re-sees the negative in a larger frame and augments what is good scores high.
+Quote the weakest line exactly."""
+
+
+def love_grade(card: dict, model=None) -> LoveGrade:
+    judge = Agent(model or config.MODEL_NAME, output_type=LoveGrade, system_prompt=LOVE_RUBRIC)
+    return judge.run_sync(card_text(card)).output
+
+
 def main(argv: list[str]) -> None:
     n = int(argv[1]) if len(argv) > 1 else 1
     # The rubric measures energised lift, so it only fits Willingness cards.
@@ -73,7 +123,16 @@ def main(argv: list[str]) -> None:
         print(f"#{card['id']} {g.before} → {g.after} {mark} | hook {g.hook}/5 · expanded {g.expanded}/5 · practise {g.practise}/5")
         print(f'  weakest: "{g.weakest_line}"')
         print(f"  why: {g.why}")
+        s = spiritual_grade(card)
+        scores = s.model_dump(exclude={"weakest_line", "why"})
+        print("  spiritual: " + " · ".join(f"{k.replace('_', ' ')} {v}/10" for k, v in scores.items()))
+        print(f'  spiritual weakest: "{s.weakest_line}" ({s.why})')
     print(f"Lifted {lifted_count}/{len(cards)} cards")
+    for card in [c for c in db.list_cards() if c.get("perspective") == "love_joy"][:n]:
+        s = love_grade(card)
+        scores = s.model_dump(exclude={"weakest_line", "why"})
+        print(f"#{card['id']} love: " + " · ".join(f"{k.replace('_', ' ')} {v}/10" for k, v in scores.items()))
+        print(f'  love weakest: "{s.weakest_line}" ({s.why})')
 
 
 if __name__ == "__main__":

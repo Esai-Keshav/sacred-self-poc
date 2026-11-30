@@ -15,6 +15,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Workflow
 
+[NO TEST CASES]
+
 1. **Graph first.** If `graphify-out/graph.json` exists, run `graphify query "<question>"` before grep or file reads. No graph exists yet.
 2. **Clarify.** Ask the user (AskUserQuestion) when intent, approach, or scope is ambiguous. Do not pick silently.
 3. **Plan before code.** Do not run scripts while planning. Prefer the smallest change that fixes the root cause.

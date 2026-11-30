@@ -50,9 +50,16 @@ SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
 HOOK_MIN_WORDS = 20
 HOOK_MAX_WORDS = 30
 EXPANDED_MIN_WORDS = 70
-EXPANDED_MAX_WORDS = 100
+EXPANDED_MAX_WORDS = 110
 PRACTISE_MIN_WORDS = 70
-PRACTISE_MAX_WORDS = 120
+PRACTISE_MAX_WORDS = 100
+# Per-perspective practise range; perspectives not listed use the two lines above.
+PRACTISE_WORDS = {"willingness": (60, 100)}
+
+
+def practise_words(perspective: str | None = None) -> tuple[int, int]:
+    return PRACTISE_WORDS.get(perspective, (PRACTISE_MIN_WORDS, PRACTISE_MAX_WORDS))
+
 
 # --- History ---
 HISTORY_LIMIT = 50

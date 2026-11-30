@@ -262,279 +262,283 @@ EXAMPLES_V4: list[dict] = [
 EXAMPLES_V5: list[dict] = [
     {
         "thought": (
-            "My daughter never shows passion in solving. She is always stuck with the problem "
-            "and busy blaming. When we want to help she resists. She is 13 years old."
+            'My daughter never shows passion in solving. She is always stuck with the '
+            'problem and busy blaming. When we want to help she resists. She is 13 years '
+            'old.'
         ),
         "expanded": (
-            "You have tried again and again, and it is tiring to watch your daughter stay "
-            "stuck. But do not give up on your daughter yet. At thirteen, every child wants "
-            "to feel capable, and help that is pushed can feel like control.\n\n"
-            "So change your role. Stop being the one who solves, and become the one who "
-            "believes. Your calm trust can do more than any advice. When your daughter feels "
-            "trusted, the will to act grows from inside. You have the patience for this."
+            "Your daughter's resistance is not against you. It is a young person asking "
+            'life to let them find their own strength. Help that is pushed feels like '
+            'control, and control is always resisted.\n\nSo offer a different gift. Not '
+            'answers, but belief. Your calm trust tells your daughter that problems are '
+            'teachers, not threats. Be willing to watch a struggle without rescuing it. '
+            'That is how the will to act grows from inside.'
         ),
         "hook": (
-            "Your daughter needs your belief more than your solutions. Step back with "
-            "confidence, and let your daughter discover the strength to solve problems on "
-            "their own."
+            'Your daughter needs your belief more than your solutions. Step back with '
+            'trust, and let life teach your daughter the strength to solve problems.'
         ),
         "practise": (
-            "The next time your daughter complains about a problem, hold back the urge to "
-            "offer solutions straight away.\n\n"
-            'You can say: "I believe you can handle this. Choose one thing you can do about'
-            ' it today. I am here if you need me."\n\n'
-            "Then give your daughter space to act, without reminding or persuading. Your "
-            "trust is what builds their confidence."
+            'Each time your daughter brings you a problem, hold the intention to believe '
+            'rather than fix. Listen fully, then hand it back.\n\nYou can say: "I believe you'
+            ' can find a way through this. I am right here if you want to think it through '
+            'together."\n\nBelief given freely becomes strength discovered from within.'
         ),
     },
     {
         "thought": (
-            "Whenever I join a workout class, I feel like quitting in a couple of months. "
-            "I tell myself I can do it on my own, but soon I end up doing nothing."
+            'My discipline always gets shaken by my sickness. When I pick up momentum, I '
+            'suddenly fall sick and lose my practice for two weeks. After that it is hard '
+            'to find the rhythm again.'
         ),
         "expanded": (
-            "Joining a class proves you are willing to invest in your health. Then the early "
-            "excitement fades, and working out alone starts to sound easier. But you have "
-            "already noticed that alone, it does not happen. That honest awareness is a "
-            "strength.\n\n"
-            "So stop waiting to feel excited. Feelings come and go, but a promise can hold you "
-            "steady. You do not have to enjoy every session to enjoy what consistency builds. "
-            "Keep your word to yourself and discover how good that feels."
+            'Your body is not breaking your discipline. It is asking for a deeper one. A '
+            'discipline that only survives on good days is still fragile, and these '
+            'interruptions are refining it into something that cannot be shaken.\n\nSo stop '
+            'counting what was lost. What life is teaching you is the art of beginning '
+            'again without judgment. Every return is an offering, made fully, whatever the '
+            'pace. Be willing to meet each new start as part of the practice itself.'
         ),
         "hook": (
-            "Enthusiasm got you started, and commitment can carry you forward. Choose a rhythm "
-            "you can keep, and discover the pride of showing up again and again!"
+            'Life does not interrupt your practice, it is your practice. Let each illness '
+            'deepen your discipline, and return to your path with a willing heart!'
         ),
         "practise": (
-            "Within 3 days, instead of planning to train alone, sign up for one class you "
-            "can attend twice a week for the next 8 weeks. Put every session in your "
-            "calendar like a meeting you cannot miss.\n\n"
-            "On low days, go anyway and give just 20 minutes, without bargaining with "
-            "yourself. Keeping this promise to yourself builds a self-respect no mood can "
-            "shake."
-        ),
-    },
-    {
-        "thought": "I often get distracted while I work. Everything else looks interesting other than my work.",
-        "expanded": (
-            "It is easy for something new to grab your attention, especially when work feels "
-            "repetitive. That does not mean you cannot focus. Interest rarely comes first. It "
-            "grows once you get involved and see things moving.\n\n"
-            "So be willing to give your work your full presence for a short stretch. Every time "
-            "you drift and come back, you are training your focus. You are building the very "
-            "strength you think you lack. The more attention you give your work, the more alive "
-            "it becomes."
-        ),
-        "hook": (
-            "Your mind loves novelty, but it can love progress too. Stay with one task long "
-            "enough, and finishing it becomes your new kind of excitement."
-        ),
-        "practise": (
-            "Today, instead of starting work with your phone nearby, choose one clearly "
-            "defined piece of work, put your phone in another room, then start a 20-minute "
-            "timer.\n\n"
-            "Whenever your mind wanders, bring it back to that piece without scolding "
-            "yourself, and stop only when the timer rings. Get involved, finish strong, and"
-            " enjoy the progress you create."
+            'Each time you recover from illness, begin with the intention to offer your '
+            'practice, not to recover lost ground. Do whatever your body allows that first '
+            'day, and let it be complete as it is. If illness is ongoing, check with a '
+            'doctor first.\n\nWhat interrupts your practice is also part of your practice.'
         ),
     },
     {
         "thought": (
-            "I feel nobody respects my suggestions. I always adjust, even when all know I am "
-            "logically right. I don't feel like adjusting anymore. I feel like dumping my anger on all."
+            'There is too much office politics. I am unable to survive. At the same time I '
+            "should stick around, as I can't afford to lose my job."
         ),
         "expanded": (
-            "Showing up and being passed over, again and again, lets anger build. But pouring "
-            "it out on everyone will not get your idea heard. It will only make the room "
-            "harder.\n\n"
-            "When others do not respect your contribution, that is your moment to respect "
-            "yourself. You do not need to prove you are right. Stay willing to work together "
-            "and open to better ideas, even from others. You can be flexible and still keep "
-            "your dignity. That takes real strength, and you have it."
+            'Behind office politics often lie insecurity, fear and the need for '
+            'recognition. When you see these human struggles rather than enemies, their '
+            'behaviour begins to hold less power over you. You can understand people '
+            'without approving of what they do.\n\nSo let your work become an offering, not a'
+            ' battle for validation. Your part is not to win the game but to stay sincere '
+            'inside it. This place is teaching you to remain whole among others. Be willing'
+            ' to learn that, and it travels with you anywhere.'
         ),
         "hook": (
-            "You keep showing up because you truly care about solutions. The goal is to solve "
-            "the problem, not win the argument, and your dignity stays whole."
+            'You need not become like them to survive among them. Let this environment '
+            'challenge your skills, but never change the deep goodness within you.'
         ),
         "practise": (
-            "Before your next discussion, instead of arguing to be proven right, write down"
-            " the real problem and one workable solution that is fair to everyone.\n\n"
-            "You can say: \"I want us to find the best solution, whoever's idea it is. Here "
-            'is what I think could work. I am open to other ideas too."\n\n'
-            "Then listen fully before replying. Your calm self-respect will carry further "
-            "than anger ever could."
+            'Every morning, enter your workplace with the intention to contribute rather '
+            "than compete. Each time someone's behaviour pulls at you, remember it is their"
+            ' struggle, not your instruction. Avoid gossip, record your contributions and '
+            'quietly build other career options.\n\nLet the environment experience your '
+            'goodness without you absorbing its negativity.'
         ),
     },
     {
-        "thought": "My group members don't contribute anything, but I get blamed for everything.",
+        "thought": (
+            'I feel nobody respects my suggestions. I always adjust, even when all know I '
+            "am logically right. I don't feel like adjusting anymore. I feel like dumping "
+            'my anger on all.'
+        ),
         "expanded": (
-            "Carrying the work and then carrying the blame too is exhausting. But complaining "
-            "later only gives others a reason to brush you off. Strength begins with what you "
-            "are willing to do.\n\n"
-            "So lead with your contribution, not with blame. Say plainly what you will do and "
-            "what you need from them. When both are clear, nobody can twist the story later. "
-            "You cannot control their response, but you can face it with a steady heart."
+            'Being right was never the real goal. Contribution is. When your worth hangs on'
+            ' being agreed with, every unheard idea becomes a battle, and the room becomes '
+            'an enemy.\n\nSo offer your idea fully, then let it go. The result belongs to the'
+            ' group, but your sincerity belongs to you. This is life teaching you to give '
+            'without needing to win. Stay willing to hear better ideas, even from others. '
+            'That freedom is what makes your voice trusted.'
         ),
         "hook": (
-            "Blame cannot stick when your own work is clear. Do your share fully, ask for "
-            "theirs plainly, and stand ready for whatever that honesty brings."
+            'Your ideas are an offering, not a fight to win. Give them freely, release '
+            'whether they are taken, and your dignity stays whole whatever the room '
+            'decides.'
         ),
         "practise": (
-            "Within 2 days, instead of carrying the extra work, call a group meeting before"
-            " the next deadline.\n\n"
-            'You can say: "I want this to work, so I will finish my share on time. For this'
-            " to succeed, I need each of you to finish yours. Let us agree on who does what"
-            ' now."\n\n'
-            "Then write the agreed tasks in the group chat. Starting with your own part "
-            "shows self-respect."
+            'Before each discussion, hold the intention to contribute, not to be proven '
+            'right. Share your idea once, clearly, then listen fully before replying.\n\nYou '
+            'can say: "Here is what I think could work. I am open to other ideas too, '
+            'whoever\'s idea it is."\n\nAn idea offered freely carries more weight than one '
+            'defended fiercely.'
         ),
     },
     {
-        "thought": "My business has failed. I put in so much effort. I don't know what to do now.",
+        "thought": (
+            "My group members don't contribute anything, but I get blamed for everything."
+        ),
         "expanded": (
-            "You feel drained because you poured so much effort into this. Maybe you were one "
-            "attempt short. No one has seen only success. The people we admire most often "
-            "failed the most, and kept going with fire.\n\n"
-            "You still have that fire. The skill, the courage and the hard lessons are all with "
-            "you now. Take a breath, then pump that enthusiasm back in. Go ahead, my friend. "
-            "Keep attempting until you see what is possible."
+            'Wanting fairness shows real integrity, and that same integrity can hold the '
+            'whole group together. Blame is not a verdict on you. It is life showing you '
+            'where clarity is missing.\n\nSo let your work be your offering, done fully '
+            'whether or not others match it. Your part is your own share and an honest '
+            'word, not their effort. Release the need to be seen as right. When you stop '
+            'carrying the outcome, you meet the group with a steady heart.'
         ),
         "hook": (
-            "This failure is not the end of your story. Carry eighty percent of its lessons "
-            "into your next attempt, add something new, and go again!"
+            'Blame cannot stick when your own work is clear. Do your share fully, ask for '
+            'theirs plainly, and stand ready for whatever that honesty brings.'
         ),
         "practise": (
-            "Within 5 days, instead of replaying what went wrong, sit with a notebook, then"
-            " write down the three biggest lessons this business taught you.\n\n"
-            "Then keep that page where you will see it, and read it before you plan "
-            "anything new. Every lesson you carry forward makes whatever you build next "
-            "wiser and stronger. Go again with that fire."
+            'Before the next deadline, call a short group meeting with the intention to '
+            'build, not accuse.\n\nYou can say: "I want this to work, so I will finish my '
+            'part on time. For this to succeed, I need each of you to finish yours. Let us '
+            'agree on each person\'s tasks now."\n\nWhen you give first, you make room for '
+            'others to give.'
         ),
     },
     {
-        "thought": "I failed an exam even after studying so hard.",
+        "thought": (
+            "My business has failed. I put in so much effort. I don't know what to do now."
+        ),
         "expanded": (
-            "Studying hard proves your commitment, and that is already a strength. Now become a "
-            "curious student of your own attempt. Was it understanding, memory, time or exam "
-            "pressure that held you back?\n\n"
-            "Each gap is something you can work on. Look at what this has built in you, the "
-            "discipline and the knowledge. None of that disappears because of one result. You "
-            "have more experience today than yesterday. Carry it forward with enthusiasm, "
-            "because so many possibilities are still waiting."
+            'A business can close without your effort being lost. You gave fully, and that '
+            'giving was real. The result was never fully in your hands, and it never '
+            'decides your worth.\n\nSo release this outcome instead of carrying it. Every '
+            'skill, every hard lesson and the courage to begin are still with you. Life is '
+            'teaching you to give your whole heart and hold the result lightly. Be willing '
+            'to begin again from that freedom, and see what becomes possible.'
         ),
         "hook": (
-            "You did not waste your effort on this exam. You gained knowledge and discipline, "
-            "so learn what went wrong and come back stronger!"
+            'This ending is life clearing the ground for something new. Your effort was '
+            'never wasted, so carry its lessons forward and offer your best to what comes '
+            'next!'
         ),
         "practise": (
-            "Within 24 hours, instead of only feeling the result, go through your paper and"
-            " mark the three questions that cost you the most marks.\n\n"
-            "Then choose one of those gaps and plan exactly how you will practise it this "
-            "week, before anything else. Every gap you face makes you a sharper student. "
-            "Carry that courage into your next attempt."
+            'Instead of replaying what went wrong, sit with a notebook, then write down the'
+            ' three biggest lessons this business taught you. Read them before you plan '
+            'anything new, as gifts rather than regrets.\n\nAn ending honoured fully becomes '
+            'the soil of every new beginning.'
         ),
     },
     {
-        "thought": "My crush likes someone else. I can't stop thinking about it.",
+        "thought": (
+            'I failed an exam even after studying so hard.'
+        ),
         "expanded": (
-            "Your heart had a hope, and now it has turned another way. That hurts. But affection "
-            "cannot be earned through effort or won through comparison. Their choice tells you "
-            "what they feel, not what you are worth.\n\n"
-            "You are still someone who can love deeply, enjoy friends and build a full life. You "
-            "do not need to fight every thought. Just stop giving it the whole day. There is so "
-            "much more of life waiting for you."
+            'Effort is yours, and the result is not. You gave this exam your sincere work, '
+            'and that sincerity is untouched by one mark. Now become a curious student of '
+            'your own attempt. Was it understanding, memory, time or exam pressure?\n\nEvery '
+            'gap you find is life refining you, not rejecting you. The discipline and '
+            'knowledge you built are still yours. Be willing to learn from this result with'
+            ' humility, and your next attempt grows from a deeper place.'
         ),
         "hook": (
-            "Respect their choice, and choose to enjoy your life too. Your feelings are real, "
-            "but a whole beautiful life is still waiting for your attention."
+            'This result is a teacher, not a verdict on you. Your effort built real '
+            'knowledge, so let this exam show you exactly where to grow!'
         ),
         "practise": (
-            "For the next 7 days, instead of letting each thought about your crush run for "
-            "hours, pause the moment it starts.\n\n"
-            'Say to yourself: "I wish them well, and I am choosing my own life." Then bring'
-            " your attention back to what you were doing, without scolding yourself. Each "
-            "time you return, you choose self-respect and a fuller life."
+            'Go through your paper, mark the three questions that cost you the most marks, '
+            'then plan exactly how you will practise each gap. Meet each one as a guide '
+            'rather than a judgment.\n\nEvery mistake studied with humility becomes a step '
+            'toward mastery.'
         ),
     },
     {
-        "thought": "Sometimes I feel I'm just not good enough.",
+        "thought": (
+            "My crush likes someone else. I can't stop thinking about it."
+        ),
         "expanded": (
-            "That thought gets loud when you notice your mistakes or compare yourself with "
-            "someone else. But your worth is not set by one skill, one result or one person's "
-            "opinion.\n\n"
-            "Look at what is already in you, your effort, your experience and your ability to "
-            "learn. You do not need to be perfect before you take part. There is so much room "
-            "for you to join in, improve and enjoy finding out what you are capable of."
+            'Saying yes to their choice is where your freedom begins. Affection cannot be '
+            'earned or won through comparison. Their choice tells you what they feel, not '
+            'what you are worth.\n\nLove that is free to choose is the only love worth '
+            'having, for them and one day for you. You are still someone who can love '
+            'deeply, enjoy friends and build a full life. Each thought you release gives '
+            'that life back to you.'
         ),
         "hook": (
-            "You are not starting from zero at all. You are building on who you already are, "
-            "and there is so much left to discover."
+            'Respect their choice, and choose to enjoy your life too. Your heart is still '
+            'wide open, and a whole beautiful life is waiting for your attention.'
         ),
         "practise": (
-            "Today, instead of listing what you lack, write down five things you are "
-            "already good at, from skills to qualities.\n\n"
-            "Then keep the list where you see it each morning for the next 7 days, and add "
-            "one new strength whenever you notice it. Your strengths are real, and they are"
-            " ready to be used."
+            'Each time a thought about your crush starts to run, pause and say to yourself:'
+            ' "I wish them well, and I am choosing my own life." Then bring your attention '
+            'back to what you were doing, without scolding yourself.\n\nThe heart grows wider'
+            ' each time it lets go with grace.'
         ),
     },
     {
-        "thought": "I lied to my parents about my exam results. Now I feel guilty.",
+        "thought": (
+            "Sometimes I feel I'm just not good enough."
+        ),
         "expanded": (
-            "You feared letting your parents down, and hiding the result felt easier in that "
-            "moment. But look closely. Is it their reaction you are really afraid of facing?\n\n"
-            "Be willing to face their disappointment or anger, as long as you are safe. An "
-            "uncomfortable talk is something you can handle. One mistake is not your whole "
-            "character. Your willingness to tell the truth and set things right is what counts now. "
-            "That takes courage, and you have it."
+            'That thought is not a fact about you. It is a measuring habit, and it grows '
+            'loud whenever you compare. Your worth is not set by one skill, one result or '
+            "one person's opinion.\n\nLook at what is already in you, your effort, your "
+            'experience and your ability to learn. You do not need to be perfect before you'
+            ' take part. Life never asked you to be anyone else. Be willing to discover '
+            'your own gifts by using them.'
         ),
         "hook": (
-            "Taking responsibility for a mistake takes real courage. One lie cannot sum you up, "
-            "and honesty now can begin to make things right."
+            'Your worth was never something you had to earn. Life gave it before you '
+            'achieved anything, so offer your gifts freely and let them grow.'
         ),
         "practise": (
-            "Within 48 hours, instead of carrying the secret, choose a calm moment to tell "
-            "your parents the truth, if you feel safe doing so.\n\n"
-            'You can say: "I was afraid of disappointing you, so I hid my real marks. That '
-            'was not right, and I am sorry."\n\n'
-            "Then listen to their reaction without defending yourself. Owning a mistake is "
-            "the bravest kind of honesty."
+            'Instead of listing what you lack, write down five things you are good at, from'
+            ' skills to qualities. Each morning, read the list, then offer one of those '
+            'gifts to someone that day.\n\nWhat you offer grows, and what you measure '
+            'shrinks.'
         ),
     },
     {
-        "thought": "My junior got a better internship than me. I feel jealous.",
+        "thought": (
+            'I lied to my parents about my exam results. Now I feel guilty.'
+        ),
         "expanded": (
-            "It is natural to feel jealous when someone junior gets the chance you "
-            "wanted. But their win takes nothing from your ability or your potential.\n\n"
-            "Instead of comparing paths, let their success show you what is possible for you "
-            "too. Be curious about the openings around you and eager to explore them. You "
-            "already have your own strengths and experiences to offer. Keep learning, keep "
-            "showing up and stay ready for the chances ahead."
+            'Choosing to face this now is the beginning of honesty. You feared letting your'
+            ' parents down, and hiding the result felt easier. But look closely. Is it '
+            'their reaction you are avoiding?\n\nA mistake is not your character. It is a '
+            'moment life is giving you to set right. Be willing to meet their '
+            'disappointment, as long as you are safe. Honesty is an offering, and its '
+            'result is not yours to control. What is yours is the courage to speak it.'
         ),
         "hook": (
-            "Their success does not make you any less capable. Celebrate their opportunity, stay "
-            "excited about yours, and keep growing toward what you want!"
+            'Taking responsibility for a mistake takes real courage. One lie cannot sum you'
+            ' up, and honesty now can begin to make things right.'
         ),
         "practise": (
-            "Within 3 days, rather than comparing yourself with your junior, ask them how "
-            "they prepared for the internship and which skills helped most.\n\n"
-            "Then practise one of those skills for 20 minutes each day this week. Learning "
-            "from someone else's success takes humility and courage. Let it widen your "
-            "possibilities, not your comparisons."
+            'Choose a calm moment to tell your parents the truth, if you feel safe doing '
+            'so, then listen without defending yourself.\n\nYou can say: "I was afraid of '
+            'disappointing you, so I hid my real marks. That was not right, and I am '
+            'sorry."\n\nThe truth you speak today becomes the trust you rebuild tomorrow.'
+        ),
+    },
+    {
+        "thought": (
+            'My junior got a better internship than me. I feel jealous.'
+        ),
+        "expanded": (
+            'Their win is not a measure of your worth. It is a window into what is possible'
+            " for you too. Each of us has our own way of shining, and another person's "
+            'success takes nothing from yours.\n\nSo turn comparison into curiosity. Their '
+            'path holds lessons you can learn with humility. Be curious about the openings '
+            'around you and eager to explore them. You already have your own strengths and '
+            'experiences to offer. Let their success become your teacher, not your measure.'
+        ),
+        "hook": (
+            'Their success does not make you any less capable. Celebrate their opportunity,'
+            ' stay excited about yours, and keep growing toward what you want!'
+        ),
+        "practise": (
+            'Rather than comparing yourself with your junior, ask them how they prepared '
+            'for the internship and which skills helped most. Then practise one of those '
+            "skills in your very next application.\n\nLet another's success widen your "
+            'possibilities, not your comparisons.'
         ),
     },
 ]
 
 
-def _fill(text: str) -> str:
+def _fill(text: str, perspective: str | None = None) -> str:
     """Put the card length limits from config into the Markdown guide."""
+    practise_min, practise_max = config.practise_words(perspective)
     values = {
         "{HOOK_MIN}": config.HOOK_MIN_WORDS,
         "{HOOK_MAX}": config.HOOK_MAX_WORDS,
         "{EXP_MIN}": config.EXPANDED_MIN_WORDS,
         "{EXP_MAX}": config.EXPANDED_MAX_WORDS,
-        "{PRACTISE_MIN}": config.PRACTISE_MIN_WORDS,
-        "{PRACTISE_MAX}": config.PRACTISE_MAX_WORDS,
+        "{PRACTISE_MIN}": practise_min,
+        "{PRACTISE_MAX}": practise_max,
     }
     for placeholder, value in values.items():
         text = text.replace(placeholder, str(value))
@@ -577,8 +581,8 @@ def today_line(now: datetime) -> str:
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     """Common rules plus the perspective file. The language guide and examples are
     the Willingness voice, so only that perspective gets them."""
-    common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"))
-    parts = [common, _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"))]
+    common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"), perspective)
+    parts = [common, _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)]
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]
     return "\n\n".join(parts)

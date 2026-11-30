@@ -100,18 +100,6 @@ def test_v4_examples_avoid_stock_closers():
             assert phrase not in text, phrase
 
 
-def test_examples_assume_no_gender():
-    pattern = r"\b(he|she|him|her|his|hers|himself|herself)\b"
-    for example in EXAMPLES + EXAMPLES_V4 + EXAMPLES_V5:
-        for name in ("hook", "expanded", "practise"):
-            assert re.search(pattern, example[name], re.IGNORECASE) is None, example[name]
-
-
-def test_common_prompt_forbids_assuming_gender():
-    common = (PROMPT_DIR / "language_common.md").read_text(encoding="utf-8")
-    assert "Never assume gender" in common
-
-
 def test_v4_guide_and_examples_have_no_sting():
     assert re.search(r"\bsting(s|ing)?\b", v4_text()) is None
 
@@ -391,16 +379,12 @@ def test_today_line_formats_date():
 
 
 def test_v5_practise_follows_five_checkpoints():
-    starts = ("within", "today", "by", "before", "for the next", "the next time")
+    low, high = config.practise_words("willingness")
     for example in EXAMPLES_V5:
         practise = example["practise"]
-        assert config.PRACTISE_MIN_WORDS <= word_count(practise) <= config.PRACTISE_MAX_WORDS, practise
-        assert practise.lower().startswith(starts), practise  # context
-        assert re.search(r"\b(instead of|rather than|hold back)\b", practise.lower()), practise  # change
-        paragraphs = practise.split("\n\n")
-        assert 2 <= len(paragraphs) <= 3, practise
-        if len(paragraphs) == 3:
-            assert paragraphs[1].startswith('You can say: "'), practise
+        assert low <= word_count(practise) <= high, practise
+        assert re.search(r"\bwithin \d|\b\d+ (minutes|days|hours)\b", practise.lower()) is None, practise
+        assert 2 <= len(practise.split("\n\n")) <= 3, practise
 
 
 def test_v5_practise_holds_one_action():
@@ -419,8 +403,8 @@ def test_common_prompt_lists_practise_checkpoints_and_conditions():
 
 def test_crisis_practise_meets_length():
     common = (PROMPT_DIR / "language_common.md").read_text(encoding="utf-8")
-    start = common.index('"Today, contact one person')
-    text = common[start : common.index('strong."', start) + len('strong."')]
+    start = common.index('- practise: "Today, contact one person') + len('- practise: ')
+    text = common[start : common.index('to share it."', start) + len('to share it."')]
     assert config.PRACTISE_MIN_WORDS <= word_count(text) <= config.PRACTISE_MAX_WORDS, word_count(text)
 
 
@@ -451,7 +435,7 @@ def test_v5_examples_name_the_task_only_in_practise():
 def test_v5_prompt_renders_v5_examples(monkeypatch):
     monkeypatch.setattr(config, "PROMPT_VERSION", "v5")
     prompt = build_system_prompt()
-    assert "High-Energy Willingness Voice" in prompt
+    assert "Spiritual Coaching Willingness Voice" in prompt
     assert EXAMPLES_V5[0]["hook"] in prompt
     assert EXAMPLES_V4[0]["hook"] not in prompt
 
@@ -467,11 +451,19 @@ def test_willingness_prompt_has_willingness_rules():
     for heading in (
         "## Conviction",
         "## Punchline",
-        "## No repetition",
-        "## Initiative and participation",
         "## Facing rejection and discomfort",
+        "**Outward and first:**",
+        "Use each key word at most once",
+        "See the long view",
+        "Today only",
     ):
         assert heading in prompt
+
+
+def test_common_prompt_asks_for_long_view_and_two_checks():
+    common = (PROMPT_DIR / "language_common.md").read_text(encoding="utf-8")
+    for text in ("## The long view", "reflection", "Check 1, direction", "Check 2, rules"):
+        assert text in common
 
 
 def test_v5_allows_hook_and_punchline_exclamation():

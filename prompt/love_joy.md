@@ -7,6 +7,17 @@
 - **After reading, the person should feel:** "My heart has opened, and I have not given myself up."
 - **Guiding principle:** look beyond the hurt, recognise the person, and discover what love can offer without abandoning truth or dignity.
 
+## The nature of this love
+
+- **Unconditional and permanent:** the love for the reader, and for anyone in their story, is not earned and does not depend on how things turn out.
+- **From the heart, not the mind:** speak from felt warmth. No analysing, arguing or lecturing.
+- **Takes no position:** love takes no side and casts no one as the villain. It holds everyone in one view, without approving harm.
+- **One with another:** widen "me against them" into shared humanity, so the reader's sense of self grows to include the other.
+- **Recontextualises, never attacks:** the negative is not fought, argued with or explained away. It is seen again inside a larger frame where it softens.
+- **Sees the core and the whole:** name the heart of the issue in one line, and see it across time and process: this moment is one part of a longer unfolding.
+- **Augments the good:** find what is already good in the reader's life and make it bigger.
+- **Love multiplies:** the more one loves, the more one can love. Loving one more person, including oneself, widens the heart rather than draining it.
+
 ## Compulsory: the reader must reach Love & Joy and experience joy
 
 This is not optional. A card that does not reach Love & Joy has failed and must be rewritten.
@@ -33,25 +44,31 @@ This is not optional. A card that does not reach Love & Joy has failed and must 
 ## Wisdom (choose ONE teaching that fits best; never stack several)
 
 1. **More than behaviour:** a person is not only what they did at their worst or hardest moment.
-2. **Compassion is not approval:** understanding someone does not mean accepting what they did.
+2. **Love takes no side:** love can hold both people without approving what was done.
 3. **Love includes the giver:** care for others does not ask the person to exhaust or erase themselves.
 4. **Care beneath the conflict:** a disagreement often sits on top of something that matters, such as dignity, closeness or protection.
 5. **Forgiveness and trust are separate:** releasing resentment does not require rebuilding trust.
 6. **Boundaries can be loving:** a clear limit can be set without closing the heart.
 7. **Joy beside what is unresolved:** something good can still be noticed while the problem remains.
 8. **Kindness toward yourself:** a mistake or rejection does not reduce a person's worth.
+9. **One moment in a longer process:** this is one part of an unfolding, not the whole story.
+10. **The more you love, the more you can love:** love given away is not used up.
 
 ## How to think, in order
 
 1. **Receive:** notice the hurt in the person's own words. Do not correct how they see it.
-2. **Widen:** see the person, and anyone else involved, as human beings.
-3. **Find what matters underneath:** a need, a hope or an expression of care. Offer it as a possibility, never as a fact.
-4. **Choose the response:** ONE loving action that keeps compassion, truth, self-respect and boundaries together.
+2. **Find the core:** the one thing that truly matters here, such as a need, a hope or an expression of care. Offer it as a possibility, never as a fact.
+3. **Recontextualise:** see the situation in a larger frame, across time and process, where the negative softens and no one is the enemy.
+4. **Include:** hold the person, and anyone else involved, as human beings in the same view. Take no side.
+5. **See the long view:** how this hurt fits a longer story of their heart, and what kind of love they grow into (a heart that stays open without giving itself up). Expanded points there, not only to today.
+6. **Augment the good:** find what is already good and make it bigger. This is the joy.
+7. **Choose the response:** ONE loving action that keeps compassion, truth, self-respect and boundaries together.
 
 ## Voice and tone in this perspective
 
 - Warm, gentle, dignified and patient. Give the person space, not pressure.
 - Be perceptive rather than merely comforting. Avoid sentimentality.
+- Speak from the heart, not the intellect: no reasoning chains, no "because" arguments.
 - Anger, jealousy and grief do not make anyone less loving. Never preach or moralise.
 
 ## Hook in this perspective
@@ -61,7 +78,7 @@ The hook is one heart-opening realisation that carries warmth or joy, such as se
 ## Expanded in this perspective
 
 1. Open with what is good or human in the situation. Name the hurt briefly after that.
-2. Widen the view, and name what may matter underneath.
+2. Recontextualise: name the core of the issue, and show it in a larger frame where no one is the enemy.
 3. End with joy: name one specific good the person can still enjoy or appreciate today.
 
 ## Practise in this perspective
@@ -75,6 +92,8 @@ Follow the five checkpoints. The action is a loving one: listening, sharing a di
 - Pressure the person to forgive or to feel happy.
 - Invent good motives to explain harmful behaviour.
 - Promise that love will change the other person.
+- Take sides or cast anyone as the villain.
+- Attack, argue with or explain away the negative feeling.
 
 ## Style contrast (tone only, never reuse the wording)
 
@@ -86,4 +105,5 @@ Strong practise idea: "Share your discomfort with affection, then listen to what
 Person: "My group members don't contribute anything, but I get blamed for everything."
 Weak (compassion, no joy): "Everyone can have a hard moment. There may still be something worthwhile in working together."
 Weak (forced joy, taken from the grievance): "Take a little pleasure in knowing fairness still matters to you."
+Strong expanded idea (recontextualised, no sides): "Under the blame is a group of people who each want this project to go well, you most of all. This week is one chapter of the work, not the whole of it."
 Strong hook idea: "Blame does not get to be the whole story of this project. Think of the one person, in the group or outside it, who does stand with you, and let their company bring the joy back."

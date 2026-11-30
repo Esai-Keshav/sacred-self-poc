@@ -22,15 +22,18 @@ logger = logging.getLogger(__name__)
 
 
 class Card(BaseModel):
-    # Filled in this order: the model writes the body first, then the hook that teases it.
+    # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
+    reflection: str = Field(
+        description="Internal thinking, never shown to the person. At most 120 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view."
+    )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Name the feeling in one short clause after that, then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
         description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, in exactly two sentences: 8 to 10 words, then 14 to 18 words. Sentence 1 names the person's strength or reframes the moment. Sentence 2 moves them forward with energy and assurance, in active verbs (willing, learn, discover, show up, go again, keep growing). No passive or defensive wording ('deserves', 'protect', 'can be seen'). May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
     )
     practise: str = Field(
-        description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE action, the only place that names the task. In order: context (when, such as 'Within 2 days, ...'), change (the unhelpful behaviour it replaces), concrete instruction (with 'You can say: ...' as its own paragraph for interpersonal situations), continuation (how to follow through without the old pattern), capability (a closing line of courage, enthusiasm, self-respect, participation, teachability or appreciation)."
+        description="ONE practice, the only place that names the task. Follow the word range and the Practise rules of your perspective."
     )
 
 
@@ -68,11 +71,12 @@ def check_expanded(expanded: str) -> None:
         raise ModelRetry("expanded has a semicolon. Use a full stop instead.")
 
 
-def check_practise(practise: str) -> None:
+def check_practise(practise: str, perspective: str | None = None) -> None:
+    low, high = config.practise_words(perspective)
     n = word_count(practise)
-    if not config.PRACTISE_MIN_WORDS <= n <= config.PRACTISE_MAX_WORDS:
+    if not low <= n <= high:
         raise ModelRetry(
-            f"practise has {n} words. Write it in {config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words: one action through context, change, instruction, continuation, capability."
+            f"practise has {n} words. Write it in {low}-{high} words, following the Practise rules of your perspective."
         )
 
 
@@ -81,16 +85,8 @@ def check_stock_word(text: str) -> None:
         raise ModelRetry("Do not use the word 'sting'. Name this person's hurt in plain words.")
 
 
-def check_no_gender(text: str) -> None:
-    if re.search(r"\b(he|she|him|her|his|hers|himself|herself)\b", text, re.IGNORECASE):
-        raise ModelRetry(
-            "Do not assume gender. Replace he, she, him, her or his with the role, "
-            "such as 'your friend', or with 'they'."
-        )
-
-
-def check_punctuation(card: Card) -> None:
-    """The hook and practise may each end with one exclamation mark; expanded has none. No
+def check_punctuation(card: Card, perspective: str | None = None) -> None:
+    """The hook and practise may each end with one exclamation mark; expanded holds none, or at most one for Willingness. No
     question marks outside expanded, and at most one there."""
     fields = card.model_dump()
     for name in ("hook", "practise"):
@@ -98,8 +94,9 @@ def check_punctuation(card: Card) -> None:
             raise ModelRetry(
                 f"The {name} may hold one exclamation mark, only at its very end."
             )
-    if "!" in fields["expanded"]:
-        raise ModelRetry("The expanded has an exclamation mark. Remove it.")
+    allowed = 1 if perspective == "willingness" else 0
+    if fields["expanded"].count("!") > allowed:
+        raise ModelRetry(f"expanded has too many exclamation marks. Keep at most {allowed}.")
     for name in ("hook", "practise"):
         if "?" in fields[name]:
             raise ModelRetry(
@@ -130,10 +127,9 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
         if isinstance(output, Card):
             check_hook_length(output.hook)
             check_expanded(output.expanded)
-            check_practise(output.practise)
+            check_practise(output.practise, perspective)
             check_stock_word(f"{output.hook} {output.expanded}")
-            check_no_gender(f"{output.hook} {output.expanded} {output.practise}")
-            check_punctuation(output)
+            check_punctuation(output, perspective)
         return output
 
     return agent
