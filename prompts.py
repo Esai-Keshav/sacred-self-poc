@@ -582,6 +582,8 @@ def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     """Common rules plus the perspective file. The language guide and examples are
     the Willingness voice, so only that perspective gets them."""
     common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"), perspective)
+    if not config.CRISIS_RULES:
+        common = common[: common.index("## Safety")] + common[common.index("## Scope") :]
     parts = [common, _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)]
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]

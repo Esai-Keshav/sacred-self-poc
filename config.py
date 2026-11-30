@@ -46,6 +46,11 @@ PERSPECTIVES = {"willingness": "Willingness", "love_joy": "Love & Joy"}
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
 # SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
 
+CRISIS_RULES = (
+    False  # False: drop the Safety section from the prompt (internal testing only)
+)
+# CRISIS_RULES = True  # False: drop the Safety section from the prompt (internal testing only)
+
 # --- Card length (words) ---
 HOOK_MIN_WORDS = 20
 HOOK_MAX_WORDS = 30
