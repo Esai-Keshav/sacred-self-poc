@@ -41,7 +41,7 @@ class LoveJoyCard(Card):
     """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
 
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, three four-beat closing arcs and the chosen one, swap test."
+        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three landings about the person, no echo of the hook, the chosen one), swap test."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
