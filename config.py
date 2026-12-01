@@ -59,7 +59,7 @@ EXPANDED_MAX_WORDS = 110
 PRACTISE_MIN_WORDS = 70
 PRACTISE_MAX_WORDS = 100
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (60, 100)}
+PRACTISE_WORDS = {"willingness": (70, 150), "love_joy": (70, 150)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:
