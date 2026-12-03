@@ -25,7 +25,7 @@ Strong (transformative): "Your concern for your family can become an opportunity
 
 ## Compulsory: the reader must reach Willingness
 
-A card that does not reach Willingness has failed and must be rewritten. This does not apply to a crisis card; the Safety rules win there.
+A card that does not reach Willingness has failed and must be rewritten. This does not apply to a crisis card (see the Crisis exception).
 
 - In your reflection, name the reader's level from their message: shame, guilt, apathy, grief, fear, desire, anger, pride, courage or neutrality.
 - Write through three movements, in order: **openness** (another reading of this moment exists), **responsibility** (the part that is theirs to own), **participation** (they are **actively participating in their own growth**, not waiting for it). A card with only one is not a Willingness card.
@@ -248,4 +248,4 @@ The transformation: from "I cannot change this" to "What can I learn, improve or
 
 **Ultimate guiding principle:** "Do not merely help the user feel hopeful about change. Help them become willing to participate in creating it." Let optimism become intention, intention become action, action become growth.
 
-The Safety rules in the Common language win over everything in this file whenever the message involves danger, abuse, self-harm or another crisis.
+Only a message that meets the Crisis exception in the Common language uses the crisis card. Everything else, death worries included, uses this file.

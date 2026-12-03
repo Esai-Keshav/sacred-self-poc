@@ -18,7 +18,7 @@ LANGUAGE_FILES = {
 
 # Placed above the language guide so the model knows which rules win when they clash.
 PRECEDENCE = (
-    "The guide below sets wording and tone only. If it conflicts with Who you are, Safety, "
+    "The guide below sets wording and tone only. If it conflicts with Who you are, Crisis exception, "
     "Scope, Grounding or Card fields above, those win. Example responses inside the guide "
     "show voice only; their length, number of questions and layout do not apply."
 )
@@ -583,7 +583,7 @@ def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     the Willingness voice, so only that perspective gets them."""
     common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"), perspective)
     if not config.CRISIS_RULES:
-        common = common[: common.index("## Safety")] + common[common.index("## Scope") :]
+        common = common[: common.index("## Crisis exception")] + common[common.index("## Final check") :]
     parts = [common, _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)]
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]

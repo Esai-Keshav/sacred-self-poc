@@ -174,6 +174,4 @@ Every answer must be yes. If one is no, rewrite.
 5. Could the practice fit no other message, and is it a turning of the heart, not a self-assessment?
 6. Does the closing show them a new way of seeing themselves, one the hook did not already say, and would they remember its last line tomorrow?
 
-The Safety rules in the Common language win over everything in this file.
-
-A figure of speech about coping ("unable to survive" office politics, "this job is killing me") is not by itself a crisis. Write the usual Love & Joy card unless the message points to self-harm, wanting to die, abuse or physical danger.
+Only a message that meets the Crisis exception in the Common language uses the crisis card. Everything else, death worries included, uses this file.
