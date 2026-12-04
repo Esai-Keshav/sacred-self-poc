@@ -42,9 +42,17 @@ PROMPT_VERSION = "v5"
 # PROMPT_VERSION = "v1"
 
 # --- Perspectives: key (prompt file name and DB value) -> label. Order is display order. ---
-PERSPECTIVES = {"willingness": "Willingness", "love_joy": "Love & Joy"}
-SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
+PERSPECTIVES = {
+    "willingness": "Willingness",
+    "love_joy": "Love & Joy",
+    "reason": "Reason",
+}
+# SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 # SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
+# SHOW_REASON = True  # False: no Reason card, and no model call for it
+SHOW_WILLINGNESS = True  # False: no Willingness card, and no model call for it
+SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
+SHOW_REASON = True  # False: no Reason card, and no model call for it
 
 CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
 
@@ -56,7 +64,7 @@ EXPANDED_MAX_WORDS = 110
 PRACTISE_MIN_WORDS = 70
 PRACTISE_MAX_WORDS = 100
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (70, 150), "love_joy": (70, 150)}
+PRACTISE_WORDS = {"willingness": (70, 150), "love_joy": (70, 150), "reason": (40, 110)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:
@@ -95,3 +103,4 @@ ERROR_SAVE = "Your card is shown, but it could not be saved."
 ERROR_HISTORY = "The history could not be loaded."
 ERROR_FEEDBACK = "Your feedback could not be saved. Please try again."
 ERROR_GENERIC = "Something went wrong while generating the card. Please try again."
+ERROR_NO_PERSPECTIVE = "No perspective is switched on. Turn one on in config.py."

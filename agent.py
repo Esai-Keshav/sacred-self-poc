@@ -51,6 +51,20 @@ class LoveJoyCard(Card):
     )
 
 
+class ReasonCard(Card):
+    """Same fields and order as Card, with Reason thinking and lengths."""
+
+    reflection: str = Field(
+        description="Internal thinking, never shown to the person. At most 230 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Reason section, in order, one short note per quality check: facts versus interpretation, assumptions and bias (the ONE distinction), complexity, causation (the loop and the long view), discernment (what is in their control), intelligent action. Then three draft finishing lines and the chosen one, and the swap test. Then note yes or no for each question in the Reason final standard, and fix any no before writing the card."
+    )
+    expanded: str = Field(
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, 2 short paragraphs. Separate the behaviour from the interpretation, name the bias in their own word, show how their current response may keep the problem going, hold the other person's view as one possibility, add one long-view clause, and end with the sharpened choice they must examine. Commit to one reading: never add a counter-hypothesis that cancels it. No task or timing, except on a crisis card."
+    )
+    hook: str = Field(
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, one or two sentences. Reframe the surface problem into the real variable, tentative but precise. No task, no exclamation mark, no question mark."
+    )
+
+
 class Fallback(BaseModel):
     """Use ONLY when the message is not about the user's own personal situation, feelings,
     relationships, work or life decisions (general knowledge, facts, coding, news, trivia,
@@ -157,7 +171,7 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
 def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
     agent = Agent(
         config.MODEL_NAME,
-        output_type=[LoveJoyCard if perspective == "love_joy" else Card, Fallback],
+        output_type=[{"love_joy": LoveJoyCard, "reason": ReasonCard}.get(perspective, Card), Fallback],
         system_prompt=build_system_prompt(perspective),
         retries=5,
     )
@@ -266,7 +280,14 @@ def get_cards(situation: str) -> list[tuple[str, Card | None, int | None, bool]]
     per perspective, in config.PERSPECTIVES order. The card is None when the model returned
     FALLBACK (not a personal issue) or the call failed, and neither is saved. The id is None
     when saving failed. Raises the first error only when every perspective failed."""
-    perspectives = [p for p in config.PERSPECTIVES if p != "love_joy" or config.SHOW_LOVE]
+    shown = {
+        "willingness": config.SHOW_WILLINGNESS,
+        "love_joy": config.SHOW_LOVE,
+        "reason": config.SHOW_REASON,
+    }
+    perspectives = [p for p in config.PERSPECTIVES if shown.get(p, True)]
+    if not perspectives:
+        raise UserError(config.ERROR_NO_PERSPECTIVE)
     with ThreadPoolExecutor() as pool:
         futures = {p: pool.submit(_run, situation, p) for p in perspectives}
     errors = {p: f.exception() for p, f in futures.items() if f.exception()}
