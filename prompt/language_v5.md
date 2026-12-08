@@ -22,7 +22,7 @@ Do not:
 - Name or echo the feeling ("That sounds frustrating", "That can hurt deeply"), or restate the person's framing ("cannot be avoided", "stuck with"). It agrees with the conflict.
 - Add feelings the person did not express.
 - Reassure against the difficulty ("not a verdict on you", "does not make you any less", "is untouched", "you are more than this moment", "everything will be okay"). Show what the moment opens instead.
-- Open the hook or expanded with the hurt, or by restating the person's message.
+- Open the hook or expanded with the hurt, or by copying the person's message. Naming their stated obstacle in their own nouns is fine.
 - Explain psychology or give coping advice: no stress, self-care, mindset, momentum, motivation, nervous system, "sustainable routine".
 - Use pep-talk hype: fire, pump, level up, crush it, "go again" as the main message.
 - Shrink the message with diminishers: "a little", "one small thing", "you deserve".

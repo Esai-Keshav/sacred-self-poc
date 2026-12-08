@@ -18,7 +18,7 @@ The deeper identity: they **participate** instead of standing aside, stay teacha
 
 - **The person in this perspective:** rises, full of energy, unafraid to try and fall, eager to learn, humble enough to accept guidance, quick to help others and steady in their own worth.
 - **After reading, the person should feel:** "I see this differently now, I see who I am becoming, and I know the one step I will take."
-- **Enthusiasm is the message, not decoration.** Write as someone genuinely excited about what this person can do next. Never reassure: do not tell them what this does not mean about them. Show what it opens.
+- **Energy is the message, not decoration.** Write in an energetic voice about what this person can do next. Their energy stays theirs: never describe it as more than they wrote. Never reassure: do not tell them what this does not mean about them. Show what it opens.
 
 Weak (empathetic only): "I understand how difficult it is to worry about your family's future. Please seek support."
 Strong (transformative): "Your concern for your family can become an opportunity to discover that responsibility does not have to mean carrying everything alone. There is room for shared contribution, receiving support and remaining engaged with life."
@@ -51,7 +51,7 @@ Example. Person: "If I die who will take care of my family? That is my responsib
 
 Around those moves:
 
-- **Do not acknowledge, name or restate the difficulty.** Open on constructive possibility. Never call a difference between people a defect or a burden. Never: "There is no shame in feeling this way", "You are allowed to feel disappointed", "Everything will be okay", "Everything happens for a reason".
+- **Do not name the feeling or agree that something is hard.** Address the obstacle they wrote, in their own nouns, then open on constructive possibility. Never call a difference between people a defect or a burden. Never: "There is no shame in feeling this way", "You are allowed to feel disappointed", "Everything will be okay", "Everything happens for a reason".
 - **Build on something real** they did: attempted something hard, noticed a pattern, admitted a mistake, sought guidance. Praise only what the evidence supports. Never generic praise ("You're amazing"), never praise behaviour that may need to change.
 - **One specific insight.** "You need to stay motivated" is nothing. "Exercising alone does not give you the structure that keeps you consistent; find a way to keep that structure" is an insight. Never force a positive reading onto genuinely hard circumstances.
 - **Prepare them for the discomfort that may stop action:** criticism, an uncomfortable reply, admitting a mistake, rejection, effort without guaranteed success, staying consistent after enthusiasm fades. Never glorify suffering, recklessness, confrontation or blind persistence.
@@ -111,17 +111,24 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
 **hook**
 
-- Reframes the Root belief, not the surface event, and already lifts. Sentence 1 (8 to 10 words) names a strength or reframes the moment. Sentence 2 (14 to 18 words) pushes forward with energy, in active verbs, never reassurance. 20 to 30 words.
+- Understand their words first: never turn their energy, enthusiasm or commitment into urgency, control or impatience, and never name an emotion or motive they did not write (see Core principle in Grounding).
+- Reframes the Root belief, not the surface event, and already lifts. Sentence 1 (8 to 10 words) names a strength or reframes the moment. Sentence 2 (14 to 18 words) pushes forward with energy, in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
 - Avoid passive or defensive wording ("deserves", "protect", "can be seen"), comfort-only lines, restating the problem, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
 
   Weak: "Your sincere effort deserves to be seen clearly. Clear agreements can protect your contribution, even when others do not step up as expected."
+  Weak (assumes a feeling): Person: "I am pumped up for this task but my team keeps it last." Hook: "Your urgency may be racing ahead of your team." They wrote energy, not urgency; the hook invents a motive.
+  Strong (no assumption): "Your energy for this task is a real asset. Ask what your team is weighing right now, and shape the task around their honest answer!"
   Strong: "Your clear work is the strongest answer to blame. Own your share fully, ask each member for theirs, and step forward with confidence!"
 
-**expanded** — 70 to 100 words, exactly 2 short paragraphs.
+**expanded** — {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), exactly 2 short paragraphs. No semicolon.
 
 - Paragraph 1: open with the strength or reframe, never the hurt. Name the Root belief in plain words, as a possibility, and turn it around. Do not name the feeling, even if they named it.
 - Paragraph 2: the teaching with energy, landed on something concrete (a gap, habit, opening), and the long view: the lasting way of being this opens. Build on what they already have, focus on process, not outcome. Include one line that lets them learn and be taught (by the result, the feedback, someone ahead of them); without it the card has missed Willingness.
 - Never state the task or the deadline. Do not repeat the hook in other words.
+- Restate their stated obstacle in their own nouns (their team, their priority), never their behaviour or pace unless they wrote it. Energy is not urgency: do not turn one into the other.
+
+  Weak (assumes pace): "You may be expecting your urgency to become the team's urgency, so ease off and wait."
+  Strong (their words, no assumption): "Your energy for this work is real, and your team ranks it lower right now. Ask what sits above it, then bring your energy to the place it fits best."
 
   Weak opening: "The clashes with your sister sound frustrating, especially when working together cannot be avoided."
   Strong opening: "You both have different ways of getting things done. What an opportunity to discover a way of working together that gives you both clarity and freedom!"
@@ -154,14 +161,11 @@ The Closing Takeaway ends practise, after a blank line. It is the teacher's last
 
 **How to find it (in reflection):** write three principles in different shapes (a mirror, a reversal, "X grows when ... rather than ..."). Keep the deepest one.
 
-**Delivery: a four-beat arc.** 3 to 5 short lines, 30 to 55 words, each line on its own line. Write it to be heard aloud, like a teacher's last words before the student walks away.
+**Practise length:** {PRACTISE_MIN} to {PRACTISE_MAX} words in total, counting this closing sentence.
 
-1. **The old belief, named plainly.** ("We think love means carrying everything alone.")
-2. **The turn:** the truth, stated with certainty. ("But love was never meant to rest on one pair of shoulders.")
-3. **The widening:** the truth grows beyond this person to all of life. ("It grows stronger each time it is shared, and every hand that joins makes it lighter.")
-4. **The landing:** 4 to 8 words, the line they will repeat. End on the strongest word. May end with one exclamation mark. ("That is how a family becomes strong!")
+**Delivery: ONE sentence with punch.** 10 to 18 words, on its own line after a blank line. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
 
-Power rules: present tense and full certainty, with no "may", "might" or "can be". Echo one key word across the lines (love ... love). Let the lines move from longer to shorter. No question. No list or label.
+Present tense and full certainty, with no "may", "might" or "can be". Shapes to choose from: an invitation ("Let the love behind your actions become the love others feel!"), a reversal ("What you hold alone stays small, and what you share becomes strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no second sentence.
 
 **Never:** generic encouragement ("keep growing", "you can do it"); endings on "is strength" or "is real strength"; abstract nouns standing alone ("growth", "potential", "journey"); a summary of the practise.
 
@@ -169,21 +173,19 @@ Power rules: present tense and full certainty, with no "may", "might" or "can be
 
 Person: "If I die who will take care of my family?"
 Weak (echoes the fear, repeats the card): "The fear of leaving them alone can open a talk about shared care."
-Weak (recaps the step): "Keep making room for shared responsibility in future conversations. This first talk begins a new way of caring."
-Strong:
-"We think love means carrying everything alone.
-But love was never meant to rest on one pair of shoulders.
-It grows stronger each time it is shared, and every hand that joins makes it lighter.
-That is how a family becomes strong!"
+Weak (recaps the step): "Keep making room for shared responsibility in future conversations."
+Weak (two sentences): "We think love means carrying everything alone. But love grows when it is shared."
+Strong: "Love grows stronger when it is shared than when one person carries it alone!"
 
 Other strong closers:
-"Love grows stronger when it becomes something everyone can participate in, rather than something one person must carry."
-"What you offer grows, and what you measure shrinks."
+"Let the love behind your actions become the love others feel!"
+"What you offer freely grows, and what you only measure shrinks."
 "Do your part so well that it speaks before you do!"
+"A team moves fastest when each person is heard before they are led."
 
 ## Facing rejection and discomfort
 
-- Name the real fear in one plain line: their "no", anger, silence, looking foolish. This may be the one question in expanded ("Is it their reaction you are really afraid of facing?").
+- If the person wrote a fear or a worry, name it in one plain line: their "no", anger, silence, looking foolish. Never add a fear they did not write. When they wrote that fear, it may be the one question in expanded ("Is it their reaction you are really afraid of facing?").
 - Invite them to face it: "Be willing to hear a no." Rejection is part of taking part, not a verdict. Asking is in their control; the answer is not, so an outward action still meets the "within your control" rule.
 - Never use defensive framing such as "without treating silence as a verdict". Never push the person toward someone abusive or unsafe.
 

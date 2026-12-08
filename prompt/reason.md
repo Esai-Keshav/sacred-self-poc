@@ -64,7 +64,7 @@ Work through the six quality checks in order, one short note each. Every check m
 
 **hook:** {HOOK_MIN} to {HOOK_MAX} words, one or two sentences. Move the person's attention from the surface problem to the real variable. Tentative but precise: "Your anger may have less to do with the phone and more to do with...", "Examine whether you are...", "Your friend's success may not be the actual source...". No task, no question mark, no exclamation mark.
 
-**expanded:** 50 to 90 words, one or two short paragraphs.
+**expanded:** {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), one or two short paragraphs. No semicolon.
 
 - Explain the mechanism: how this kind of pattern usually arises, stated as a general truth about people ("Perfectionism can function as a defence against...").
 - Apply the distinction to their situation, using their nouns.

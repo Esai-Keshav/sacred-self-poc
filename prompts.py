@@ -268,21 +268,20 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             "Your daughter's resistance is not against you. It is a young person asking "
-            'life to let them find their own strength. Help that is pushed feels like '
-            'control, and control is always resisted.\n\nSo offer a different gift. Not '
-            'answers, but belief. Your calm trust tells your daughter that problems are '
-            'teachers, not threats. Be willing to watch a struggle without rescuing it. '
-            'That is how the will to act grows from inside.'
+            'life to let her find her own strength.\n\nSo offer belief, not answers. Your '
+            'calm trust tells her that problems are teachers, not threats. Be willing to '
+            'watch a struggle without rescuing it, and the will to act grows from inside.'
         ),
         "hook": (
             'Your daughter needs your belief more than your solutions. Step back with '
-            'trust, and let life teach your daughter the strength to solve problems.'
+            'trust, and let her learn the strength to solve problems herself.'
         ),
         "practise": (
             'Each time your daughter brings you a problem, hold the intention to believe '
             'rather than fix. Listen fully, then hand it back.\n\nYou can say: "I believe you'
             ' can find a way through this. I am right here if you want to think it through '
-            'together."\n\nBelief given freely becomes strength discovered from within.'
+            'together."\n\nBelief given freely becomes strength your daughter discovers from '
+            'within, in her own way.'
         ),
     },
     {
@@ -293,21 +292,22 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Your body is not breaking your discipline. It is asking for a deeper one. A '
-            'discipline that only survives on good days is still fragile, and these '
-            'interruptions are refining it into something that cannot be shaken.\n\nSo stop '
-            'counting what was lost. What life is teaching you is the art of beginning '
-            'again without judgment. Every return is an offering, made fully, whatever the '
-            'pace. Be willing to meet each new start as part of the practice itself.'
+            'discipline that survives only good days is fragile, and these interruptions '
+            'refine it.\n\nSo stop counting what was lost. Life is teaching you to begin '
+            'again without judgment. Be willing to meet each new start as part of the '
+            'practice itself.'
         ),
         "hook": (
-            'Life does not interrupt your practice, it is your practice. Let each illness '
-            'deepen your discipline, and return to your path with a willing heart!'
+            'Illness does not interrupt your practice, it becomes your practice. Let each '
+            'return deepen your discipline, and begin again with a willing heart every '
+            'time!'
         ),
         "practise": (
             'Each time you recover from illness, begin with the intention to offer your '
             'practice, not to recover lost ground. Do whatever your body allows that first '
-            'day, and let it be complete as it is. If illness is ongoing, check with a '
-            'doctor first.\n\nWhat interrupts your practice is also part of your practice.'
+            'day, and let it be complete as it is, however small. If illness is ongoing, check with a '
+            'doctor first.\n\nWhat interrupts your practice is also part of your practice, '
+            'and it deepens you.'
         ),
     },
     {
@@ -317,23 +317,22 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Behind office politics often lie insecurity, fear and the need for '
-            'recognition. When you see these human struggles rather than enemies, their '
-            'behaviour begins to hold less power over you. You can understand people '
-            'without approving of what they do.\n\nSo let your work become an offering, not a'
-            ' battle for validation. Your part is not to win the game but to stay sincere '
-            'inside it. This place is teaching you to remain whole among others. Be willing'
-            ' to learn that, and it travels with you anywhere.'
+            'recognition. See these human struggles rather than enemies, and their '
+            'behaviour holds less power.\n\nSo let your work be an offering, not a battle '
+            'for validation. Your part is to stay sincere inside the game. Be willing to '
+            'learn that, and it travels with you anywhere.'
         ),
         "hook": (
-            'You need not become like them to survive among them. Let this environment '
+            'You need not become like them to survive among them. Let this place '
             'challenge your skills, but never change the deep goodness within you.'
         ),
         "practise": (
             'Every morning, enter your workplace with the intention to contribute rather '
             "than compete. Each time someone's behaviour pulls at you, remember it is their"
             ' struggle, not your instruction. Avoid gossip, record your contributions and '
-            'quietly build other career options.\n\nLet the environment experience your '
-            'goodness without you absorbing its negativity.'
+            'quietly build other career options. Keep your work honest and your word '
+            'clear.\n\nLet this place experience your goodness without you absorbing any of '
+            'its negativity.'
         ),
     },
     {
@@ -344,11 +343,10 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Being right was never the real goal. Contribution is. When your worth hangs on'
-            ' being agreed with, every unheard idea becomes a battle, and the room becomes '
-            'an enemy.\n\nSo offer your idea fully, then let it go. The result belongs to the'
-            ' group, but your sincerity belongs to you. This is life teaching you to give '
-            'without needing to win. Stay willing to hear better ideas, even from others. '
-            'That freedom is what makes your voice trusted.'
+            ' being agreed with, every unheard idea becomes a battle.\n\nSo offer your idea '
+            'fully, then let it go. The result belongs to the group, but your sincerity '
+            'belongs to you. Stay willing to hear better ideas, and your voice becomes '
+            'trusted.'
         ),
         "hook": (
             'Your ideas are an offering, not a fight to win. Give them freely, release '
@@ -359,8 +357,8 @@ EXAMPLES_V5: list[dict] = [
             'Before each discussion, hold the intention to contribute, not to be proven '
             'right. Share your idea once, clearly, then listen fully before replying.\n\nYou '
             'can say: "Here is what I think could work. I am open to other ideas too, '
-            'whoever\'s idea it is."\n\nAn idea offered freely carries more weight than one '
-            'defended fiercely.'
+            'whoever\'s idea it is, and I will help test each one."\n\nAn idea offered '
+            'freely carries more weight than one defended fiercely.'
         ),
     },
     {
@@ -368,12 +366,10 @@ EXAMPLES_V5: list[dict] = [
             "My group members don't contribute anything, but I get blamed for everything."
         ),
         "expanded": (
-            'Wanting fairness shows real integrity, and that same integrity can hold the '
-            'whole group together. Blame shows you exactly where clarity is missing, '
-            'and you can bring it.\n\nSo let your work be your offering, done fully '
-            'whether or not others match it. Your part is your own share and an honest '
-            'word, not their effort. Release the need to be seen as right. When you stop '
-            'carrying the outcome, you meet the group with a steady heart.'
+            'Wanting fairness shows real integrity, and that integrity can hold the group '
+            'together. Blame shows where clarity is missing, and you can bring '
+            'it.\n\nSo let your work be your offering, done fully whether or not others '
+            'match it. Your part is your own share and an honest word, not their effort.'
         ),
         "hook": (
             'Blame cannot stick when your own work is clear. Do your share fully, ask for '
@@ -393,11 +389,10 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'A business can close without your effort being lost. You gave fully, and that '
-            'giving was real. The result was never fully in your hands, and its lessons '
-            'are now fully in them.\n\nSo release this outcome instead of carrying it. Every '
-            'skill, every hard lesson and the courage to begin are still with you. Life is '
-            'teaching you to give your whole heart and hold the result lightly. Be willing '
-            'to begin again from that freedom, and see what becomes possible.'
+            'giving was real. Its lessons are now fully in your hands.\n\nSo release this '
+            'outcome instead of carrying it. Every skill, every hard lesson and the '
+            'courage to begin are still with you. Be willing to begin again from that '
+            'freedom.'
         ),
         "hook": (
             'This ending is life clearing the ground for something new. Your effort was '
@@ -407,8 +402,9 @@ EXAMPLES_V5: list[dict] = [
         "practise": (
             'Instead of replaying what went wrong, sit with a notebook, then write down the'
             ' three biggest lessons this business taught you. Read them before you plan '
-            'anything new, as gifts rather than regrets.\n\nAn ending honoured fully becomes '
-            'the soil of every new beginning.'
+            'anything new, as gifts rather than regrets. Then add the skills you gained, '
+            'however small they seem. Keep the notebook where you will see it each day.\n\nAn ending honoured fully becomes the soil of every '
+            'new beginning.'
         ),
     },
     {
@@ -416,12 +412,11 @@ EXAMPLES_V5: list[dict] = [
             'I failed an exam even after studying so hard.'
         ),
         "expanded": (
-            'Effort is yours, and the result is not. You gave this exam your sincere work, '
-            'and that sincerity can now work for you. So become a curious student of '
-            'your own attempt. Was it understanding, memory, time or exam pressure?\n\nEvery '
-            'gap you find is life refining you, not rejecting you. The discipline and '
-            'knowledge you built are still yours. Be willing to learn from this result with'
-            ' humility, and your next attempt grows from a deeper place.'
+            'Effort is yours, and the result is not. You gave this exam your sincere work. '
+            'So become a curious student of your own attempt. Was it understanding, memory '
+            'or time?\n\nEvery gap you find is life refining you, not rejecting you. Be '
+            'willing to learn from this result with humility, and your next attempt grows '
+            'from a deeper place.'
         ),
         "hook": (
             'This result is a teacher, so study it closely. Your effort built real '
@@ -430,7 +425,8 @@ EXAMPLES_V5: list[dict] = [
         "practise": (
             'Go through your paper, mark the three questions that cost you the most marks, '
             'then plan exactly how you will practise each gap. Meet each one as a guide '
-            'rather than a judgment.\n\nEvery mistake studied with humility becomes a step '
+            'rather than a judgment. Start with the first and write one sentence on what '
+            'you will do differently, and keep that sentence with your notes.\n\nEvery mistake studied with humility becomes a step '
             'toward mastery.'
         ),
     },
@@ -440,11 +436,10 @@ EXAMPLES_V5: list[dict] = [
         ),
         "expanded": (
             'Saying yes to their choice is where your freedom begins. Affection cannot be '
-            'earned or won through comparison. Their choice tells you what they feel, and '
-            'your own heart is free to choose too.\n\nLove that is free to choose is the only love worth '
-            'having, for them and one day for you. You are still someone who can love '
-            'deeply, enjoy friends and build a full life. Each thought you release gives '
-            'that life back to you.'
+            'won through comparison, and your own heart is free to choose too.\n\nLove that '
+            'is free to choose is the only love worth having. You can still love deeply, '
+            'enjoy friends and build a full life. Each thought you release gives that life '
+            'back to you.'
         ),
         "hook": (
             'Respect their choice, and choose to enjoy your life too. Your heart is still '
@@ -453,8 +448,9 @@ EXAMPLES_V5: list[dict] = [
         "practise": (
             'Each time a thought about your crush starts to run, pause and say to yourself:'
             ' "I wish them well, and I am choosing my own life." Then bring your attention '
-            'back to what you were doing, without scolding yourself.\n\nThe heart grows wider'
-            ' each time it lets go with grace.'
+            'back to what you were doing, without scolding yourself. Repeat it each time '
+            'the thought returns, and meet each return gently.\n\nThe heart grows wider each '
+            'time it lets go with grace.'
         ),
     },
     {
@@ -462,12 +458,10 @@ EXAMPLES_V5: list[dict] = [
             "Sometimes I feel I'm just not good enough."
         ),
         "expanded": (
-            'That thought is a measuring habit, and it grows '
-            'loud whenever you compare. So stop measuring and start using what is already '
-            "in your hands.\n\nLook at what is already in you, your effort, your "
+            'That thought is a measuring habit. So stop measuring and start using what is '
+            'already in your hands.\n\nLook at what is already in you, your effort, your '
             'experience and your ability to learn. You do not need to be perfect before you'
-            ' take part. Life never asked you to be anyone else. Be willing to discover '
-            'your own gifts by using them.'
+            ' take part. Be willing to discover your own gifts by using them.'
         ),
         "hook": (
             'Your gifts grow only when you start using them. Life gave them before you '
@@ -476,8 +470,8 @@ EXAMPLES_V5: list[dict] = [
         "practise": (
             'Instead of listing what you lack, write down five things you are good at, from'
             ' skills to qualities. Each morning, read the list, then offer one of those '
-            'gifts to someone that day.\n\nWhat you offer grows, and what you measure '
-            'shrinks.'
+            'gifts to someone that day. Add one new item to the list every week, and read the whole list aloud.\n\nWhat '
+            'you offer grows, and what you keep measuring only shrinks inside you.'
         ),
     },
     {
@@ -485,12 +479,11 @@ EXAMPLES_V5: list[dict] = [
             'I lied to my parents about my exam results. Now I feel guilty.'
         ),
         "expanded": (
-            'Choosing to face this now is the beginning of honesty. You feared letting your'
-            ' parents down, and hiding the result felt easier. But look closely. Is it '
-            'their reaction you are avoiding?\n\nThis mistake is your moment to set things '
-            'right. Be willing to meet their '
-            'disappointment, as long as you are safe. Honesty is an offering, and its '
-            'result is not yours to control. What is yours is the courage to speak it.'
+            'Choosing to face this now is the beginning of honesty. You hid your exam '
+            'results from your parents. What are you weighing about telling them?\n\nThis '
+            'is your moment to set things right. Be willing to meet their response, as long '
+            'as you are safe. Honesty is an offering, and what is yours is the courage to '
+            'speak it.'
         ),
         "hook": (
             'Taking responsibility for a mistake takes real courage. Speak the truth now, '
@@ -498,9 +491,9 @@ EXAMPLES_V5: list[dict] = [
         ),
         "practise": (
             'Choose a calm moment to tell your parents the truth, if you feel safe doing '
-            'so, then listen without defending yourself.\n\nYou can say: "I was afraid of '
-            'disappointing you, so I hid my real marks. That was not right, and I am '
-            'sorry."\n\nThe truth you speak today becomes the trust you rebuild tomorrow.'
+            'so, then listen without defending yourself.\n\nYou can say: "I hid my real '
+            'marks from you. That was not right, and I am sorry. I want to make this '
+            'right, and I will accept whatever follows."\n\nThe truth you speak today becomes the trust you rebuild tomorrow.'
         ),
     },
     {
@@ -508,12 +501,10 @@ EXAMPLES_V5: list[dict] = [
             'My junior got a better internship than me. I feel jealous.'
         ),
         "expanded": (
-            'Their win is a window into what is possible'
-            " for you too. Each of us has our own way of shining, and another person's "
+            'Their win is a window into what is possible for you too. Another person\'s '
             'success takes nothing from yours.\n\nSo turn comparison into curiosity. Their '
-            'path holds lessons you can learn with humility. Be curious about the openings '
-            'around you and eager to explore them. You already have your own strengths and '
-            'experiences to offer. Let their success become your teacher, not your measure.'
+            'path holds lessons you can learn with humility. You already have your own '
+            'strengths to offer. Let their success become your teacher, not your measure.'
         ),
         "hook": (
             'Their success shows you what is possible for you. Celebrate their opportunity,'
@@ -522,8 +513,32 @@ EXAMPLES_V5: list[dict] = [
         "practise": (
             'Rather than comparing yourself with your junior, ask them how they prepared '
             'for the internship and which skills helped most. Then practise one of those '
-            "skills in your very next application.\n\nLet another's success widen your "
-            'possibilities, not your comparisons.'
+            'skills in your very next application. Note one thing you already do well, write down how you would use it in that '
+            'application, and bring it too.\n\nLet another person\'s success widen your possibilities, not '
+            'your comparisons.'
+        ),
+    },
+    {
+        "thought": (
+            'When I am pumped up with full energy to do a task but my team keeps this as '
+            'the last priority or low in priority.. how do I handle it? what am I missing?'
+        ),
+        "expanded": (
+            'Your team keeps this task low in priority, and your energy for it is full. '
+            'Both are real. Their ranking rests on something they are weighing.\n\nSo ask '
+            'them, with curiosity, what they are weighing. Be willing to hear their '
+            'priorities before you share yours. What might they see that you cannot yet?'
+        ),
+        "hook": (
+            'Your energy is full, and your team keeps this low. Ask what they are weighing '
+            'against it, and let their answer show you what you are missing.'
+        ),
+        "practise": (
+            'In your next conversation with the team, ask what they are weighing against '
+            'this task, then listen fully without defending it. Write down each priority '
+            'you hear.\n\nYou can say: "I have a lot of energy for this task. Help me see '
+            'what the team is weighing, and where it fits."\n\nPriorities you understand '
+            'become the ground where your energy finds its place.'
         ),
     },
 ]
