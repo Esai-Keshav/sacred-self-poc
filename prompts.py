@@ -258,288 +258,35 @@ EXAMPLES_V4: list[dict] = [
 
 
 # Assuring, encouraging v5 cards, rewritten from client feedback in feedback.md. Practise is one
-# action through the five checkpoints: context, change, instruction, continuation, capability.
+# action; the closing is its own field. Hook 25-30, expanded 35-50, practise 30-49, closing 5-9 words.
 EXAMPLES_V5: list[dict] = [
     {
-        "thought": (
-            'My daughter never shows passion in solving. She is always stuck with the '
-            'problem and busy blaming. When we want to help she resists. She is 13 years '
-            'old.'
-        ),
-        "expanded": (
-            "Your daughter's resistance is not against you. It is a young person asking "
-            'life to let her find her own strength.\n\nSo offer belief, not answers. Your '
-            'calm trust tells her that problems are teachers, not threats. Be willing to '
-            'watch a struggle without rescuing it, and the will to act grows from inside.'
-        ),
-        "hook": (
-            'Your daughter needs your belief more than your solutions. Step back with '
-            'trust, and let her learn the strength to solve problems herself.'
-        ),
-        "practise": (
-            'Each time your daughter brings you a problem, hold the intention to believe '
-            'rather than fix. Listen fully, then hand it back.\n\nYou can say: "I believe you'
-            ' can find a way through this. I am right here if you want to think it through '
-            'together."\n\nBelief given freely becomes strength your daughter discovers from '
-            'within, in her own way.'
-        ),
+        'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
+        'expanded': 'Saying no may have started to feel unhelpful. Are the two really the same? When you silently accept more than you can manage, others never see what you carry. Your manager sets priorities, and you communicate your capacity. Be willing to have the honest conversation.',
+        'hook': 'Your willingness to help is a real strength. Being dependable does not mean being endlessly available, so contribute wholeheartedly while stating honestly what you can realistically carry.',
+        'practise': 'The next time extra work arrives, show your manager your current commitments and say: "I\'d like to take this up. Here is what I am working on. Let\'s decide what takes priority."',
+        'closing': 'Responsibility is honouring what you commit to.',
     },
     {
-        "thought": (
-            'My discipline always gets shaken by my sickness. When I pick up momentum, I '
-            'suddenly fall sick and lose my practice for two weeks. After that it is hard '
-            'to find the rhythm again.'
-        ),
-        "expanded": (
-            'Your body is not breaking your discipline. It is asking for a deeper one. A '
-            'discipline that survives only good days is fragile, and these interruptions '
-            'refine it.\n\nSo stop counting what was lost. Life is teaching you to begin '
-            'again without judgment. Be willing to meet each new start as part of the '
-            'practice itself.'
-        ),
-        "hook": (
-            'Illness does not interrupt your practice, it becomes your practice. Let each '
-            'return deepen your discipline, and begin again with a willing heart every '
-            'time!'
-        ),
-        "practise": (
-            'Each time you recover from illness, begin with the intention to offer your '
-            'practice, not to recover lost ground. Do whatever your body allows that first '
-            'day, and let it be complete as it is, however small. If illness is ongoing, check with a '
-            'doctor first.\n\nWhat interrupts your practice is also part of your practice, '
-            'and it deepens you.'
-        ),
+        'thought': "My 14-year-old son is always on his phone. He never starts his homework unless I remind him ten times. I'm tired of constantly pushing him.",
+        'expanded': 'Your reminders come from care. Yet his homework has become your job to remember, start and supervise. He needs room for manageable mistakes and what they teach. Be willing to tolerate some imperfect days while he builds the ability. Your role is to prepare him to carry it.',
+        'hook': 'You want your son to become responsible. Your constant reminders may be taking away the chance he needs to practise it, so be willing to loosen your hold.',
+        'practise': 'Today, agree on a homework routine with your son for the next three days and let him choose his own reminder. Say: "I\'d like you to take charge of this. I\'m here if you need help." Then step back.',
+        'closing': 'Trusting someone to learn is a greater gift.',
     },
     {
-        "thought": (
-            'There is too much office politics. I am unable to survive. At the same time I '
-            "should stick around, as I can't afford to lose my job."
-        ),
-        "expanded": (
-            'Behind office politics often lie insecurity, fear and the need for '
-            'recognition. See these human struggles rather than enemies, and their '
-            'behaviour holds less power.\n\nSo let your work be an offering, not a battle '
-            'for validation. Your part is to stay sincere inside the game. Be willing to '
-            'learn that, and it travels with you anywhere.'
-        ),
-        "hook": (
-            'You need not become like them to survive among them. Let this place '
-            'challenge your skills, but never change the deep goodness within you.'
-        ),
-        "practise": (
-            'Every morning, enter your workplace with the intention to contribute rather '
-            "than compete. Each time someone's behaviour pulls at you, remember it is their"
-            ' struggle, not your instruction. Avoid gossip, record your contributions and '
-            'quietly build other career options. Keep your work honest and your word '
-            'clear.\n\nLet this place experience your goodness without you absorbing any of '
-            'its negativity.'
-        ),
+        'thought': "I'm 38 and learning to drive for the first time. I feel embarrassed making mistakes, especially when younger people learn so quickly.",
+        'expanded': 'Perhaps the embarrassment is not about mistakes. It is about expecting that at your age you should already know this. But age gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
+        'hook': 'You gave yourself permission to learn something new at 38, and that takes courage. Do not take that freedom away by expecting expert performance. Enjoy being a beginner!',
+        'practise': 'At your next lesson, give yourself permission to be a beginner. Choose one manoeuvre you struggle with and ask your instructor to help you practise it. Receive corrections without defending or judging yourself, and notice one small improvement.',
+        'closing': 'Learning begins when you stop needing to look knowledgeable.',
     },
     {
-        "thought": (
-            'I feel nobody respects my suggestions. I always adjust, even when all know I '
-            "am logically right. I don't feel like adjusting anymore. I feel like dumping "
-            'my anger on all.'
-        ),
-        "expanded": (
-            'Being right was never the real goal. Contribution is. When your worth hangs on'
-            ' being agreed with, every unheard idea becomes a battle.\n\nSo offer your idea '
-            'fully, then let it go. The result belongs to the group, but your sincerity '
-            'belongs to you. Stay willing to hear better ideas, and your voice becomes '
-            'trusted.'
-        ),
-        "hook": (
-            'Your ideas are an offering, not a fight to win. Give them freely, release '
-            'whether they are taken, and your dignity stays whole whatever the room '
-            'decides.'
-        ),
-        "practise": (
-            'Before each discussion, hold the intention to contribute, not to be proven '
-            'right. Share your idea once, clearly, then listen fully before replying.\n\nYou '
-            'can say: "Here is what I think could work. I am open to other ideas too, '
-            'whoever\'s idea it is, and I will help test each one."\n\nAn idea offered '
-            'freely carries more weight than one defended fiercely.'
-        ),
-    },
-    {
-        "thought": (
-            "My group members don't contribute anything, but I get blamed for everything."
-        ),
-        "expanded": (
-            'Wanting fairness shows real integrity, and that integrity can hold the group '
-            'together. Blame shows where clarity is missing, and you can bring '
-            'it.\n\nSo let your work be your offering, done fully whether or not others '
-            'match it. Your part is your own share and an honest word, not their effort.'
-        ),
-        "hook": (
-            'Blame cannot stick when your own work is clear. Do your share fully, ask for '
-            'theirs plainly, and stand ready for whatever that honesty brings.'
-        ),
-        "practise": (
-            'Before the next deadline, call a short group meeting with the intention to '
-            'build, not accuse.\n\nYou can say: "I want this to work, so I will finish my '
-            'part on time. For this to succeed, I need each of you to finish yours. Let us '
-            'agree on each person\'s tasks now."\n\nWhen you give first, you make room for '
-            'others to give.'
-        ),
-    },
-    {
-        "thought": (
-            "My business has failed. I put in so much effort. I don't know what to do now."
-        ),
-        "expanded": (
-            'A business can close without your effort being lost. You gave fully, and that '
-            'giving was real. Its lessons are now fully in your hands.\n\nSo release this '
-            'outcome instead of carrying it. Every skill, every hard lesson and the '
-            'courage to begin are still with you. Be willing to begin again from that '
-            'freedom.'
-        ),
-        "hook": (
-            'This ending is life clearing the ground for something new. Your effort was '
-            'never wasted, so carry its lessons forward and offer your best to what comes '
-            'next!'
-        ),
-        "practise": (
-            'Instead of replaying what went wrong, sit with a notebook, then write down the'
-            ' three biggest lessons this business taught you. Read them before you plan '
-            'anything new, as gifts rather than regrets. Then add the skills you gained, '
-            'however small they seem. Keep the notebook where you will see it each day.\n\nAn ending honoured fully becomes the soil of every '
-            'new beginning.'
-        ),
-    },
-    {
-        "thought": (
-            'I failed an exam even after studying so hard.'
-        ),
-        "expanded": (
-            'Effort is yours, and the result is not. You gave this exam your sincere work. '
-            'So become a curious student of your own attempt. Was it understanding, memory '
-            'or time?\n\nEvery gap you find is life refining you, not rejecting you. Be '
-            'willing to learn from this result with humility, and your next attempt grows '
-            'from a deeper place.'
-        ),
-        "hook": (
-            'This result is a teacher, so study it closely. Your effort built real '
-            'knowledge, so let this exam show you exactly where to grow!'
-        ),
-        "practise": (
-            'Go through your paper, mark the three questions that cost you the most marks, '
-            'then plan exactly how you will practise each gap. Meet each one as a guide '
-            'rather than a judgment. Start with the first and write one sentence on what '
-            'you will do differently, and keep that sentence with your notes.\n\nEvery mistake studied with humility becomes a step '
-            'toward mastery.'
-        ),
-    },
-    {
-        "thought": (
-            "My crush likes someone else. I can't stop thinking about it."
-        ),
-        "expanded": (
-            'Saying yes to their choice is where your freedom begins. Affection cannot be '
-            'won through comparison, and your own heart is free to choose too.\n\nLove that '
-            'is free to choose is the only love worth having. You can still love deeply, '
-            'enjoy friends and build a full life. Each thought you release gives that life '
-            'back to you.'
-        ),
-        "hook": (
-            'Respect their choice, and choose to enjoy your life too. Your heart is still '
-            'wide open, and a whole beautiful life is waiting for your attention.'
-        ),
-        "practise": (
-            'Each time a thought about your crush starts to run, pause and say to yourself:'
-            ' "I wish them well, and I am choosing my own life." Then bring your attention '
-            'back to what you were doing, without scolding yourself. Repeat it each time '
-            'the thought returns, and meet each return gently.\n\nThe heart grows wider each '
-            'time it lets go with grace.'
-        ),
-    },
-    {
-        "thought": (
-            "Sometimes I feel I'm just not good enough."
-        ),
-        "expanded": (
-            'That thought is a measuring habit. So stop measuring and start using what is '
-            'already in your hands.\n\nLook at what is already in you, your effort, your '
-            'experience and your ability to learn. You do not need to be perfect before you'
-            ' take part. Be willing to discover your own gifts by using them.'
-        ),
-        "hook": (
-            'Your gifts grow only when you start using them. Life gave them before you '
-            'achieved anything, so offer them freely and watch them grow.'
-        ),
-        "practise": (
-            'Instead of listing what you lack, write down five things you are good at, from'
-            ' skills to qualities. Each morning, read the list, then offer one of those '
-            'gifts to someone that day. Add one new item to the list every week, and read the whole list aloud.\n\nWhat '
-            'you offer grows, and what you keep measuring only shrinks inside you.'
-        ),
-    },
-    {
-        "thought": (
-            'I lied to my parents about my exam results. Now I feel guilty.'
-        ),
-        "expanded": (
-            'Choosing to face this now is the beginning of honesty. You hid your exam '
-            'results from your parents. What are you weighing about telling them?\n\nThis '
-            'is your moment to set things right. Be willing to meet their response, as long '
-            'as you are safe. Honesty is an offering, and what is yours is the courage to '
-            'speak it.'
-        ),
-        "hook": (
-            'Taking responsibility for a mistake takes real courage. Speak the truth now, '
-            'and let your honesty begin to make things right again.'
-        ),
-        "practise": (
-            'Choose a calm moment to tell your parents the truth, if you feel safe doing '
-            'so, then listen without defending yourself.\n\nYou can say: "I hid my real '
-            'marks from you. That was not right, and I am sorry. I want to make this '
-            'right, and I will accept whatever follows."\n\nThe truth you speak today becomes the trust you rebuild tomorrow.'
-        ),
-    },
-    {
-        "thought": (
-            'My junior got a better internship than me. I feel jealous.'
-        ),
-        "expanded": (
-            'Their win is a window into what is possible for you too. Another person\'s '
-            'success takes nothing from yours.\n\nSo turn comparison into curiosity. Their '
-            'path holds lessons you can learn with humility. You already have your own '
-            'strengths to offer. Let their success become your teacher, not your measure.'
-        ),
-        "hook": (
-            'Their success shows you what is possible for you. Celebrate their opportunity,'
-            ' stay excited about yours, and keep growing toward what you want!'
-        ),
-        "practise": (
-            'Rather than comparing yourself with your junior, ask them how they prepared '
-            'for the internship and which skills helped most. Then practise one of those '
-            'skills in your very next application. Note one thing you already do well, write down how you would use it in that '
-            'application, and bring it too.\n\nLet another person\'s success widen your possibilities, not '
-            'your comparisons.'
-        ),
-    },
-    {
-        "thought": (
-            'When I am pumped up with full energy to do a task but my team keeps this as '
-            'the last priority or low in priority.. how do I handle it? what am I missing?'
-        ),
-        "expanded": (
-            'Your team keeps this task low in priority, and your energy for it is full. '
-            'Both are real. Their ranking rests on something they are weighing.\n\nSo ask '
-            'them, with curiosity, what they are weighing. Be willing to hear their '
-            'priorities before you share yours. What might they see that you cannot yet?'
-        ),
-        "hook": (
-            'Your energy is full, and your team keeps this low. Ask what they are weighing '
-            'against it, and let their answer show you what you are missing.'
-        ),
-        "practise": (
-            'In your next conversation with the team, ask what they are weighing against '
-            'this task, then listen fully without defending it. Write down each priority '
-            'you hear.\n\nYou can say: "I have a lot of energy for this task. Help me see '
-            'what the team is weighing, and where it fits."\n\nPriorities you understand '
-            'become the ground where your energy finds its place.'
-        ),
+        'thought': "I don't feel connected to God anymore. Earlier I used to pray with so much devotion. Now everything feels mechanical, and I feel guilty.",
+        'expanded': 'Prayer once filled your heart with devotion, and you cherish that. But has the memory become an expectation of how every prayer must feel? When the feeling does not return, you judge your own devotion. Be willing to pray even when nothing extraordinary happens.',
+        'hook': 'Your earlier devotion shows real depth. Be willing to meet God as you are today, without demanding a particular feeling, and let sincerity lead you.',
+        'practise': 'For the next seven days, spend a few minutes speaking to God without a fixed prayer or trying to recreate an earlier experience. Simply say what is in your heart, even: "Today I do not feel much, but I am here."',
+        'closing': 'Devotion free of expectation makes any moment an offering.',
     },
 ]
 
@@ -554,6 +301,8 @@ def _fill(text: str, perspective: str | None = None) -> str:
         "{EXP_MAX}": config.EXPANDED_MAX_WORDS,
         "{PRACTISE_MIN}": practise_min,
         "{PRACTISE_MAX}": practise_max,
+        "{CLOSING_MIN}": config.CLOSING_MIN_WORDS,
+        "{CLOSING_MAX}": config.CLOSING_MAX_WORDS,
     }
     for placeholder, value in values.items():
         text = text.replace(placeholder, str(value))
@@ -584,6 +333,7 @@ def _render_examples() -> str:
             f"- expanded: {example['expanded']}\n"
             f"- hook: {example['hook']}\n"
             f"- practise: {example['practise']}"
+            + (f"\n- closing: {example['closing']}" if "closing" in example else "")
         )
     return "\n\n".join(blocks)
 

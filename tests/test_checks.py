@@ -16,9 +16,14 @@ def test_unwritten_word_passes_when_person_wrote_it():
 
 @pytest.mark.parametrize("example", EXAMPLES_V5, ids=lambda e: e["thought"][:30])
 def test_v5_examples_pass_checks(example):
-    card = agent.Card(reflection="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"])
+    card = agent.Card(reflection="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "willingness")
-    agent.check_closing(card.practise)
+    agent.check_closing(card.closing)
     agent.check_punctuation(card, "willingness")
+
+
+def test_closing_too_long_raises():
+    with pytest.raises(ModelRetry):
+        agent.check_closing("This closing line is much too long to count as one punchy sentence.")

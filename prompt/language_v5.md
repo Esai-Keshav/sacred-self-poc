@@ -62,7 +62,7 @@ Write expanded in exactly two paragraphs:
 1. **The seeing.** Open on the truth this moment reveals, never on the feeling or the complaint. Dissolve the resistance by showing the larger view.
 2. **Their part.** Say what life is shaping in them and the inner response that is theirs to offer. End on quiet certainty, without stating the task or any timing.
 
-The hook states the truth in two sentences: the truth or reframe, then an invitation to live it.
+The hook is one continuous shift: recognise their strength, reveal the new way of seeing, then invite them to live it.
 
 ## 6. Imagery
 

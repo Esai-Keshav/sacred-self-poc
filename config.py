@@ -43,7 +43,7 @@ PROMPT_VERSION = "v5"
 
 # --- Perspectives: key (prompt file name and DB value) -> label. Order is display order. ---
 PERSPECTIVES = {
-    "willingness": "Willingness",
+    "willingness": "Willingness v2",
     "love_joy": "Love & Joy",
     "reason": "Reason",
 }
@@ -52,19 +52,21 @@ PERSPECTIVES = {
 # SHOW_REASON = True  # False: no Reason card, and no model call for it
 SHOW_WILLINGNESS = True  # False: no Willingness card, and no model call for it
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
-SHOW_REASON = True  # False: no Reason card, and no model call for it
+SHOW_REASON = False  # False: no Reason card, and no model call for it
 
 CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
 
 # --- Card length (words) ---
-HOOK_MIN_WORDS = 20
+HOOK_MIN_WORDS = 25
 HOOK_MAX_WORDS = 30
-EXPANDED_MIN_WORDS = 40
-EXPANDED_MAX_WORDS = 60
-PRACTISE_MIN_WORDS = 60
-PRACTISE_MAX_WORDS = 80
+EXPANDED_MIN_WORDS = 35
+EXPANDED_MAX_WORDS = 50
+PRACTISE_MIN_WORDS = 30
+PRACTISE_MAX_WORDS = 49
+CLOSING_MIN_WORDS = 5
+CLOSING_MAX_WORDS = 9
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (60, 70), "love_joy": (60, 70), "reason": (40, 70)}
+PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (30, 49), "reason": (30, 49)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:

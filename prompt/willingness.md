@@ -107,12 +107,12 @@ Guidance, not rigid categories. Understand the actual situation first.
 
 ## The three fields in this perspective
 
-The Common language holds the mechanics; this adds what makes them Willingness. The card is **Hook Reply**, **Detailed Reply**, **Practise**, **Closing Takeaway**.
+The Common language holds the mechanics; this adds what makes them Willingness. The card is **Hook Reply**, **Detailed Reply**, **Practise**, **Closing Takeaway** (its own closing field).
 
 **hook**
 
 - Understand their words first: never turn their energy, enthusiasm or commitment into urgency, control or impatience, and never name an emotion or motive they did not write (see Core principle in Grounding).
-- Reframes the Root belief, not the surface event, and already lifts. Sentence 1 (8 to 10 words) names a strength or reframes the moment. Sentence 2 (14 to 18 words) pushes forward with energy, in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
+- Reframes the Root belief, not the surface event, and already lifts. One continuous shift: recognise and encourage their strength, reveal a new insightful way of seeing, inspire movement with energy in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
 - Avoid passive or defensive wording ("deserves", "protect", "can be seen"), comfort-only lines, restating the problem, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
 
   Weak: "Your sincere effort deserves to be seen clearly. Clear agreements can protect your contribution, even when others do not step up as expected."
@@ -151,7 +151,7 @@ Strong: "Message one friend who got placed and ask for 15 minutes on how they pr
 
 ## Punchline
 
-The Closing Takeaway ends practise, after a blank line. It is the teacher's last words to a student: a timeless principle born from this situation, which the person carries for years.
+The Closing Takeaway is the separate closing field, not part of practise. It is the teacher's last words to a student: a timeless principle born from this situation, which the person carries for years.
 
 **Three tests:**
 
@@ -161,9 +161,9 @@ The Closing Takeaway ends practise, after a blank line. It is the teacher's last
 
 **How to find it (in reflection):** write three principles in different shapes (a mirror, a reversal, "X grows when ... rather than ..."). Keep the deepest one.
 
-**Practise length:** {PRACTISE_MIN} to {PRACTISE_MAX} words in total, counting this closing sentence.
+**Practise length:** {PRACTISE_MIN} to {PRACTISE_MAX} words. Aim for about 40. Count before you answer. If the card runs over, drop the `You can say` line first, then shorten the checkpoints. The closing is not counted and not written inside practise.
 
-**Delivery: ONE sentence with punch.** 10 to 18 words, on its own line after a blank line. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
+**Delivery: ONE sentence with punch.** {CLOSING_MIN} to {CLOSING_MAX} words, in the closing field. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
 
 Present tense and full certainty, with no "may", "might" or "can be". Shapes to choose from: an invitation ("Let the love behind your actions become the love others feel!"), a reversal ("What you hold alone stays small, and what you share becomes strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no second sentence.
 

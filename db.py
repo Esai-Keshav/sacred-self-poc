@@ -26,8 +26,7 @@ def build_card_row(
         "hook": card["hook"],
         "expanded": card["expanded"],
         "practise": card["practise"],
-        # The column is still NOT NULL in Supabase; new cards have no say_it.
-        "say_it": "",
+        "closing": card["closing"],
         "input_tokens": input_tokens,
         "output_tokens": output_tokens,
         "cost_usd": cost_usd,
@@ -40,6 +39,7 @@ def build_feedback_row(
     hook: int | None,
     expanded: int | None,
     practise: int | None,
+    closing: int | None,
     comment: str | None,
 ) -> dict:
     return {
@@ -48,6 +48,7 @@ def build_feedback_row(
         "hook": hook,
         "expanded": expanded,
         "practise": practise,
+        "closing": closing,
         "comment": comment or None,
     }
 

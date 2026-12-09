@@ -86,7 +86,7 @@ Strong: "You and your sister each bring your own way. Held with an open heart, t
 
 ## The fields
 
-**hook:** two sentences, 8 to 10 words, then 14 to 18 words ({HOOK_MIN} to {HOOK_MAX} words in total). One heart-opening realisation about their actual concern, already in the new way of seeing. No task, no feeling word, and no motive or pace they did not write.
+**hook:** {HOOK_MIN} to {HOOK_MAX} words, one continuous shift: recognise and encourage a strength they showed, reveal one heart-opening realisation about their actual concern, already in the new way of seeing. No task, no feeling word, and no motive or pace they did not write.
 
 **expanded:** {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), exactly 2 short paragraphs. No semicolon.
 
@@ -96,24 +96,24 @@ Strong: "You and your sister each bring your own way. Held with an open heart, t
 - No task, no timing, no exclamation mark. Do not state or hint at the closing.
 - Restate their stated concern in their own nouns. Do not turn their energy, keenness or commitment into urgency, and do not describe their pace or behaviour unless they wrote it.
 
-**practise:** {PRACTISE_MIN} to {PRACTISE_MAX} words in total, counting the closing sentence, ONE practice. No question mark anywhere, including inside `You can say:`. These rules replace the shared Practise checkpoints where they differ.
+**practise:** {PRACTISE_MIN} to {PRACTISE_MAX} words, not counting the closing, ONE practice. No question mark anywhere, including inside `You can say:`. These rules replace the shared Practise checkpoints where they differ.
 
 1. **Moment:** a natural moment from their own life ("the next time your sister does it her way"). No deadline or count unless their message needs one.
 2. **Old way:** the closed habit this replaces, without blame.
 3. **Heart, not assessment:** never a self-assessment, a list of strengths, or a task that proves their ability, and never an exercise set inside the area that worries them (their job, their exam, their performance) unless the concern is about a person there. Turn their attention to the love they hold and give, and to the people and life around them.
 4. **See, then act:** one quiet moment of seeing the person, or themselves, then the one act that grows from it. Where another person is involved and it is safe, make the act mutual: ask how they see it, or try their way once with real interest. Say what to look for, never what they will find. Add `You can say: "..."` as its own paragraph only when words truly help.
-5. **Closing:** no separate continuation sentence or explanation of the exercise. Go straight from the act to the one-sentence closing.
+5. **Closing:** no separate continuation sentence or explanation of the exercise. End practise on the act. The closing is its own field.
 
 - Never send the person to someone else for comfort or advice unless their concern is about that person.
 - Where the other person may be unsafe, write "if it is safe". No question mark anywhere.
 
 ## The closing
 
-The closing ends practise, after a blank line. These are the coach's last words as the person walks out the door. The card has moved them through three ways of seeing: the hook shows the moment, expanded shows the other person (or life), practise lets them meet it. The closing completes the arc by showing them **themselves**. They leave with a new answer to "who am I", one they will carry into every other relationship and still remember in ten years.
+The closing is the separate closing field, not part of practise. These are the coach's last words as the person walks out the door. The card has moved them through three ways of seeing: the hook shows the moment, expanded shows the other person (or life), practise lets them meet it. The closing completes the arc by showing them **themselves**. They leave with a new answer to "who am I", one they will carry into every other relationship and still remember in ten years.
 
 It is never another version of the hook or expanded. Those were about the situation. This is about the person.
 
-**Shape:** ONE sentence, 10 to 18 words, on its own line after a blank line. Present tense and certain. No "may", "might" or "can". No question, no semicolon, no second sentence. It carries the whole arc in one line: the old self-image turning into who love shows them to be, ending on the strongest word. It is an invitation or a truth about who they are, never advice, a task or a measure of them.
+**Shape:** ONE sentence, {CLOSING_MIN} to {CLOSING_MAX} words, in the closing field. Present tense and certain. No "may", "might" or "can". No question, no semicolon, no second sentence. It carries the whole arc in one line: the old self-image turning into who love shows them to be, ending on the strongest word. It is an invitation or a truth about who they are, never advice, a task or a measure of them.
 
 **No-echo test (in reflection, before you choose):**
 

@@ -7,7 +7,7 @@ create table cards (
   hook text not null,
   expanded text not null,
   practise text not null,
-  say_it text not null,
+  closing text not null default '',
   input_tokens int,
   output_tokens int,
   cost_usd real
@@ -21,7 +21,7 @@ create table feedback (
   hook smallint check (hook in (-1, 1)),
   expanded smallint check (expanded in (-1, 1)),
   practise smallint check (practise in (-1, 1)),
-  say_it smallint check (say_it in (-1, 1)),
+  closing smallint check (closing in (-1, 1)),
   comment text
 );
 

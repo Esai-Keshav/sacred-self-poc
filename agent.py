@@ -24,16 +24,19 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing truth: three one-sentence closing drafts (10 to 18 words) that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
+        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing truth: three one-sentence closing drafts (5 to 9 words) that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, in exactly two sentences: 8 to 10 words, then 14 to 18 words. Sentence 1 names the person's strength or reframes the moment. Sentence 2 moves them forward with energy, never reassurance, in active verbs (willing, learn, discover, show up, go again, keep growing). No passive or defensive wording ('deserves', 'protect', 'can be seen'). May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: recognise and encourage a strength visible in the person's message, reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
     )
     practise: str = Field(
-        description="ONE practice, the only place that names the task. Follow the word range and the Practise rules of your perspective."
+        description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
+    )
+    closing: str = Field(
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words, ONE single powerful sentence, the finishing line a teacher says at the door: a timeless principle the person carries for years. Do not repeat the hook, name the fear, the step or any timing."
     )
 
 
@@ -41,13 +44,13 @@ class LoveJoyCard(Card):
     """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
 
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three one-sentence drafts about the person, no echo of the hook, the chosen one), swap test."
+        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three one-sentence drafts of 5 to 9 words about the person, no echo of the hook, the chosen one), swap test."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, in exactly two sentences: 8 to 10 words, then 14 to 18 words. A warm, certain realisation about their actual concern. No task, no feeling word, no exclamation mark needed."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise and encourage a strength they showed, reveal a warm, certain new way of seeing their actual concern, inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling of earlier efforts, no generic motivation, no unsupported reassurance. No task, no exclamation mark needed."
     )
 
 
@@ -58,10 +61,10 @@ class ReasonCard(Card):
         description="Internal thinking, never shown to the person. At most 230 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Reason section, in order, one short note per quality check: facts versus interpretation, assumptions and bias (the ONE distinction), complexity, causation (the loop and the long view), discernment (what is in their control), intelligent action. Then three draft finishing lines and the chosen one, and the swap test. Then note yes or no for each question in the Reason final standard, and fix any no before writing the card."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words, 2 short paragraphs. Separate the behaviour from the interpretation, name the bias in their own word, show how their current response may keep the problem going, hold the other person's view as one possibility, add one long-view clause, and end with the sharpened choice they must examine. Commit to one reading: never add a counter-hypothesis that cancels it. No task or timing, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), 2 short paragraphs. Separate the behaviour from the interpretation, name the bias in their own word, show how their current response may keep the problem going, hold the other person's view as one possibility, add one long-view clause, and end with the sharpened choice they must examine. Commit to one reading: never add a counter-hypothesis that cancels it. No task or timing, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, one or two sentences. Reframe the surface problem into the real variable, tentative but precise. No task, no exclamation mark, no question mark."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise a strength they showed, reframe the surface problem into the real variable (tentative but precise), inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling, no generic motivation. No task, no exclamation mark, no question mark."
     )
 
 
@@ -93,7 +96,7 @@ def check_expanded(expanded: str) -> None:
     n = word_count(expanded)
     if n > config.EXPANDED_MAX_WORDS:
         raise ModelRetry(
-            f"expanded has {n} words. Cut it to at most {config.EXPANDED_MAX_WORDS} words."
+            f"expanded has {n} words. Drop one whole sentence to get to at most {config.EXPANDED_MAX_WORDS} words, do not trim words inside sentences."
         )
     if ";" in expanded:
         raise ModelRetry("expanded has a semicolon. Use a full stop instead.")
@@ -108,13 +111,18 @@ def check_practise(practise: str, perspective: str | None = None) -> None:
         )
 
 
-def check_closing(practise: str) -> None:
-    """Love & Joy and Willingness: the last paragraph is one punchy sentence."""
-    last = practise.strip().split("\n\n")[-1].strip()
-    if "\n" in last or not 10 <= word_count(last) <= 18 or len(re.findall(r"[.!]\s+\S", last)) > 0:
+def check_closing(closing: str) -> None:
+    """The closing is ONE punchy sentence within the config word range."""
+    text = closing.strip()
+    n = word_count(text)
+    if (
+        "\n" in text
+        or not config.CLOSING_MIN_WORDS <= n <= config.CLOSING_MAX_WORDS
+        or re.search(r"[.!]\s+\S", text)
+    ):
         raise ModelRetry(
-            f"The closing has {word_count(last)} words. End practise with a blank line, then ONE sentence "
-            "of 10 to 18 words on a single line, with punch and no second sentence."
+            f"The closing has {n} words. Write ONE sentence of "
+            f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words on a single line, with punch and no second sentence."
         )
 
 
@@ -158,7 +166,7 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
     """The hook and practise may each end with one exclamation mark; expanded holds none, or at most one for Willingness. No
     question marks outside expanded, and at most one there."""
     fields = card.model_dump()
-    for name in ("hook", "practise"):
+    for name in ("hook", "practise", "closing"):
         if "!" in fields[name].rstrip()[:-1]:
             raise ModelRetry(
                 f"The {name} may hold one exclamation mark, only at its very end."
@@ -166,7 +174,7 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
     allowed = 1 if perspective == "willingness" else 0
     if fields["expanded"].count("!") > allowed:
         raise ModelRetry(f"expanded has too many exclamation marks. Keep at most {allowed}.")
-    for name in ("hook", "practise"):
+    for name in ("hook", "practise", "closing"):
         if "?" in fields[name]:
             raise ModelRetry(
                 f"The {name} has a question mark. Only expanded may ask one soft question."
@@ -183,7 +191,7 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
         config.MODEL_NAME,
         output_type=[{"love_joy": LoveJoyCard, "reason": ReasonCard}.get(perspective, Card), Fallback],
         system_prompt=build_system_prompt(perspective),
-        retries=5,
+        retries=8,
     )
 
     @agent.system_prompt
@@ -197,15 +205,13 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
             check_hook_length(output.hook)
             check_expanded(output.expanded)
             check_practise(output.practise, perspective)
-            # A crisis card ends on its own punchline.
-            if perspective in ("love_joy", "willingness") and "Your safety comes first" not in output.expanded:
-                check_closing(output.practise)
-            check_stock_word(f"{output.hook} {output.expanded}")
+            check_closing(output.closing)
+            check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
             check_punctuation(output, perspective)
             if perspective in ("willingness", "love_joy"):
                 check_reassurance(f"{output.hook} {output.expanded}")
                 check_unwritten(
-                    f"{output.hook} {output.expanded} {output.practise}",
+                    f"{output.hook} {output.expanded} {output.practise} {output.closing}",
                     ctx.prompt if isinstance(ctx.prompt, str) else "",
                 )
         return output

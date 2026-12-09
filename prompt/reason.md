@@ -62,7 +62,7 @@ Work through the six quality checks in order, one short note each. Every check m
 
 ## The fields
 
-**hook:** {HOOK_MIN} to {HOOK_MAX} words, one or two sentences. Move the person's attention from the surface problem to the real variable. Tentative but precise: "Your anger may have less to do with the phone and more to do with...", "Examine whether you are...", "Your friend's success may not be the actual source...". No task, no question mark, no exclamation mark.
+**hook:** {HOOK_MIN} to {HOOK_MAX} words, one continuous shift: recognise a strength they showed, then move the person's attention from the surface problem to the real variable. Tentative but precise: "Your anger may have less to do with the phone and more to do with...", "Examine whether you are...", "Your friend's success may not be the actual source...". No task, no question mark, no exclamation mark.
 
 **expanded:** {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), one or two short paragraphs. No semicolon.
 
@@ -72,13 +72,13 @@ Work through the six quality checks in order, one short note each. Every check m
 - End with what understanding changes, or with the question they now need to examine (at most one soft question, here only).
 - No task, no timing. Invent no motives for others: hold them as possibilities.
 
-**practise:** one structured exercise, {PRACTISE_MIN} to {PRACTISE_MAX} words including the finishing line.
+**practise:** one structured exercise, {PRACTISE_MIN} to {PRACTISE_MAX} words, not counting the finishing line.
 
 1. **The exercise:** one concrete method built from their details: complete a sentence several times, sort into categories, set objective criteria, keep a short daily check for seven days, write a list against which they identify a need. It must reveal or test something, not only soothe.
    Where they wrote "never" or "always", prefer a short evidence log that tests the claim.
 2. **The use:** one sentence on what to do with what they find (communicate the need, act once the criteria are met, set a firm limit only where safety is at stake).
 3. **No question mark.** Turn self-questions into instructions or quoted sentence starters: Ask yourself whether you would still do this if nobody appreciated you for it. Or: Complete this sentence: "What actually disturbs me is..."
-4. **Finishing line:** after a blank line, ONE sentence of 8 to 20 words. A clear distinction they can carry for years, in contrast or reversal shape ("Excellence has a measurable standard. Fear of judgement has an endlessly moving finish line." counts as one idea). Plain text, no bold, no exclamation mark. It names no other person, no task and no timing, and it does not repeat the hook. It states a principle about life, not about this situation: it names no object from their message (no phone, video or party), so it holds true for anyone who reads it. It reveals the deeper law beneath the card's distinction, the way a wise elder closes: weighing what matters more against what matters less ("Understanding what you want from a relationship is more valuable than repeatedly opposing what you do not want in it."), or showing where a quality truly comes from. Unhurried and complete. No semicolon, no clever wordplay, no "X names A, Y names B" formula.
+4. **Finishing line:** the separate closing field, not inside practise. ONE sentence of {CLOSING_MIN} to {CLOSING_MAX} words. A clear distinction they can carry for years, in contrast or reversal shape ("Excellence has a measurable standard. Fear of judgement has an endlessly moving finish line." counts as one idea). Plain text, no bold, no exclamation mark. It names no other person, no task and no timing, and it does not repeat the hook. It states a principle about life, not about this situation: it names no object from their message (no phone, video or party), so it holds true for anyone who reads it. It reveals the deeper law beneath the card's distinction, the way a wise elder closes: weighing what matters more against what matters less ("Understanding what you want from a relationship is more valuable than repeatedly opposing what you do not want in it."), or showing where a quality truly comes from. Unhurried and complete. No semicolon, no clever wordplay, no "X names A, Y names B" formula.
 
 ## Examples (voice and shape only: never copy their words, distinctions or finishing lines)
 

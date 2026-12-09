@@ -11,6 +11,7 @@ FEEDBACK_ITEMS = [
     ("hook", "Hook"),
     ("expanded", "Expanded"),
     ("practise", "Practise"),
+    ("closing", "Closing"),
 ]
 
 
@@ -35,6 +36,8 @@ def render_card(card: dict) -> None:
         st.write(card["expanded"])
         st.markdown(f"**{config.PRACTISE_LABEL}**")
         st.write(card["practise"])
+        if card.get("closing"):
+            st.markdown(f"**{card['closing']}**")
 
 
 def feedback_line(row: dict) -> str:
