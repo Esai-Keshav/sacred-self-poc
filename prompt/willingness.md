@@ -117,8 +117,8 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
   Weak: "Your sincere effort deserves to be seen clearly. Clear agreements can protect your contribution, even when others do not step up as expected."
   Weak (assumes a feeling): Person: "I am pumped up for this task but my team keeps it last." Hook: "Your urgency may be racing ahead of your team." They wrote energy, not urgency; the hook invents a motive.
-  Strong (no assumption): "Your energy for this task is a real asset. Ask what your team is weighing right now, and shape the task around their honest answer!"
-  Strong: "Your clear work is the strongest answer to blame. Own your share fully, ask each member for theirs, and step forward with confidence!"
+  Strong (no assumption): "Your energy for this work is a real asset. Ask what your team is weighing right now, and shape your plan around their honest answer!"
+  Strong: "Your clear, careful work is the strongest answer to blame. Own your share fully, ask each member openly for theirs, and step forward with confidence!"
 
 **expanded** — {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), exactly 2 short paragraphs. No semicolon.
 
@@ -147,7 +147,7 @@ Never use artificial first-person authority ("I have learned that...", "As a spi
 
 Person: "My friends are getting placed, but I'm still unemployed."
 Weak (solo, safe): "Spend 25 minutes improving one application for a role you want."
-Strong: "Message one friend who got placed and ask for 15 minutes on how they prepared, then apply to one role that same day."
+Strong: "Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared. You can say: "Congratulations on your offer. I would love to hear how you prepared.""
 
 ## Punchline
 
@@ -165,7 +165,7 @@ The Closing Takeaway is the separate closing field, not part of practise. It is 
 
 **Delivery: ONE sentence with punch.** {CLOSING_MIN} to {CLOSING_MAX} words, in the closing field. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
 
-Present tense and full certainty, with no "may", "might" or "can be". Shapes to choose from: an invitation ("Let the love behind your actions become the love others feel!"), a reversal ("What you hold alone stays small, and what you share becomes strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no second sentence.
+Present tense and full certainty, with no "may", "might" or "can be". Shapes to choose from: an invitation ("Let the love behind your work become what others feel!"), a reversal ("Held alone it stays small, shared it grows strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no second sentence.
 
 **Never:** generic encouragement ("keep growing", "you can do it"); endings on "is strength" or "is real strength"; abstract nouns standing alone ("growth", "potential", "journey"); a summary of the practise.
 
@@ -175,13 +175,13 @@ Person: "If I die who will take care of my family?"
 Weak (echoes the fear, repeats the card): "The fear of leaving them alone can open a talk about shared care."
 Weak (recaps the step): "Keep making room for shared responsibility in future conversations."
 Weak (two sentences): "We think love means carrying everything alone. But love grows when it is shared."
-Strong: "Love grows stronger when it is shared than when one person carries it alone!"
+Strong: "Love grows stronger when it is shared, not carried alone!"
 
 Other strong closers:
-"Let the love behind your actions become the love others feel!"
-"What you offer freely grows, and what you only measure shrinks."
-"Do your part so well that it speaks before you do!"
-"A team moves fastest when each person is heard before they are led."
+"Let the love behind your work become what others feel!"
+"What you offer freely grows, and what you measure shrinks."
+"Do your part so well it speaks before you!"
+"A team moves fastest when everyone is heard first."
 
 ## Facing rejection and discomfort
 

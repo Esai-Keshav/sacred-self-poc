@@ -25,5 +25,11 @@ def test_v5_examples_pass_checks(example):
 
 
 def test_closing_too_long_raises():
+    # 16 words: over CLOSING_MAX_WORDS (10) plus WORD_LIMIT_SLACK (5).
     with pytest.raises(ModelRetry):
-        agent.check_closing("This closing line is much too long to count as one punchy sentence.")
+        agent.check_closing("This closing line is much too long to count as one punchy sentence for any reader.")
+
+
+def test_closing_within_slack_passes():
+    # 13 words: over the max but within the slack, so no retry.
+    agent.check_closing("This closing line is much too long to count as one punchy sentence.")

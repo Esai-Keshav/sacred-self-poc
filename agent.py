@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing truth: three one-sentence closing drafts (5 to 9 words) that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
+        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing truth: three one-sentence closing drafts ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
@@ -44,7 +44,7 @@ class LoveJoyCard(Card):
     """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
 
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three one-sentence drafts of 5 to 9 words about the person, no echo of the hook, the chosen one), swap test."
+        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three one-sentence drafts of {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words about the person, no echo of the hook, the chosen one), swap test."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
@@ -86,7 +86,7 @@ def word_count(text: str) -> int:
 
 def check_hook_length(hook: str) -> None:
     n = word_count(hook)
-    if not config.HOOK_MIN_WORDS <= n <= config.HOOK_MAX_WORDS:
+    if not config.HOOK_MIN_WORDS <= n <= config.HOOK_MAX_WORDS + config.WORD_LIMIT_SLACK:
         raise ModelRetry(
             f"The hook has {n} words. Write it in {config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words."
         )
@@ -94,7 +94,7 @@ def check_hook_length(hook: str) -> None:
 
 def check_expanded(expanded: str) -> None:
     n = word_count(expanded)
-    if n > config.EXPANDED_MAX_WORDS:
+    if n > config.EXPANDED_MAX_WORDS + config.WORD_LIMIT_SLACK:
         raise ModelRetry(
             f"expanded has {n} words. Drop one whole sentence to get to at most {config.EXPANDED_MAX_WORDS} words, do not trim words inside sentences."
         )
@@ -105,7 +105,7 @@ def check_expanded(expanded: str) -> None:
 def check_practise(practise: str, perspective: str | None = None) -> None:
     low, high = config.practise_words(perspective)
     n = word_count(practise)
-    if not low <= n <= high:
+    if not low <= n <= high + config.WORD_LIMIT_SLACK:
         raise ModelRetry(
             f"practise has {n} words. Write it in {low}-{high} words, following the Practise rules of your perspective."
         )
@@ -117,7 +117,7 @@ def check_closing(closing: str) -> None:
     n = word_count(text)
     if (
         "\n" in text
-        or not config.CLOSING_MIN_WORDS <= n <= config.CLOSING_MAX_WORDS
+        or not config.CLOSING_MIN_WORDS <= n <= config.CLOSING_MAX_WORDS + config.WORD_LIMIT_SLACK
         or re.search(r"[.!]\s+\S", text)
     ):
         raise ModelRetry(

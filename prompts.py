@@ -258,35 +258,47 @@ EXAMPLES_V4: list[dict] = [
 
 
 # Assuring, encouraging v5 cards, rewritten from client feedback in feedback.md. Practise is one
-# action; the closing is its own field. Hook 25-30, expanded 35-50, practise 30-49, closing 5-9 words.
+# action; the closing is its own field. Hook 25-30, expanded 35-50, practise 30-49, closing 5-10 words.
 EXAMPLES_V5: list[dict] = [
     {
         'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
-        'expanded': 'Saying no may have started to feel unhelpful. Are the two really the same? When you silently accept more than you can manage, others never see what you carry. Your manager sets priorities, and you communicate your capacity. Be willing to have the honest conversation.',
-        'hook': 'Your willingness to help is a real strength. Being dependable does not mean being endlessly available, so contribute wholeheartedly while stating honestly what you can realistically carry.',
-        'practise': 'The next time extra work arrives, show your manager your current commitments and say: "I\'d like to take this up. Here is what I am working on. Let\'s decide what takes priority."',
+        'expanded': 'Saying no may have started to feel unhelpful. Are the two really the same? When you silently accept more than you can manage, nobody sees what you carry.\n\nYour manager sets priorities, and your part is to share your capacity. Be willing to have the honest conversation.',
+        # Opening: a reversal.
+        'hook': 'Being dependable was never the same as being endlessly available. Your willingness to help is a real strength, so contribute wholeheartedly and say honestly what you can carry.',
+        'practise': 'The next time extra work arrives, instead of accepting it in silence, show your manager your current commitments.\n\nYou can say: "I\'d like to take this up. Here is what I am working on. Let us decide together what comes first."\n\nRepeat this each time.',
         'closing': 'Responsibility is honouring what you commit to.',
     },
     {
         'thought': "My 14-year-old son is always on his phone. He never starts his homework unless I remind him ten times. I'm tired of constantly pushing him.",
-        'expanded': 'Your reminders come from care. Yet his homework has become your job to remember, start and supervise. He needs room for manageable mistakes and what they teach. Be willing to tolerate some imperfect days while he builds the ability. Your role is to prepare him to carry it.',
-        'hook': 'You want your son to become responsible. Your constant reminders may be taking away the chance he needs to practise it, so be willing to loosen your hold.',
-        'practise': 'Today, agree on a homework routine with your son for the next three days and let him choose his own reminder. Say: "I\'d like you to take charge of this. I\'m here if you need help." Then step back.',
-        'closing': 'Trusting someone to learn is a greater gift.',
+        'expanded': 'Care sits behind every reminder. Yet his homework has become your job to remember, start and supervise.\n\nHe grows through his own mistakes. Be willing to accept some imperfect days while he builds the ability. Your role is to prepare him to carry it.',
+        # Opening: the person's own action, in their nouns.
+        'hook': 'Reminding him ten times shows how much you want your son to become responsible. Now loosen your hold and give him the chance to practise it himself.',
+        'practise': 'Within 2 days, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
+        'closing': 'Trust lets a person grow into responsibility.',
     },
     {
         'thought': "I'm 38 and learning to drive for the first time. I feel embarrassed making mistakes, especially when younger people learn so quickly.",
-        'expanded': 'Perhaps the embarrassment is not about mistakes. It is about expecting that at your age you should already know this. But age gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
-        'hook': 'You gave yourself permission to learn something new at 38, and that takes courage. Do not take that freedom away by expecting expert performance. Enjoy being a beginner!',
-        'practise': 'At your next lesson, give yourself permission to be a beginner. Choose one manoeuvre you struggle with and ask your instructor to help you practise it. Receive corrections without defending or judging yourself, and notice one small improvement.',
+        'expanded': 'Every learner makes mistakes. What weighs on you is the expectation that at your age you should already know this.\n\nBut age gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
+        # Opening: an invitation in an active verb.
+        'hook': 'Step in as a beginner and enjoy it. Learning to drive at 38 shows real courage, so do not take that freedom away by expecting expert performance!',
+        'practise': 'At your next lesson, instead of hiding what you find hard, choose one manoeuvre you struggle with and ask your instructor to help you practise it.\n\nYou can say: "I want to get this one right. Please show me again."\n\nThen take each correction as part of learning.',
         'closing': 'Learning begins when you stop needing to look knowledgeable.',
     },
     {
         'thought': "I don't feel connected to God anymore. Earlier I used to pray with so much devotion. Now everything feels mechanical, and I feel guilty.",
-        'expanded': 'Prayer once filled your heart with devotion, and you cherish that. But has the memory become an expectation of how every prayer must feel? When the feeling does not return, you judge your own devotion. Be willing to pray even when nothing extraordinary happens.',
-        'hook': 'Your earlier devotion shows real depth. Be willing to meet God as you are today, without demanding a particular feeling, and let sincerity lead you.',
-        'practise': 'For the next seven days, spend a few minutes speaking to God without a fixed prayer or trying to recreate an earlier experience. Simply say what is in your heart, even: "Today I do not feel much, but I am here."',
+        'expanded': 'Prayer once filled your heart with devotion, and you cherish that. But has the memory become an expectation of how every prayer must feel?\n\nWhen the feeling does not return, you judge your own devotion. Be willing to pray even when nothing extraordinary happens.',
+        # Opening: a truth the moment reveals.
+        'hook': 'Devotion was never measured by feeling. Your earlier prayer shows real depth, so meet God fully as you are today and let sincerity lead you.',
+        'practise': 'For the next seven days, instead of trying to recreate an earlier experience, spend five minutes speaking to God without a fixed prayer.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
         'closing': 'Devotion free of expectation makes any moment an offering.',
+    },
+    {
+        'thought': "My friends are getting placed, but I'm still unemployed.",
+        'expanded': 'Their offers take nothing from your chances. Each placement shows what employers are looking for right now.\n\nBe willing to learn from someone ahead of you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.',
+        # Opening: one ordinary image.
+        'hook': 'A door that opens for a friend shows the doors are real. Learn from how your friends got placed, and step toward the next opening with purpose!',
+        'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
+        'closing': "Another person's success lights your own way.",
     },
 ]
 

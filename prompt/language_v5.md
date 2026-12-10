@@ -26,7 +26,7 @@ Do not:
 - Explain psychology or give coping advice: no stress, self-care, mindset, momentum, motivation, nervous system, "sustainable routine".
 - Use pep-talk hype: fire, pump, level up, crush it, "go again" as the main message.
 - Shrink the message with diminishers: "a little", "one small thing", "you deserve".
-- Use any word of worship, faith, prayer, holy books, holy people, spirits or the afterlife, or terms from other languages.
+- Use any word of worship, faith, prayer, holy books, holy people, spirits or the afterlife, or terms from other languages. Exception: if the person wrote a faith word (God, prayer, devotion), you may use that same word, and only that word.
 - Make health, brain or science claims.
 - Say that what happened was for the best or meant to be.
 
