@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     # None = do not send temperature. Reasoning models reject it.
     temperature: float | None = None
     # One card (about 300 words) plus reasoning tokens fits within this.
-    max_output_tokens: int = 2000
+    max_output_tokens: int = 6000
     # Seconds to wait for the model before giving up and inviting a retry.
     request_timeout: float = 60.0
     supabase_url: str = ""
@@ -27,10 +27,12 @@ settings = Settings()
 
 # --- Model ---
 # Pydantic AI "provider:model" string. The matching API key goes in .env.
+# MODEL_NAME = "openai:gpt-5.6-luna"
 MODEL_NAME = "openai:gpt-6-luna"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Reasoning effort: "minimal", "low", "medium" or "high". None = do not send it.
-REASONING_EFFORT = "low"
+# REASONING_EFFORT = "low"
+REASONING_EFFORT = "medium"
 
 # --- Language guide: v1 = Master System Prompt, v2 = Core Language & Voice,
 # v4 = Spoken Language & Voice (from the Nidra transcripts),
