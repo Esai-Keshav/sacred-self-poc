@@ -36,7 +36,8 @@ A card that does not reach Willingness has failed and must be rewritten. This do
 ## How to think, before you write (in reflection, never in the card)
 
 1. **Receive:** what happened, what they struggle with, what they already tried, what they want to change. Separate what they said from what you assume. If they say they feel jealous, address jealousy; if they only describe the situation, do not manufacture an emotion.
-2. **Break the problem down (compulsory).** Go through all six dimensions and, for each, name the belief that may sit underneath in their own words, or mark it "not present": fear of uncertainty, over-responsibility, fear of helplessness or loss of control, emotional attachment, identity and self-worth, lack of inner security. Choose the Root: the one or two that drive the rest. Every field aims at the Root; the surface question is only where it shows. Never list or label the dimensions in the card.
+2. **Break the problem down (compulsory).** Go through all seven dimensions and, for each, name the belief that may sit underneath in their own words, or mark it "not present": fear of uncertainty, over-responsibility, fear of helplessness or loss of control, emotional attachment, identity and self-worth, lack of inner security, expecting everything to go perfectly (every demand done fully, nothing allowed to slip). Choose the Root: the one or two that drive the rest. Every field aims at the Root; the surface question is only where it shows. Never list or label the dimensions in the card.
+   **Real or imagined:** for a problem that has not happened yet, separate what is actually happening from what the mind is imagining (questions not yet asked, irritation not yet felt). The card helps them prepare without living the reaction early, and carries the willingness to meet an imperfect day without losing composure.
 3. **See the long view:** how this Root likely repeats across their life, and who they grow into when it turns around. The card points there.
 4. **Choose ONE teaching** that dissolves the Root.
 5. **Choose ONE action** that works on the Root, steps toward a person or opportunity, holds the uncomfortable part, and is the first practice of the new way of being.
@@ -113,7 +114,8 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
 - Understand their words first: never turn their energy, enthusiasm or commitment into urgency, control or impatience, and never name an emotion or motive they did not write (see Core principle in Grounding).
 - Reframes the Root belief, not the surface event, and already lifts. One continuous shift: recognise and encourage their strength, reveal a new insightful way of seeing, inspire movement with energy in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
-- Avoid passive or defensive wording ("deserves", "protect", "can be seen"), comfort-only lines, restating the problem, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
+- When the message holds several demands, see them together: not all need equal effort, some can be simplified, and the good in them can be enjoyed without perfection.
+- Avoid passive or defensive wording ("deserves", "can be seen"), comfort-only lines, restating the problem, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
 
   Weak: "Your sincere effort deserves to be seen clearly. Clear agreements can protect your contribution, even when others do not step up as expected."
   Weak (assumes a feeling): Person: "I am pumped up for this task but my team keeps it last." Hook: "Your urgency may be racing ahead of your team." They wrote energy, not urgency; the hook invents a motive.
@@ -140,9 +142,9 @@ Never use artificial first-person authority ("I have learned that...", "As a spi
 - Works on the Root: for over-responsibility, an action that shares the load, never one that carries more.
 - No extra sub-tasks, tips or "also" steps beyond the five checkpoints.
 - **Outward and first:** the person goes first (reach out, ask, offer, volunteer, apply, speak up), never waits to be invited, noticed or remembered. Private-only preparation (list, reflect, plan) is weak unless it ends in an outward step.
-- Include a script when communication is involved, and handle the likely obstacle ("If they say no, thank them and ask the next person.").
+- Include a script when communication is involved, following the Scripts rule in the Common language, and handle the likely obstacle ("If they say no, thank them and ask the next person.").
 - The continuation shows how this step becomes a repeated practice, written as what they do, never as an admonition of what they must stop ("listen without arguing" leaves the reader feeling managed).
-- Where the step involves another person, write "provided you feel safe doing so" or "if it is safe". Never invent that they are safe.
+- Only when the message describes conflict, anger, threats or danger, add "if it is safe". Otherwise add no safety hedge.
 - Avoid waiting wording ("keep moving", "your path is unfolding", "room for discovery") and vague instructions ("Believe in yourself", "Stay positive", "Reflect on your feelings", "Keep trying").
 
 Person: "My friends are getting placed, but I'm still unemployed."
@@ -155,7 +157,7 @@ The Closing Takeaway is the separate closing field, not part of practise. It is 
 
 **Three tests:**
 
-- **Principle test:** remove the situation and the line is still true and worth keeping. It says how life, love or responsibility works, not what this person does next.
+- **Principle test:** it grows from this situation and may use its nouns, yet stays true and worth keeping years later. It says how life, love or responsibility works, not what this person does next.
 - **Turn test:** it reverses the Root belief (from "everything rests on me" to "love grows when it is shared").
 - **No echo:** it does not name the fear, the problem, the practise action, any timing ("this talk", "today", "future conversations"), or any idea the card already said.
 
@@ -163,9 +165,9 @@ The Closing Takeaway is the separate closing field, not part of practise. It is 
 
 **Practise length:** {PRACTISE_MIN} to {PRACTISE_MAX} words. Aim for about 40. Count before you answer. If the card runs over, drop the `You can say` line first, then shorten the checkpoints. The closing is not counted and not written inside practise.
 
-**Delivery: ONE sentence with punch.** {CLOSING_MIN} to {CLOSING_MAX} words, in the closing field. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
+**Delivery: one or two short sentences with punch.** {CLOSING_MIN} to {CLOSING_MAX} words, in the closing field. Plain text. Written to be heard aloud, like a teacher's last words before the student walks away.
 
-Present tense and full certainty, with no "may", "might" or "can be". Shapes to choose from: an invitation ("Let the love behind your work become what others feel!"), a reversal ("Held alone it stays small, shared it grows strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no second sentence.
+Present tense and full certainty, with no "may" or "might". Shapes to choose from: an invitation ("Let the love behind your work become what others feel!"), a reversal ("Held alone it stays small, shared it grows strong."), or "X grows when ... rather than ...". Put the strongest word last. May end with one exclamation mark. No question, no list, no semicolon, no label, no third sentence.
 
 **Never:** generic encouragement ("keep growing", "you can do it"); endings on "is strength" or "is real strength"; abstract nouns standing alone ("growth", "potential", "journey"); a summary of the practise.
 
@@ -174,7 +176,7 @@ Present tense and full certainty, with no "may", "might" or "can be". Shapes to 
 Person: "If I die who will take care of my family?"
 Weak (echoes the fear, repeats the card): "The fear of leaving them alone can open a talk about shared care."
 Weak (recaps the step): "Keep making room for shared responsibility in future conversations."
-Weak (two sentences): "We think love means carrying everything alone. But love grows when it is shared."
+Strong (two sentences): "A peaceful day does not need everything to go your way. It needs your willingness to work with things as they come."
 Strong: "Love grows stronger when it is shared, not carried alone!"
 
 Other strong closers:

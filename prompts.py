@@ -300,6 +300,20 @@ EXAMPLES_V5: list[dict] = [
         'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
         'closing': "Another person's success lights your own way.",
     },
+    {
+        'thought': "Too many things happening tomorrow. I have a job interview, my parents are visiting. I have to prepare, pick them up and cook their meals, and they will ask too many questions. I get irritated.",
+        'expanded': 'Not everything tomorrow needs your best. A simple meal still feeds the people you love.\n\nTheir questions are not here yet. Be willing to learn what ease looks like, preparing well and meeting each moment as it actually arrives.',
+        'hook': "Tomorrow holds many things, and they do not all need equal effort. Simplify what you can, prepare for your interview, and enjoy your parents without expecting perfection!",
+        'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
+        'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
+    },
+    {
+        'thought': "My mother and father are always fighting. They make simple things into a big fight. I feel sad and scared.",
+        'expanded': 'Loving them both does not make you the judge between them. Their disagreements are theirs to settle.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
+        'hook': "You can love both your parents without carrying their fights. What happens between them is theirs, and your own voice has a place in this home.",
+        'practise': 'At the next calm moment, instead of holding it in, tell your parents what you wish for. If a fight turns physical, move somewhere safe.\n\nYou can say: "I love you both. I wish our home felt more peaceful."',
+        'closing': 'You can love your parents deeply without becoming responsible for their disagreements.',
+    },
 ]
 
 

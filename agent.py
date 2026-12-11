@@ -24,19 +24,19 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) closing truth: three one-sentence closing drafts ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
+        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) real or imagined: what is happening now and what is only anticipated. 8) closing truth: three closing drafts of one or two sentences ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) total that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: recognise and encourage a strength visible in the person's message, reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. May end with one exclamation mark. Do not name the task, except on a crisis card. Do not repeat the person's message."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: recognise and encourage a strength visible in the person's message, reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. May end with one exclamation mark. You may name the demands the person wrote, never the action or a deadline. Do not copy the person's message."
     )
     practise: str = Field(
         description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words, ONE single powerful sentence, the finishing line a teacher says at the door: a timeless principle the person carries for years. Do not repeat the hook, name the fear, the step or any timing."
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total, one or two short sentences, the finishing line a teacher says at the door: a realisation from this situation the person carries for years. Do not repeat the hook, name the fear, the step or any timing."
     )
 
 
@@ -44,13 +44,13 @@ class LoveJoyCard(Card):
     """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
 
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the self-image they held, the self love reveals, three one-sentence drafts of {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words about the person, no echo of the hook, the chosen one), swap test."
+        description=f"Internal thinking, never shown to the person. At most 170 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, the closing (the guarded view they held, the wider heart love opens, three drafts of one or two sentences, {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words, no echo of the hook, the chosen one), swap test."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise and encourage a strength they showed, reveal a warm, certain new way of seeing their actual concern, inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling of earlier efforts, no generic motivation, no unsupported reassurance. No task, no exclamation mark needed."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise and encourage a strength they showed, reveal a warm, certain new way of seeing their actual concern, inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling of earlier efforts, no generic motivation, no unsupported reassurance. You may name the demands they wrote, never the action or a deadline. No exclamation mark needed."
     )
 
 
@@ -112,17 +112,17 @@ def check_practise(practise: str, perspective: str | None = None) -> None:
 
 
 def check_closing(closing: str) -> None:
-    """The closing is ONE punchy sentence within the config word range."""
+    """The closing is one or two punchy sentences within the config word range."""
     text = closing.strip()
     n = word_count(text)
     if (
         "\n" in text
         or not config.CLOSING_MIN_WORDS <= n <= config.CLOSING_MAX_WORDS + config.WORD_LIMIT_SLACK
-        or re.search(r"[.!]\s+\S", text)
+        or len(re.findall(r"[.!]\s+(?=\S)", text)) > 1
     ):
         raise ModelRetry(
-            f"The closing has {n} words. Write ONE sentence of "
-            f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words on a single line, with punch and no second sentence."
+            f"The closing has {n} words. Write one or two sentences, "
+            f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total on a single line, with punch and no third sentence."
         )
 
 

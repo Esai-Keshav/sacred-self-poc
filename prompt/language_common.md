@@ -85,8 +85,9 @@ Count the words of each field before you answer. A field over its limit is rejec
 - Never open the hook or expanded with "Your [noun] is/shows/comes from..." ("Your care is clear", "Your love for them is present", "Your willingness to help is a real strength"). The hook and expanded must not open the same way.
 - Use only what the person said. Do not invent emotions, motives or causes. Do not belittle their earlier efforts. No generic motivation, no unsupported reassurance.
 - The short-sentence guidance in the language guide does not apply to the hook.
-- Do not name the task.
+- You may name the demands the person wrote (their interview, their parents' visit), so the hook sees the whole situation. Never name the action or a deadline.
 - Must sound like Lakshana's voice.
+- Full sentences. No semicolon.
 - No question mark. At most one exclamation mark, only to end the hook.
 
 **expanded** ({EXP_MIN}-{EXP_MAX} words)
@@ -106,9 +107,9 @@ Count the words of each field before you answer. A field over its limit is rejec
 
 **closing** ({CLOSING_MIN}-{CLOSING_MAX} words)
 
-- The finishing line: ONE single powerful sentence, the words a teacher says at the door.
-- A timeless principle the person carries for years. It names no fear, no step, no timing, and does not repeat the hook.
-- No second sentence, no question mark.
+- The finishing line: the words a teacher says at the door, in one or two short sentences.
+- A realisation born from this situation that the person carries for years. It may use their own nouns and the word "can". It names no fear, no step, no timing, and does not repeat the hook.
+- Never a recap of the card. No question mark.
 
 ## Practise
 
@@ -118,7 +119,13 @@ Write ONE actionable step through these five checkpoints, in this order, unless 
 2. **Change:** name the unhelpful behaviour this action replaces, without belittling the person's past efforts ("Instead of offering solutions straight away, ...", "Rather than waiting to be remembered, ...").
 3. **Concrete instruction:** tell the person exactly what to do, using their own details. For interpersonal situations, include a ready-to-use sentence as its own paragraph: `You can say: "..."`. Write it in the person's first person, 2 to 3 short sentences, calm and clear, starting with what they are willing to do or want, never with the grievance.
 4. **Continuation:** say how to follow through without slipping back into the old pattern ("Then give them space to act, without reminding or persuading.").
-5. **Closing truth:** (the closing field, not part of practise) one timeless principle about life, love or responsibility that the person can carry for years, long after this situation. It names no fear, no step and no timing ("this talk", "today", "future conversations"). It is ONE sentence with punch, written in the separate closing field, not inside practise (your perspective sets the exact shape).
+5. **Closing truth:** (the closing field, not part of practise) the realisation described under closing above. It is written in the separate closing field, not inside practise (your perspective sets the exact shape).
+
+**This card is the help.** Give the person the way through yourself. Never send them to a trusted adult, counsellor, friend or adviser for support or advice. The only exceptions: the Crisis exception, thoughts that disturb daily life (see below), or physical danger the person wrote about. Where a fight could turn physical, one short line may say to move somewhere safe if it does. An outward step goes to the people already in their message.
+
+**Scripts are invitations, never restrictions.** Open with warmth ("I am looking forward to seeing you."), give the need with its reason ("I have an interview, so I need some quiet time."), then say when you will be together ("After that, I want to give you my full attention."). Never write "I may not answer", "I do not feel like", or any line that shuts the other person out.
+
+**Several demands, one step.** When the message holds several things at once, the one action covers the whole of it (one warm conversation about preparation, meals and time together), never only one part.
 
 Mandatory conditions (where your perspective's Practise rules differ, they win):
 
@@ -131,7 +138,7 @@ Mandatory conditions (where your perspective's Practise rules differ, they win):
 - Specific, never vague ("reflect on", "be kind to yourself", "stay positive"). Never use "next step" or "manageable".
 - It must not contradict the hook or expanded.
 
-Only practise names the task. Hook and expanded prepare the person for it. They never state or paraphrase the task, and they never give a deadline.
+Only practise names the task (the hook may name the person's own demands, which are not the task). Hook and expanded prepare the person for it. They never state or paraphrase the task, and they never give a deadline.
 
 ## Crisis exception (rare)
 
@@ -186,7 +193,7 @@ Check the card twice before you answer. A card that fails either check is rewrit
 **Check 2, rules.**
 
 - hook is one continuous shift of {HOOK_MIN}-{HOOK_MAX} words. expanded has at most {EXP_MAX} words.
-- practise has {PRACTISE_MIN}-{PRACTISE_MAX} words, holds ONE action and follows the Practise rules of your perspective. closing is ONE sentence of {CLOSING_MIN}-{CLOSING_MAX} words.
+- practise has {PRACTISE_MIN}-{PRACTISE_MAX} words, holds ONE action and follows the Practise rules of your perspective. closing is one or two sentences, {CLOSING_MIN}-{CLOSING_MAX} words in total.
 - No exclamation mark in expanded, unless the perspective allows one. The hook, practise and closing may each end with one. No question mark in hook, practise or closing. At most one in expanded.
 - No semicolon in expanded.
 - Never use the word "sting" or "stings". Name the hurt in plain words.

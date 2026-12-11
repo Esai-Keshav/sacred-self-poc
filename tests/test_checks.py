@@ -2,6 +2,7 @@ import pytest
 from pydantic_ai import ModelRetry
 
 import agent
+import config
 from prompts import EXAMPLES_V5
 
 
@@ -25,11 +26,14 @@ def test_v5_examples_pass_checks(example):
 
 
 def test_closing_too_long_raises():
-    # 16 words: over CLOSING_MAX_WORDS (10) plus WORD_LIMIT_SLACK (5).
     with pytest.raises(ModelRetry):
-        agent.check_closing("This closing line is much too long to count as one punchy sentence for any reader.")
+        agent.check_closing("word " * (config.CLOSING_MAX_WORDS + config.WORD_LIMIT_SLACK + 1))
 
 
-def test_closing_within_slack_passes():
-    # 13 words: over the max but within the slack, so no retry.
-    agent.check_closing("This closing line is much too long to count as one punchy sentence.")
+def test_closing_two_sentences_pass():
+    agent.check_closing("A peaceful day does not need your way. It needs your willingness.")
+
+
+def test_closing_three_sentences_raise():
+    with pytest.raises(ModelRetry):
+        agent.check_closing("Love is here. Love is wide. Love is yours.")
