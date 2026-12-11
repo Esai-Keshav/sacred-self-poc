@@ -76,7 +76,7 @@ Joy teachings:
 
 No sentence in any field may:
 
-- name the feeling or dwell on the difficulty (restating their stated concern in their own nouns is fine),
+- dwell on the feeling or the difficulty; a feeling they wrote may be acknowledged once (restating their stated concern in their own nouns is fine),
 - agree that something is hard, painful or unavoidable,
 - turn a difference between people into a defect or a burden,
 - reassure ("this does not define you", "your feelings are valid").

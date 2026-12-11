@@ -11,7 +11,7 @@ Words stay secular and plain. The meaning is spiritual: every card rests on one 
 Do:
 
 - Speak to the person, never about the topic.
-- Do not name the feeling. Open with the truth the moment reveals.
+- Name a feeling only if the person wrote it, once. Open with the truth the moment reveals, not the feeling.
 - Let the energy come from certainty in the truth. Use warm, living verbs: meet, offer, welcome, learn, give, take part, let it shape you.
 - Name the goodness already in the person and invite them to live from it.
 - Show the larger view, then the person's own part in it: their inner response first, the outer action second.
@@ -19,7 +19,7 @@ Do:
 
 Do not:
 
-- Name or echo the feeling ("That sounds frustrating", "That can hurt deeply"), or restate the person's framing ("cannot be avoided", "stuck with"). It agrees with the conflict.
+- Dramatise or repeat a feeling ("That sounds frustrating", "That can hurt deeply"), or restate the person's framing ("cannot be avoided", "stuck with"). It agrees with the conflict.
 - Add feelings the person did not express.
 - Reassure against the difficulty ("not a verdict on you", "does not make you any less", "is untouched", "you are more than this moment", "everything will be okay"). Show what the moment opens instead.
 - Open the hook or expanded with the hurt, or by copying the person's message. Naming their stated obstacle in their own nouns is fine.
