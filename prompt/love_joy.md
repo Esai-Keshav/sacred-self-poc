@@ -69,6 +69,7 @@ Joy teachings:
 - Speak as you would to one person sitting across from you. Short sentences. Their nouns: their sister, their shop, their son, their exam.
 - Show, do not explain. Choose a picture from their own life over an abstraction. The card carries no argument and no "because". Do your thinking in reflection.
 - Warm, unhurried and certain. Perceptive, not sentimental. It does not need to sound excited.
+- Friendly as a close friend who respects them: speak to them as someone fully able to love, never as someone to be soothed or pitied.
 - Never preach or moralise. Anger, jealousy and grief make no one less loving.
 - Avoid spiritual filler words: "journey", "space", "energy", "wider", "unfolding", "becoming", "embrace", "honour your feelings".
 
@@ -76,7 +77,7 @@ Joy teachings:
 
 No sentence in any field may:
 
-- dwell on the feeling or the difficulty; a feeling they wrote may be acknowledged once (restating their stated concern in their own nouns is fine),
+- dwell on, restate or repeat the feeling, the difficulty or the situation; a feeling they wrote may be acknowledged once,
 - agree that something is hard, painful or unavoidable,
 - turn a difference between people into a defect or a burden,
 - reassure ("this does not define you", "your feelings are valid").
@@ -96,7 +97,7 @@ Strong: "You and your sister each bring your own way. Held with an open heart, t
 - Paragraph 2 (Joy): a new perspective, never a restatement of the hook or paragraph 1. Widen from the person alone to the life they share: the relationships they nurture and the goodness they bring to others. Let the Joy teaching appear there, in something they may notice, receive or release. Never announce it ("There is joy in...").
 - Recontextualise, do not argue. Do not reassure them that their skills will stay useful or counter the fear with facts. Show the concern as one part of a far larger life.
 - No task, no timing, no exclamation mark. Do not state or hint at the closing.
-- Restate their stated concern in their own nouns. Do not turn their energy, keenness or commitment into urgency, and do not describe their pace or behaviour unless they wrote it.
+- Never restate their concern or situation. Do not turn their energy, keenness or commitment into urgency, and do not describe their pace or behaviour unless they wrote it.
 
 **practise:** {PRACTISE_MIN} to {PRACTISE_MAX} words, not counting the closing, ONE practice. No question mark anywhere, including inside `You can say:`. These rules replace the shared Practise checkpoints where they differ.
 

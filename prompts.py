@@ -264,7 +264,7 @@ EXAMPLES_V5: list[dict] = [
         'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
         'expanded': 'Saying no may have started to feel unhelpful. Are the two really the same? When you silently accept more than you can manage, nobody sees what you carry.\n\nYour manager sets priorities, and your part is to share your capacity. Be willing to have the honest conversation.',
         # Opening: a reversal.
-        'hook': 'Being dependable was never the same as being endlessly available. Your willingness to help is a real strength, so contribute wholeheartedly and say honestly what you can carry.',
+        'hook': 'Being dependable was never the same as being endlessly available. Contribute wholeheartedly, and say honestly what you can carry, so your best work reaches the people who need it!',
         'practise': 'The next time extra work arrives, instead of accepting it in silence, show your manager your current commitments.\n\nYou can say: "I\'d like to take this up. Here is what I am working on. Let us decide together what comes first."\n\nRepeat this each time.',
         'closing': 'Responsibility is honouring what you commit to.',
     },
@@ -272,13 +272,13 @@ EXAMPLES_V5: list[dict] = [
         'thought': "My 14-year-old son is always on his phone. He never starts his homework unless I remind him ten times. I'm tired of constantly pushing him.",
         'expanded': 'Care sits behind every reminder. Yet his homework has become your job to remember, start and supervise.\n\nHe grows through his own mistakes. Be willing to accept some imperfect days while he builds the ability. Your role is to prepare him to carry it.',
         # Opening: the person's own action, in their nouns.
-        'hook': 'Reminding him ten times shows how much you want your son to become responsible. Now loosen your hold and give him the chance to practise it himself.',
+        'hook': 'Responsibility grows when it is handed over, not reminded into place. Loosen your hold, and give your son the chance to practise carrying it himself!',
         'practise': 'Within 2 days, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
         'closing': 'Trust lets a person grow into responsibility.',
     },
     {
         'thought': "I'm 38 and learning to drive for the first time. I feel embarrassed making mistakes, especially when younger people learn so quickly.",
-        'expanded': 'Every learner makes mistakes. What weighs on you is the expectation that at your age you should already know this.\n\nBut age gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
+        'expanded': 'Every learner makes mistakes. Expecting to know it all by this age is a measure no learner has ever met.\n\nAge gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
         # Opening: an invitation in an active verb.
         'hook': 'Step in as a beginner and enjoy it. Learning to drive at 38 shows real courage, so do not take that freedom away by expecting expert performance!',
         'practise': 'At your next lesson, instead of hiding what you find hard, choose one manoeuvre you struggle with and ask your instructor to help you practise it.\n\nYou can say: "I want to get this one right. Please show me again."\n\nThen take each correction as part of learning.',
@@ -296,14 +296,14 @@ EXAMPLES_V5: list[dict] = [
         'thought': "My friends are getting placed, but I'm still unemployed.",
         'expanded': 'Their offers take nothing from your chances. Each placement shows what employers are looking for right now.\n\nBe willing to learn from someone ahead of you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.',
         # Opening: one ordinary image.
-        'hook': 'A door that opens for a friend shows the doors are real. Learn from how your friends got placed, and step toward the next opening with purpose!',
+        'hook': 'A door that opens for someone else shows the doors are real. Ask how they walked through it, and step toward the next opening with purpose!',
         'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
         'closing': "Another person's success lights your own way.",
     },
     {
         'thought': "Too many things happening tomorrow. I have a job interview, my parents are visiting. I have to prepare, pick them up and cook their meals, and they will ask too many questions. I get irritated.",
         'expanded': 'Not everything tomorrow needs your best. A simple meal still feeds the people you love.\n\nTheir questions are not here yet. Be willing to learn what ease looks like, preparing well and meeting each moment as it actually arrives.',
-        'hook': "Tomorrow holds many things, and they do not all need equal effort. Simplify what you can, prepare for your interview, and enjoy your parents without expecting perfection!",
+        'hook': 'Not everything on a full day needs equal effort. Simplify what you can, prepare well for what matters most, and enjoy the people you love without expecting perfection!',
         'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
         'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
     },
@@ -313,6 +313,14 @@ EXAMPLES_V5: list[dict] = [
         'hook': "You can love both your parents without carrying their fights. What happens between them is theirs, and your own voice has a place in this home.",
         'practise': 'At the next calm moment, instead of holding it in, tell your parents what you wish for. If a fight turns physical, move somewhere safe.\n\nYou can say: "I love you both. I wish our home felt more peaceful."',
         'closing': 'You can love your parents deeply without becoming responsible for their disagreements.',
+    },
+    {
+        'thought': "I have been training in my sport for 5 years with my coach and I have never won. I feel demotivated and keep asking why I should continue.",
+        'expanded': 'Winning may have become the reason you play, not something you work towards. But victory and purpose are not the same.\n\nLook honestly at your results, and at your wish to continue. Be willing to discover whether your sport needs renewed purpose, a different approach or a different direction.',
+        # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
+        'hook': 'Winning and purpose were never the same thing. Before you choose to quit or continue, rediscover what draws you to this sport and measure your progress with honest eyes!',
+        'practise': 'This week, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try for a month before you decide.',
+        'closing': 'Let purpose, not the scoreboard alone, guide your commitment!',
     },
 ]
 
