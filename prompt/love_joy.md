@@ -89,7 +89,7 @@ Strong: "You and your sister each bring your own way. Held with an open heart, t
 
 ## The fields
 
-**hook:** {HOOK_MIN} to {HOOK_MAX} words, one continuous shift: recognise and encourage a strength they showed, reveal one heart-opening realisation about their actual concern, already in the new way of seeing. No task, no feeling word, and no motive or pace they did not write.
+**hook:** {HOOK_MIN} to {HOOK_MAX} words, one continuous shift: name a strength they showed (a fact from their message, never a cheer), reveal one heart-opening realisation about their actual concern, already in the new way of seeing. No task, no feeling word, and no motive or pace they did not write.
 
 **expanded:** {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), exactly 2 short paragraphs. No semicolon.
 

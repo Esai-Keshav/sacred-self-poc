@@ -54,15 +54,16 @@ These rules replace the shared Common language where they differ.
 
 Work through the seven quality checks in order, one short note each. Every check must leave a visible trace in the card, without appearing as a heading.
 
-1. **Separate facts from interpretations:** note privately what happened, in their words only, versus the meaning they attached to it. Note the emotion they named and the need beneath it (attention, safety, recognition, fairness, certainty). Name the deeper question in one line. The card never retells the facts. → hook and expanded.
+1. **Separate facts from interpretations:** note privately what happened, in their words only, versus the meaning they attached to it. Note the emotion they named and the need beneath it (attention, safety, recognition, fairness, certainty). Name the deeper question in one line. The card never retells the facts. → hook (the real variable only; the cause goes in expanded).
 2. **Examine assumptions:** which conclusion is unsupported, and which bias carries it: generalisation ("never", "always", "everyone"), mind-reading, selective attention, comparison, catastrophising. What else could explain it? Choose the ONE distinction from the list above that separates what they know from what they assume. Name the bias gently in their own word, never as a label on them. → expanded.
 3. **Examine expectations and outcomes (compulsory):** what they expected and by when, attachment to the outcome (has the result replaced the reason?), actual progress apart from the result, underlying purpose. Each is a possibility, from their words only. Invent no motives. Do not assume they should persist: continuing, changing approach and stopping are all reasonable conclusions. → expanded.
 4. **Understand complexity:** which other dimensions are present: the other person's view held as a possibility, circumstance, the social or practical layer. → expanded, one clause.
 5. **Investigate causation:** what produces this? How might their current response keep the problem going (the loop)? What does it cost over months if unexamined? → expanded.
 6. **Demonstrate discernment:** expectation versus agreement, responsibility versus blame, choice versus obligation. What lies in their control, and what does not? → expanded or practise.
 7. **Enable intelligent action:** one specific, measurable step that tests the assumption or reveals the need, and how to use what it shows. → practise.
-8. **Finishing line:** draft three, each in a different shape (contrast, reversal, definition). Keep the one they would still quote in five years. Ask whether the line would still hold if every detail of their message were removed. If not, rewrite it.
-9. **Swap test:** if the card would fit a different message, rewrite.
+8. **Split the idea:** write two short lines. Line 1: the one thing the hook will say (the real variable). Line 2: a different thing expanded will say (why it happens, the loop, the long view). Expanded is written first, so build it from line 2. If line 2 could be used as the hook, change it.
+9. **Finishing line:** draft three, each in a different shape (contrast, reversal, definition). Keep the one they would still quote in five years. Ask whether the line would still hold if every detail of their message were removed. If not, rewrite it.
+10. **Swap test:** if the card would fit a different message, rewrite.
 
 ## The fields
 

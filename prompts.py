@@ -69,7 +69,7 @@ EXAMPLES_V4: list[dict] = [
         "expanded": (
             "The day ends. The work is done. And nobody mentions it. After enough evenings "
             "like that, you start to wonder if anyone is looking. There is nothing wrong in "
-            "wanting a thank you.\n\n"
+            "noticing that.\n\n"
             "Maybe your husband has stopped noticing. Maybe the words do not come easily. "
             "How your husband responds is not yours to carry. But your need can stay soft "
             "and steady, without any fight at all."
@@ -302,21 +302,21 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "Too many things happening tomorrow. I have a job interview, my parents are visiting. I have to prepare, pick them up and cook their meals, and they will ask too many questions. I get irritated.",
-        'expanded': 'Not everything tomorrow needs your best. A simple meal still feeds the people you love.\n\nTheir questions are not here yet. Be willing to learn what ease looks like, preparing well and meeting each moment as it actually arrives.',
+        'expanded': 'A simple meal still feeds the people you love. Good enough is a real standard.\n\nTheir questions are not here yet. Be willing to learn what ease looks like, preparing well and meeting each moment as it actually arrives.',
         'hook': 'Not everything on a full day needs equal effort. Simplify what you can, prepare well for what matters most, and enjoy the people you love without expecting perfection!',
         'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
         'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
     },
     {
         'thought': "My mother and father are always fighting. They make simple things into a big fight. I feel sad and scared.",
-        'expanded': 'Loving them both does not make you the judge between them. Their disagreements are theirs to settle.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
+        'expanded': 'Taking a side is not what love asks of you. A child\'s place is beside the family, not between two people.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
         'hook': "You can love both your parents without carrying their fights. What happens between them is theirs, and your own voice has a place in this home.",
         'practise': 'At the next calm moment, instead of holding it in, tell your parents what you wish for. If a fight turns physical, move somewhere safe.\n\nYou can say: "I love you both. I wish our home felt more peaceful."',
         'closing': 'You can love your parents deeply without becoming responsible for their disagreements.',
     },
     {
         'thought': "I have been training in my sport for 5 years with my coach and I have never won. I feel demotivated and keep asking why I should continue.",
-        'expanded': 'Winning may have become the reason you play, not something you work towards. But victory and purpose are not the same.\n\nLook honestly at your results, and at your wish to continue. Be willing to discover whether your sport needs renewed purpose, a different approach or a different direction.',
+        'expanded': 'A scoreboard counts only one thing. Look honestly at what first drew you in, and at what five years of training have actually changed in you.\n\nBe willing to discover whether your sport needs renewed purpose, a different approach or a different direction.',
         # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
         'hook': 'Winning and purpose were never the same thing. Before you choose to quit or continue, rediscover what draws you to this sport and measure your progress with honest eyes!',
         'practise': 'This week, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try for a month before you decide.',

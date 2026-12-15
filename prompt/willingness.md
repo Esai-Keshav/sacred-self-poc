@@ -123,7 +123,7 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 **hook**
 
 - Understand their words first: never turn their energy, enthusiasm or commitment into urgency, control or impatience, and never name an emotion or motive they did not write (see Core principle in Grounding).
-- Reframes the Root belief, not the surface event, and already lifts. One continuous shift: recognise and encourage their strength, reveal a new insightful way of seeing, inspire movement with energy in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
+- Reframes the Root belief, not the surface event, and already lifts. One continuous shift: name their strength (a fact from their message, never a cheer), reveal a new insightful way of seeing, inspire movement with energy in active verbs, never reassurance. {HOOK_MIN} to {HOOK_MAX} words in total.
 - When the message holds several demands, see them together: not all need equal effort, some can be simplified, and the good in them can be enjoyed without perfection.
 - Avoid passive or defensive wording ("deserves", "can be seen"), comfort-only lines, restating or repeating the problem or their feelings in any form, abstract promises about paths or journeys. May end with one exclamation mark when it adds fire.
 
