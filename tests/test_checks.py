@@ -42,7 +42,7 @@ def test_closing_three_sentences_raise():
 @pytest.mark.parametrize("perspective", list(TEACHING_SECTIONS))
 def test_all_teachings_reach_the_prompt(perspective):
     entries = teachings(perspective).split("\n#### ")[1:]
-    assert [int(e.split(".")[0]) for e in entries] == list(range(1, 22))
+    assert [int(e.split(".")[0]) for e in entries] == list(range(1, 23))
     for entry in entries:
         for field in ("Teaching:", "Pick when:", "Voice:", "Not for:", "Source:"):
             assert field in entry, (entry.splitlines()[0], field)

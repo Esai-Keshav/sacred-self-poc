@@ -30,7 +30,7 @@ class Card(BaseModel):
         description='Never shown. The chosen teaching as part and number with its name, e.g. "D-4 Hold plans gently". If none fits, "D-NEW: <one sentence>" inside the chosen part. "none" on a crisis card.'
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Paragraph 1 opens with the chosen teaching, said through their own belief word, never with the hurt. Paragraph 2 shows it in their life. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Paragraph 1 opens with the chosen teaching, said through their own belief word, never with the hurt and never by denying the belief word. Paragraph 2 shows it in their life. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
         description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: name a strength visible in the person's message (a fact from it, never a cheer), reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. No semicolon and no quotation marks. May end with one exclamation mark. You may name the demands the person wrote, never the action or a deadline. Do not copy the person's message."
@@ -39,7 +39,7 @@ class Card(BaseModel):
         description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total, one or two short sentences, the finishing line a teacher says at the door: a realisation from this situation the person carries for years. Do not repeat the hook, name the fear, the step or any timing."
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total, one punchy sentence (two only when the second turns the first), the finishing line a teacher says at the door: it lands on this message's root belief, so it could close no other card. Never a permission line like 'can sit beside', 'room for' or 'can hold both'. Do not repeat the hook, name the fear, the step or any timing."
     )
 
 

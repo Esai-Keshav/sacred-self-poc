@@ -68,7 +68,7 @@ EXPANDED_MIN_WORDS = 35
 EXPANDED_MAX_WORDS = 50
 PRACTISE_MIN_WORDS = 30
 PRACTISE_MAX_WORDS = 49
-CLOSING_MIN_WORDS = 5
+CLOSING_MIN_WORDS = 9
 CLOSING_MAX_WORDS = 22
 # Words allowed over any field's max before the validator asks for a retry.
 WORD_LIMIT_SLACK = 8

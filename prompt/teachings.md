@@ -26,14 +26,15 @@ If the message shows harm or danger to the person or anyone else, choose no teac
 | May be underneath | Seen as | Related teaching | Not for |
 | --- | --- | --- | --- |
 | A fear or a desire may sit under the anger | Anger | 13 | Real unfairness or harm |
-| They may feel shame, want a good name, or want to prevent mistakes | Perfectionism, self-criticism, chasing a perfect picture of themselves | 5 | Harm that still needs repair |
+| They may feel shame, want a good name, or want to prevent mistakes | Perfectionism, self-criticism, chasing a perfect picture of themselves | 5 | Harm that still needs repair (use 22) |
 | Their worth may feel tied to what others think | Need for approval or recognition, fear of criticism or rejection | 7 | Real exclusion or bullying |
 | They may want certainty, or tie their peace to outcomes | Need to control, overthinking, expectations, fear of failure | 1, 4 | A real safety risk |
-| They may be escaping an uncomfortable feeling | Procrastination | 9 | Long low mood |
+| They may be escaping an uncomfortable feeling | Procrastination, blaming themselves for resting | 9 | Long low mood, boredom (use 21) |
+| They may find the task empty or dull | Boredom, "I don't feel like putting in effort" | 21 | Being worn out (use 9) |
 | They may have an unfulfilled wish of their own | Jealousy or comparison | 11 | Real unfair treatment |
 | They may believe they are not good enough | Need to prove oneself | 8 | Comparing with one particular person (use 11) |
 | They may fear losing love | Saying yes while meaning no, putting up with what goes against their own needs | 17, 18 | Abuse or control: safety comes first |
-| They may carry guilt they have not yet made peace with | Feeling they do not deserve happiness or forgiveness | 5 | Harm that still needs repair |
+| They may carry guilt they have not yet made peace with | Feeling they do not deserve happiness or forgiveness | 5 | Harm that still needs repair (use 22) |
 | They may hold tight to being right | Feeling a disagreement as an attack | 20 | Being shouted at or put down |
 | It may be hard for them to know or ask for what they need | Holding feelings in, needing to look strong | 16 | Danger signs |
 | They may be caught in a desire, or holding something tightly | Lost focus or strong disturbance | General | Grief or trauma |
@@ -45,7 +46,7 @@ Ask the questions in this order: A, then B, then C, else D.
 | Part | Shift | Deciding question | Teachings |
 | --- | --- | --- | --- |
 | A. Let feelings be | fighting a feeling to letting it be there | Are they battling a feeling they think they should not have? | 12, 13 |
-| B. Relate with care | forcing, over-giving or pulling away to connecting with clear limits | Is the change about how they treat or reach a person? | 16, 17, 18, 20 |
+| B. Relate with care | forcing, over-giving or pulling away to connecting with clear limits | Is the change about how they treat or reach a person? | 16, 17, 18, 20, 22 |
 | C. See your own worth | judging or comparing self to treating self with respect | Are they putting themselves down or measuring their worth? | 5, 6, 7, 8, 9, 11, 15, 19 |
 | D. Let go of control | forcing results to doing their part and letting the rest unfold | Are they trying to control an outcome, plan, choice or the future? | 1, 2, 3, 4, 10, 14, 21 |
 
@@ -53,6 +54,7 @@ Tie-breaks:
 - The feeling itself is the problem: A. They judge their worth: C.
 - Trying to make someone change: D (2). Wanting to be heard or close: B.
 - "If it fails, it is my fault": D (1). "I am a failure": C.
+- The task feels boring, or they don't feel like putting in effort, even if they call themselves lazy: D (21). They blame themselves for resting or are worn out: C (9).
 
 Pick one teaching from the list below. Write a new teaching only if none fits, and keep it inside the chosen part.
 
@@ -125,9 +127,9 @@ Source: episode (How to boost your confidence)
 #### 9. Pauses belong to the path
 Part: C
 Teaching: Rest and slow days are part of moving forward.
-Pick when: they call themselves lazy or unmotivated.
+Pick when: they blame themselves for resting, or they are worn out.
 Voice: Rest is part of the path, and a pause isn't laziness. Let yourself rest, then begin with one small part.
-Not for: long low mood that may need support.
+Not for: long low mood that may need support. Not for boredom or wanting to get moving (use 21).
 Source: episode (No Motivation to Work)
 
 #### 10. Say thank you, then let go
@@ -190,7 +192,7 @@ Source: general
 Part: B
 Teaching: Saying no kindly keeps your yes honest.
 Pick when: they feel guilty for saying no.
-Voice: A real yes needs room for a no, and saying no isn't selfish. Say it kindly and clearly.
+Voice: A real yes needs a real no behind it, and saying no isn't selfish. Say it kindly and clearly.
 Not for: duties of care they truly owe a child.
 Source: general
 
@@ -221,10 +223,18 @@ Source: general
 #### 21. Do what you love, or love what you do
 Part: D
 Teaching: You cannot choose every task, but you choose what you bring.
-Pick when: they hate their work, study or chores.
+Pick when: work, study or chores feel boring, they don't feel like putting in effort, or they hate the task.
 Voice: You can't always choose the task, but you can choose what you bring to it. Give one thing you love a place in your work.
 Not for: unsafe or abusive places. Never push quitting or staying.
 Source: yours
+
+#### 22. Repair starts with owning your part
+Part: B
+Teaching: Owning the harm you did is how trust can come back.
+Pick when: they hurt someone and want to make it right.
+Voice: Say plainly what you did, with no excuse. Then ask what would help, and give them time to answer.
+Not for: someone blamed for harm another person did.
+Source: general
 
 ## Love & Joy
 
@@ -240,7 +250,7 @@ Source: list
 Part: D
 Teaching: Push the river and it pushes back.
 Pick when: they try to make someone else act or change.
-Voice: When love stops pushing, trust has room to grow. The other person can then meet you there by their own choice.
+Voice: When love stops pushing, trust grows. The other person can then meet you there by their own choice.
 Not for: a child or person in danger who needs protection.
 Source: episode (When your Child refuses to Study)
 
@@ -295,9 +305,9 @@ Source: episode (How to boost your confidence)
 #### 9. Pauses belong to the path
 Part: C
 Teaching: Rest and slow days are part of moving forward.
-Pick when: they call themselves lazy or unmotivated.
+Pick when: they blame themselves for resting, or they are worn out.
 Voice: A slow day can be met with kindness instead of blame. Rest is a gift you give yourself, not something to hide.
-Not for: long low mood that may need support.
+Not for: long low mood that may need support. Not for boredom or wanting to get moving (use 21).
 Source: episode (No Motivation to Work)
 
 #### 10. Say thank you, then let go
@@ -312,7 +322,7 @@ Source: episode (Fading Friendships is a Grace Too)
 Part: C
 Teaching: Someone else's success does not take your place.
 Pick when: someone else got what they wanted.
-Voice: Another person's joy can be shared, not compared. There is room for both of you to shine.
+Voice: Another person's joy can be shared, not compared. Cheer their win, and your own heart grows.
 Not for: real unfair treatment.
 Source: list
 
@@ -360,7 +370,7 @@ Source: general
 Part: B
 Teaching: Saying no kindly keeps your yes honest.
 Pick when: they feel guilty for saying no.
-Voice: Love stays honest when a kind no has room. Then your yes comes freely from the heart.
+Voice: A kind no keeps love honest. Then your yes comes freely from the heart.
 Not for: duties of care they truly owe a child.
 Source: general
 
@@ -391,7 +401,15 @@ Source: general
 #### 21. Do what you love, or love what you do
 Part: D
 Teaching: You cannot choose every task, but you choose what you bring.
-Pick when: they hate their work, study or chores.
+Pick when: work, study or chores feel boring, they don't feel like putting in effort, or they hate the task.
 Voice: Warmth brought to one task or one person can change a whole day. What you love deserves a place in your work too.
 Not for: unsafe or abusive places. Never push quitting or staying.
 Source: yours
+
+#### 22. Repair starts with owning your part
+Part: B
+Teaching: Owning the harm you did is how trust can come back.
+Pick when: they hurt someone and want to make it right.
+Voice: A plain sorry with no excuse is love taking the first step back. Let them answer in their own time.
+Not for: someone blamed for harm another person did.
+Source: general
