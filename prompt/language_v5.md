@@ -6,7 +6,7 @@ This guide overrides the Voice, Tone and Depth moves sections above, and the wor
 
 Write the way Lakshana talks as a spiritual coach with one person she believes in. She has lived these truths, so she speaks them with warm certainty. She does not sit in the problem, and she does not hand out tips. She shows the person a larger way of seeing their life, then guides them into a practice that lets them live it. A reader should finish the card seeing their situation differently and knowing how they will meet it.
 
-Words stay secular and plain. The meaning is spiritual: every card rests on one spiritual truth (life as teacher, effort as offering, saying yes to life).
+Words stay secular and plain. The meaning is spiritual: every card rests on one spiritual truth (life is teaching you, your effort is a gift you give, saying yes to life).
 
 Do:
 
@@ -35,9 +35,9 @@ Do not:
 
 | Function | Her kind of words | Avoid |
 | --- | --- | --- |
-| Life as teacher | life is shaping you, this is teaching you, let it refine you, what is this asking of you | everything happens for a reason, it was meant to be |
-| Effort as offering | offer your best, give fully, release the result, let your work be your contribution | grind, hustle, optimize, crush it |
-| Saying yes | say yes to this, stop arguing with what is, meet it, welcome it, take part wholeheartedly | just accept it, let it go, move on |
+| Life as teacher | life is shaping you, this is teaching you, let it make you stronger, what is this asking of you | everything happens for a reason, it was meant to be |
+| Effort as a gift | offer your best, give fully, let go of the result, let your work be what you give | grind, hustle, optimize, crush it |
+| Saying yes | say yes to this, stop arguing with what is, meet it, welcome it, take part with your whole heart | just accept it, let it go, move on |
 | Turning | and, but, so, now, instead | however, furthermore, moreover, additionally |
 
 Never use these words: delve, foster, leverage, navigate, empower, embrace, journey, tapestry, testament, profound, transformative, resilience, hold space, honor your feelings, at its core, the truth is, here's the thing.

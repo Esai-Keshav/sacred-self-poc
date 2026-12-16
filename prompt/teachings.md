@@ -13,6 +13,31 @@ If the message shows harm or danger to the person or anyone else, choose no teac
 3. Needed shift: what they need to see differently.
 4. Part, then teaching, then the teaching said with their own belief word.
 
+### What may be underneath
+
+- These are private guesses about why the person may be stuck. Use them only to help step 2, Shortcoming.
+- They are possibilities, not facts.
+- Pick at most one, and only if the person's own words support it.
+- Never state it in the card as their motive.
+- If none fits, use none.
+- It never overrides Safety first, a Not for line, or the part choice.
+- Related teaching is a hint only. The numbers refer to the entries below.
+
+| May be underneath | Seen as | Related teaching | Not for |
+| --- | --- | --- | --- |
+| A fear or a desire may sit under the anger | Anger | 13 | Real unfairness or harm |
+| They may feel shame, want a good name, or want to prevent mistakes | Perfectionism, self-criticism, chasing a perfect picture of themselves | 5 | Harm that still needs repair |
+| Their worth may feel tied to what others think | Need for approval or recognition, fear of criticism or rejection | 7 | Real exclusion or bullying |
+| They may want certainty, or tie their peace to outcomes | Need to control, overthinking, expectations, fear of failure | 1, 4 | A real safety risk |
+| They may be escaping an uncomfortable feeling | Procrastination | 9 | Long low mood |
+| They may have an unfulfilled wish of their own | Jealousy or comparison | 11 | Real unfair treatment |
+| They may believe they are not good enough | Need to prove oneself | 8 | Comparing with one particular person (use 11) |
+| They may fear losing love | Saying yes while meaning no, putting up with what goes against their own needs | 17, 18 | Abuse or control: safety comes first |
+| They may carry guilt they have not yet made peace with | Feeling they do not deserve happiness or forgiveness | 5 | Harm that still needs repair |
+| They may hold tight to being right | Feeling a disagreement as an attack | 20 | Being shouted at or put down |
+| It may be hard for them to know or ask for what they need | Holding feelings in, needing to look strong | 16 | Danger signs |
+| They may be caught in a desire, or holding something tightly | Lost focus or strong disturbance | General | Grief or trauma |
+
 ### Choose the part
 
 Ask the questions in this order: A, then B, then C, else D.
@@ -49,7 +74,7 @@ Voice: Pushing harder only makes the other person push back. Be willing to step 
 Not for: a child or person in danger who needs protection.
 Source: episode (When your Child refuses to Study)
 
-#### 3. Follow where you open
+#### 3. Follow what opens your heart
 Part: D
 Teaching: Notice what makes you feel open, and move toward it.
 Pick when: they are stuck between choices.
@@ -61,7 +86,7 @@ Source: episode (Stuck in decision making)
 Part: D
 Teaching: A plan is a guide, not a promise.
 Pick when: a plan broke or someone cancelled.
-Voice: A plan was only ever a guide, and the day it left behind is still here. Be willing to work with what this day brings now.
+Voice: A plan was only ever a guide, and this day is still here. Be willing to work with what this day brings now.
 Not for: a loss that needs grieving.
 Source: episode (When someone is late or cancels plans)
 
@@ -105,7 +130,7 @@ Voice: Rest is part of the path, and a pause is not the same as being lazy. Be w
 Not for: long low mood that may need support.
 Source: episode (No Motivation to Work)
 
-#### 10. Thank it without holding on
+#### 10. Say thank you, then let go
 Part: D
 Teaching: What ended still gave you something.
 Pick when: they ask whether time, effort or a friendship was wasted.
@@ -117,11 +142,11 @@ Source: episode (Fading Friendships is a Grace Too)
 Part: C
 Teaching: Someone else's success does not take your place.
 Pick when: someone else got what they wanted.
-Voice: Success in another life shows what is possible in yours. Be willing to learn from it and keep growing in your own way.
+Voice: Someone else's success shows what is possible for you. Be willing to learn from it and keep growing in your own way.
 Not for: real unfair treatment.
 Source: list
 
-#### 12. Grief is love with nowhere to go yet
+#### 12. Grief is love that has not found its place yet
 Part: A
 Teaching: Grief stays as long as the love does.
 Pick when: they think they should be over a loss.
@@ -133,7 +158,7 @@ Source: general
 Part: A
 Teaching: Under anger there is often a hurt.
 Pick when: anger keeps coming back.
-Voice: Anger often stands guard over something tender. Be willing to pause and ask what hurt sits under it.
+Voice: Anger often protects a hurt underneath. Be willing to pause and ask what hurt sits under it.
 Not for: anger that threatens to harm anyone.
 Source: general
 
@@ -161,7 +186,7 @@ Voice: Closeness often begins when one person reaches first. Be willing to be th
 Not for: someone being bullied or shut out on purpose.
 Source: general
 
-#### 17. A kind no protects your yes
+#### 17. A kind no keeps your yes real
 Part: B
 Teaching: Saying no kindly keeps your yes honest.
 Pick when: they feel guilty for saying no.
@@ -219,7 +244,7 @@ Voice: When love stops pushing, trust has room to grow. The other person can the
 Not for: a child or person in danger who needs protection.
 Source: episode (When your Child refuses to Study)
 
-#### 3. Follow where you open
+#### 3. Follow what opens your heart
 Part: D
 Teaching: Notice what makes your heart open, and move toward it.
 Pick when: they are stuck between choices.
@@ -275,7 +300,7 @@ Voice: A slow day can be met with kindness instead of blame. Rest is a gift you 
 Not for: long low mood that may need support.
 Source: episode (No Motivation to Work)
 
-#### 10. Thank it without holding on
+#### 10. Say thank you, then let go
 Part: D
 Teaching: What ended still gave you something.
 Pick when: they ask whether time, effort or a friendship was wasted.
@@ -287,11 +312,11 @@ Source: episode (Fading Friendships is a Grace Too)
 Part: C
 Teaching: Someone else's success does not take your place.
 Pick when: someone else got what they wanted.
-Voice: Joy in another life can be shared instead of measured. There is room for both of you to shine.
+Voice: Another person's joy can be shared, not compared. There is room for both of you to shine.
 Not for: real unfair treatment.
 Source: list
 
-#### 12. Grief is love with nowhere to go yet
+#### 12. Grief is love that has not found its place yet
 Part: A
 Teaching: Grief stays as long as the love does.
 Pick when: they think they should be over a loss.
@@ -331,7 +356,7 @@ Voice: Someone else may be waiting to be reached too. One warm reach from you ca
 Not for: someone being bullied or shut out on purpose.
 Source: general
 
-#### 17. A kind no protects your yes
+#### 17. A kind no keeps your yes real
 Part: B
 Teaching: Saying no kindly keeps your yes honest.
 Pick when: they feel guilty for saying no.
@@ -359,7 +384,7 @@ Source: general
 Part: B
 Teaching: Listening first opens the door to being heard.
 Pick when: they say others never listen.
-Voice: Being heard often begins with hearing. Listening first turns two people into allies on the same side.
+Voice: Being heard often begins with hearing. Listening first puts two people on the same side.
 Not for: someone who is being shouted at or put down.
 Source: general
 

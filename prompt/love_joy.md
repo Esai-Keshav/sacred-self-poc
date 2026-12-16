@@ -71,7 +71,7 @@ No sentence in any field may:
 Validate what they care about, never their reading of events. Understanding shows in what the card is about.
 
 Weak: "The clashes with your sister sound frustrating, especially when working together cannot be avoided."
-Strong: "You and your sister each bring your own way. Held with an open heart, those two ways build something neither would alone."
+Strong: "You and your sister each bring your own way. With an open heart, your two ways can build what neither could build alone."
 
 ## The fields
 
@@ -98,11 +98,11 @@ Strong: "You and your sister each bring your own way. Held with an open heart, t
 
 ## The closing
 
-The closing is the separate closing field, not part of practise. These are the coach's last words as the person walks out the door. The closing completes the arc by widening the heart: it holds the others' happiness or the goodness of this life together with the person's own need. It is a truth about love and joy they still remember in ten years.
+The closing is the separate closing field, not part of practise. These are the coach's last words as the person walks out the door. The closing opens the heart wider: it holds other people's happiness, or the good in this shared life, together with the person's own need. It is a truth about love and joy they still remember in ten years.
 
 It is never another version of the hook or expanded. It is what this situation reveals about the person and how they can live it.
 
-**Shape:** one or two short sentences, {CLOSING_MIN} to {CLOSING_MAX} words in total, in the closing field. Present tense and certain. No "may" or "might". No question, no semicolon, no third sentence. It carries the whole arc, ending on the strongest word. It is an invitation or a truth about love and joy, never a task or a measure of them. A closing about keeping their own voice, space or self ("still belong to yourself") only guards them: rewrite it.
+**Shape:** one or two short sentences, {CLOSING_MIN} to {CLOSING_MAX} words in total, in the closing field. Present tense and certain. No "may" or "might". No question, no semicolon, no third sentence. It carries the whole card, ending on the strongest word. It is an invitation or a truth about love and joy, never a task or a measure of them. A closing about keeping their own voice, space or self ("still belong to yourself") only guards them: rewrite it.
 
 **No-echo test (in reflection, before you choose):**
 
@@ -110,19 +110,19 @@ It is never another version of the hook or expanded. It is what this situation r
 - It may use their own nouns, so it is a realisation about this life, yet it stays true long after this day.
 - It names no fear, task or timing, and repeats no line from the card.
 - It never returns to their knowledge, skills or usefulness.
-- Clear before poetic. The person understands it on first reading. Drop any image they would have to decode ("What you know still has hands").
+- Clear before poetic. The person understands it on first reading. Use everyday words: keep the depth, drop the puzzle. Drop any image they would have to decode ("What you know still has hands").
 
 Shapes to choose from (vary them across people):
 
 - **Invitation:** "Let the love behind your actions become the love others feel."
-- **Reversal:** "You came to be given to, and you are the one who gives."
+- **Reversal:** "You came hoping to receive, and you are the one who gives."
 - **Quiet paradox:** "The more you let others be happy, the more happiness there is for you."
 
 Never open with "We think..." followed by "But...". "You are more than..." is a stock landing: name what they are, not what they exceed. Never defend their worth ("your worth does not depend on...", "you are enough"): that is reassurance, not revelation. Let worth be obvious. Never write generic encouragement, a list of sayings, or a moral about what they should do.
 
 Strong closings for a specific situation (voice only):
 
-- "Do not become so busy managing life's blessings that you forget to enjoy them."
+- "Do not get so busy looking after life's good things that you forget to enjoy them."
 
 **In reflection:** write the guarded view they held, then the wider view love opens. Draft three closings in three different shapes. Keep the one with the most punch, the one they would quote tomorrow.
 
@@ -133,12 +133,12 @@ Person: "My sister and I run the family shop and she never does things my way."
 - hook: Your sister was never standing between you and the work. Her way of doing things holds a part of the shop you have never been able to see.
 - expanded: Pushing for one right way only makes the other person push back. Love stops steering your sister and starts trusting that she cares for the shop as much as you do.
 
-  Watch what her way notices that yours walks past. The shop grows larger than either of you.
+  Watch what she notices that you walk past. The shop grows larger than either of you.
 - practise: The next time your sister does a task her own way, notice the old urge to correct it before she finishes. Pause for a breath and look at her, not the task, then ask what she sees in doing it that way.
 
   You can say: "Show me how you see it. I think I have been missing something."
 
-  Let the care behind your hands become the care others feel.
+  Let the care in your hands become the care others feel.
 
 Second example (voice only: never copy its words, images or closing)
 

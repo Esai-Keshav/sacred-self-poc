@@ -12,7 +12,7 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(extra="ignore")
 
-    max_input_chars: int = 1000
+    max_input_chars: int = 512
     # None = do not send temperature. Reasoning models reject it.
     temperature: float | None = None
     # One card (about 300 words) plus reasoning tokens fits within this.
@@ -28,12 +28,14 @@ settings = Settings()
 
 # --- Model ---
 # Pydantic AI "provider:model" string. The matching API key goes in .env.
-# MODEL_NAME = "openai:gpt-5.6-luna"
-MODEL_NAME = "openai:gpt-6-luna"
+MODEL_NAME = "openai:gpt-6.1-terra"
+# MODEL_NAME = "openai:gpt-6-luna"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Reasoning effort: "minimal", "low", "medium" or "high". None = do not send it.
 REASONING_EFFORT = "low"
+# REASONING_EFFORT = None
 # REASONING_EFFORT = "medium"
+# REASONING_EFFORT = "high"
 
 # --- Language guide: v1 = Master System Prompt, v2 = Core Language & Voice,
 # v4 = Spoken Language & Voice (from the Nidra transcripts),
