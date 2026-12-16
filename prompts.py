@@ -262,7 +262,7 @@ EXAMPLES_V4: list[dict] = [
 EXAMPLES_V5: list[dict] = [
     {
         'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
-        'expanded': 'Saying no may have started to feel unhelpful. Are the two really the same? When you silently accept more than you can manage, nobody sees what you carry.\n\nYour manager sets priorities, and your part is to share your capacity. Be willing to have the honest conversation.',
+        'expanded': 'Saying no kindly keeps your yes to helping honest. Wanting to help is real, and help with no limit wears out the person giving it.\n\nWhen you show what you already carry, your manager can plan with the truth. Be willing to speak before overwhelm speaks for you.',
         # Opening: a reversal.
         'hook': 'Being dependable was never the same as being endlessly available. Contribute wholeheartedly, and say honestly what you can carry, so your best work reaches the people who need it!',
         'practise': 'The next time extra work arrives, instead of accepting it in silence, show your manager your current commitments.\n\nYou can say: "I\'d like to take this up. Here is what I am working on. Let us decide together what comes first."\n\nRepeat this each time.',
@@ -270,7 +270,7 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "My 14-year-old son is always on his phone. He never starts his homework unless I remind him ten times. I'm tired of constantly pushing him.",
-        'expanded': 'Care sits behind every reminder. Yet his homework has become your job to remember, start and supervise.\n\nHe grows through his own mistakes. Be willing to accept some imperfect days while he builds the ability. Your role is to prepare him to carry it.',
+        'expanded': 'Pushing a river only makes it push back. The harder you push, the more homework becomes your task instead of his.\n\nWhen you step back, he gets room to carry it himself. Be willing to accept some imperfect days while he builds the ability.',
         # Opening: the person's own action, in their nouns.
         'hook': 'Responsibility grows when it is handed over, not reminded into place. Loosen your hold, and give your son the chance to practise carrying it himself!',
         'practise': 'Within 2 days, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
@@ -278,7 +278,7 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "I'm 38 and learning to drive for the first time. I feel embarrassed making mistakes, especially when younger people learn so quickly.",
-        'expanded': 'Every learner makes mistakes. Expecting to know it all by this age is a measure no learner has ever met.\n\nAge gives you experience in living, not automatic expertise. Be willing to look inexperienced, receive corrections and laugh at harmless mistakes.',
+        'expanded': 'A mistake at the wheel asks for attention, not embarrassment. Each one shows you exactly what to practise next.\n\nYou bring patience and care to the car that quick learners may still be finding. Be willing to look new, take each correction and laugh at the harmless ones.',
         # Opening: an invitation in an active verb.
         'hook': 'Step in as a beginner and enjoy it. Learning to drive at 38 shows real courage, so do not take that freedom away by expecting expert performance!',
         'practise': 'At your next lesson, instead of hiding what you find hard, choose one manoeuvre you struggle with and ask your instructor to help you practise it.\n\nYou can say: "I want to get this one right. Please show me again."\n\nThen take each correction as part of learning.',
@@ -286,7 +286,7 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "I don't feel connected to God anymore. Earlier I used to pray with so much devotion. Now everything feels mechanical, and I feel guilty.",
-        'expanded': 'Prayer once filled your heart with devotion, and you cherish that. But has the memory become an expectation of how every prayer must feel?\n\nWhen the feeling does not return, you judge your own devotion. Be willing to pray even when nothing extraordinary happens.',
+        'expanded': 'Quiet seasons belong to prayer too, and guilt does not need a place in them. Showing up without the old warmth is still showing up.\n\nWhen you come as you are, your prayer becomes honest rather than performed. Be willing to pray even when nothing extraordinary happens.',
         # Opening: a truth the moment reveals.
         'hook': 'Devotion was never measured by feeling. Your earlier prayer shows real depth, so meet God fully as you are today and let sincerity lead you.',
         'practise': 'For the next seven days, instead of trying to recreate an earlier experience, spend five minutes speaking to God without a fixed prayer.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
@@ -294,7 +294,7 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "My friends are getting placed, but I'm still unemployed.",
-        'expanded': 'Their offers take nothing from your chances. Each placement shows what employers are looking for right now.\n\nBe willing to learn from someone ahead of you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.',
+        'expanded': "Your friends' offers do not take your place. Your own way forward is still being built, one application at a time.\n\nBe willing to learn from someone ahead of you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.",
         # Opening: one ordinary image.
         'hook': 'A door that opens for someone else shows the doors are real. Ask how they walked through it, and step toward the next opening with purpose!',
         'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
@@ -302,21 +302,21 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "Too many things happening tomorrow. I have a job interview, my parents are visiting. I have to prepare, pick them up and cook their meals, and they will ask too many questions. I get irritated.",
-        'expanded': 'A simple meal still feeds the people you love. Good enough is a real standard.\n\nTheir questions are not here yet. Be willing to learn what ease looks like, preparing well and meeting each moment as it actually arrives.',
+        'expanded': 'A plan for tomorrow can guide you without needing every part to go right. Good enough is a real standard, and a simple meal still feeds the people you love.\n\nTheir questions are not here yet. Be willing to prepare well and meet each moment as it actually arrives.',
         'hook': 'Not everything on a full day needs equal effort. Simplify what you can, prepare well for what matters most, and enjoy the people you love without expecting perfection!',
         'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
         'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
     },
     {
         'thought': "My mother and father are always fighting. They make simple things into a big fight. I feel sad and scared.",
-        'expanded': 'Taking a side is not what love asks of you. A child\'s place is beside the family, not between two people.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
+        'expanded': 'Staying on your own side matters most when home is loud. What you need deserves care, even while the adults argue.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
         'hook': "You can love both your parents without carrying their fights. What happens between them is theirs, and your own voice has a place in this home.",
         'practise': 'At the next calm moment, instead of holding it in, tell your parents what you wish for. If a fight turns physical, move somewhere safe.\n\nYou can say: "I love you both. I wish our home felt more peaceful."',
         'closing': 'You can love your parents deeply without becoming responsible for their disagreements.',
     },
     {
         'thought': "I have been training in my sport for 5 years with my coach and I have never won. I feel demotivated and keep asking why I should continue.",
-        'expanded': 'A scoreboard counts only one thing. Look honestly at what first drew you in, and at what five years of training have actually changed in you.\n\nBe willing to discover whether your sport needs renewed purpose, a different approach or a different direction.',
+        'expanded': 'Your effort belongs to you, and the result never fully did. Five years of training have changed your strength, focus and patience in ways a scoreboard cannot count.\n\nBe willing to discover whether your sport needs renewed purpose, a different approach or a different direction.',
         # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
         'hook': 'Winning and purpose were never the same thing. Before you choose to quit or continue, rediscover what draws you to this sport and measure your progress with honest eyes!',
         'practise': 'This week, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try for a month before you decide.',
@@ -377,13 +377,27 @@ def today_line(now: datetime) -> str:
     return f"Today is {now:%A}, {now.day} {now:%B %Y}."
 
 
+TEACHING_SECTIONS = {"willingness": "Willingness", "love_joy": "Love & Joy"}
+
+
+def teachings(perspective: str) -> str:
+    """The shared choosing rules plus this perspective's section of teachings.md."""
+    text = (PROMPT_DIR / "teachings.md").read_text(encoding="utf-8")
+    rules = text.split("\n## ")[0]
+    section = text.split(f"\n## {TEACHING_SECTIONS[perspective]}\n")[1].split("\n## ")[0]
+    return f"{rules.strip()}\n\n{section.strip()}"
+
+
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     """Common rules plus the perspective file. The language guide and examples are
     the Willingness voice, so only that perspective gets them."""
     common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"), perspective)
     if not config.CRISIS_RULES:
         common = common[: common.index("## Crisis exception")] + common[common.index("## Final check") :]
-    parts = [common, _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)]
+    own = _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)
+    if perspective in TEACHING_SECTIONS:
+        own = own.replace("{TEACHINGS}", teachings(perspective))
+    parts = [common, own]
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]
     return "\n\n".join(parts)

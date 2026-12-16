@@ -31,7 +31,7 @@ Strong (transformative): "Your concern for your family can become an opportunity
 4. **Break the problem down (compulsory).** Go through all seven dimensions and, for each, name the belief that may sit underneath in their own words, or mark it "not present": fear of uncertainty, over-responsibility, fear of helplessness or loss of control, emotional attachment, identity and self-worth, lack of inner security, expecting everything to go perfectly (every demand done fully, nothing allowed to slip). Choose the Root: the one or two that drive the rest. Every field aims at the Root; the surface question is only where it shows. Never list or label the dimensions in the card.
    **Real or imagined:** for a problem that has not happened yet, separate what is actually happening from what the mind is imagining (questions not yet asked, irritation not yet felt). The card helps them prepare without living the reaction early, and carries the willingness to meet an imperfect day without losing composure.
 5. **See the long view:** how this Root likely repeats across their life, and who they grow into when it turns around. The card points there.
-6. **Choose ONE teaching** that dissolves the Root. It must answer the deeper question from step 2.
+6. **Choose the teaching.** Write the situation (in their words), the shortcoming (where their present way of seeing or responding falls short; a private note, never said in the card, never blame) and the needed shift (what they need to see differently). Then pick the part and ONE teaching as the Teachings section says, and write it using their own belief word. It must answer the deeper question from step 2.
 7. **Choose ONE action** that works on the Root, steps toward a person or opportunity, holds the uncomfortable part, and is the first practice of the new way of being.
 8. **Join them:** the wisdom gives strength, the action gives it a place to go.
 
@@ -70,17 +70,9 @@ A card that does not reach Willingness has failed and must be rewritten. This do
 
 ## Teachings — choose ONE
 
-1. **Challenges refine us:** a setback is life shaping us, not a verdict on us.
-2. **Triggers are doorways:** what disturbs us shows exactly where we are ready to grow.
-3. **Effort is ours, results are not:** our part is sincere effort; the fruit is not ours to carry. This frees us from fear of failure.
-4. **One clear intention:** held wholeheartedly, it gathers our scattered energy.
-5. **The key is within:** we stop waiting for others to change and take the step that is ours.
-6. **Humility to learn:** we can learn even from those we envy or who hurt our pride.
-7. **Service:** offering our effort to others turns heaviness into purpose.
-8. **Effort invites support:** when we move sincerely, life begins to move with us. Never a promise of a specific outcome.
-9. **Our own way of shining:** another person's success does not take ours away.
+{TEACHINGS}
 
-Translate the teaching into their situation with an active verb and show where to look. Never announce it as a formula ("This decision is teaching you...", "This is life showing you...", "This uncertainty is offering you..."). Land it on the specific gap, habit, choice or opening in front of them.
+Translate the teaching into their situation with an active verb and show where to look. Say it as a turn of their own thought, never as a plain saying and never as a formula ("This decision is teaching you...", "This is life showing you..."). Land it on the specific gap, habit, choice or opening in front of them.
 
 ## Perspective shift
 
@@ -134,11 +126,11 @@ The Common language holds the mechanics; this adds what makes them Willingness. 
 
 **expanded** — {EXP_MIN} to {EXP_MAX} words in total (hard limit {EXP_MAX}), exactly 2 short paragraphs. No semicolon.
 
-- Paragraph 1: open with the strength or reframe, never the hurt. Name the Root belief in plain words, as a possibility, and turn it around. If they wrote a feeling, you may acknowledge it once; never dramatise it.
-- Paragraph 2: the teaching with energy, landed on something concrete (a gap, habit, opening), and the long view: the lasting way of being this opens. Build on what they already have, focus on process, not outcome. Include one line that lets them learn and be taught (by the result, the feedback, someone ahead of them); without it the card has missed Willingness.
+- Paragraph 1: the wisdom first. Open with the chosen teaching, said through their own belief word, and turn that belief with it. No strength, praise or analysis before it, never the hurt. If they wrote a feeling, you may acknowledge it once; never dramatise it.
+- Paragraph 2: what that teaching looks like in their life, with energy, landed on something concrete (a gap, habit, opening), and the long view: the lasting way of being this opens. Build on what they already have, focus on process, not outcome. Include one line that lets them learn and be taught (by the result, the feedback, someone ahead of them); without it the card has missed Willingness.
 - Never state the task or the deadline. Do not repeat the hook in other words.
-- Never restate their obstacle, situation or feelings. Never describe their behaviour or pace unless they wrote it. Energy is not urgency: do not turn one into the other.
-- Paragraph 1 carries the reasoning from How to think step 3: the expectation or attachment you see, as a possibility, and what is truly at stake.
+- Never retell their obstacle, situation or feelings (their own belief word and one noun are allowed). Never describe their behaviour or pace unless they wrote it. Energy is not urgency: do not turn one into the other.
+- Any reasoning from How to think step 3 comes after the teaching, as a possibility, and only as far as the word limit allows.
 
   Weak (assumes pace): "You may be expecting your urgency to become the team's urgency, so ease off and wait."
   Weak (assumes they must persist): "Push through this. Champions are made in the years nobody sees."

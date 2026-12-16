@@ -3,7 +3,7 @@ from pydantic_ai import ModelRetry
 
 import agent
 import config
-from prompts import EXAMPLES_V5
+from prompts import EXAMPLES_V5, TEACHING_SECTIONS, build_system_prompt, teachings
 
 
 def test_unwritten_word_raises():
@@ -17,7 +17,7 @@ def test_unwritten_word_passes_when_person_wrote_it():
 
 @pytest.mark.parametrize("example", EXAMPLES_V5, ids=lambda e: e["thought"][:30])
 def test_v5_examples_pass_checks(example):
-    card = agent.Card(reflection="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
+    card = agent.Card(reflection="x", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "willingness")
@@ -37,3 +37,15 @@ def test_closing_two_sentences_pass():
 def test_closing_three_sentences_raise():
     with pytest.raises(ModelRetry):
         agent.check_closing("Love is here. Love is wide. Love is yours.")
+
+
+@pytest.mark.parametrize("perspective", list(TEACHING_SECTIONS))
+def test_all_teachings_reach_the_prompt(perspective):
+    entries = teachings(perspective).split("\n#### ")[1:]
+    assert [int(e.split(".")[0]) for e in entries] == list(range(1, 22))
+    for entry in entries:
+        for field in ("Teaching:", "Pick when:", "Voice:", "Not for:", "Source:"):
+            assert field in entry, (entry.splitlines()[0], field)
+    prompt = build_system_prompt(perspective)
+    assert "{TEACHINGS}" not in prompt
+    assert all(e.splitlines()[0] in prompt for e in entries)

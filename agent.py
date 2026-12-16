@@ -24,13 +24,16 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 190 words, plain notes, filled BEFORE any other field. In order: 1) surface: what they asked, in their own words, and what they did not say. 2) root: the belief underneath, from the six dimensions, in their own words. 3) pattern: how this belief likely repeats across their life (a possibility, never a fact). 4) long view: who this person is growing into over months and years if the root turns around. 5) teaching: the ONE teaching that turns the root. 6) direction: one line saying how hook, expanded and practise will move the person from the root to the long view. 7) real or imagined: what is happening now and what is only anticipated. 8) split the idea: two short lines. Line 1: the one thing the hook will say. Line 2: a different thing expanded will say, such as the reason behind it, a real-life picture, or where this leads over time. If line 2 could be used as the hook, change it. 9) closing truth: three closing drafts of one or two sentences ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) total that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
+        description=f"Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. In order: 1) situation: what is happening and what they asked, in their own words. 2) shortcoming: where their present way of seeing or responding falls short (private, never said in the card, never blame). 3) root: the belief underneath, from the six dimensions, in their own words. 4) needed shift: what they need to see differently. 5) teaching: the part, then ONE teaching from the Teachings section, one line on why it fits. 6) in their words: that teaching said with their own belief word; if it could be said to anyone, redo. 7) long view: how this may repeat across their life and who they grow into. 8) real or imagined: what is happening now and what is only anticipated. 9) split the idea: two short lines. Line 1: the one thing the hook will say. Line 2: a different thing expanded will say, such as how the teaching works in their life or where it leads. If line 2 could be used as the hook, change it. 10) closing truth: three closing drafts of one or two sentences ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) total that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
+    )
+    teaching: str = Field(
+        description='Never shown. The chosen teaching as part and number with its name, e.g. "D-4 Hold plans gently". If none fits, "D-NEW: <one sentence>" inside the chosen part. "none" on a crisis card.'
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Open with a strength or a reframe, never with the hurt. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Paragraph 1 opens with the chosen teaching, said through their own belief word, never with the hurt. Paragraph 2 shows it in their life. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: name a strength visible in the person's message (a fact from it, never a cheer), reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. May end with one exclamation mark. You may name the demands the person wrote, never the action or a deadline. Do not copy the person's message."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: name a strength visible in the person's message (a fact from it, never a cheer), reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. No semicolon and no quotation marks. May end with one exclamation mark. You may name the demands the person wrote, never the action or a deadline. Do not copy the person's message."
     )
     practise: str = Field(
         description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
@@ -44,18 +47,20 @@ class LoveJoyCard(Card):
     """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
 
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 190 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, one Love and one Joy teaching, one natural act, then split the idea (two short lines: the one thing the hook will say, and a different thing expanded will say, such as the reason behind it, a real-life picture, or where this leads over time; if line 2 could be used as the hook, change it), then the closing (the guarded view they held, the wider heart love opens, three drafts of one or two sentences, {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words, no echo of the hook, the chosen one), swap test."
+        description=f"Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Love & Joy section, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, situation, shortcoming and needed shift, the part and ONE teaching said with their own belief word, one natural act, then split the idea (two short lines: the one thing the hook will say, and a different thing expanded will say, such as the reason behind it, a real-life picture, or where this leads over time; if line 2 could be used as the hook, change it), then the closing (the guarded view they held, the wider heart love opens, three drafts of one or two sentences, {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words, no echo of the hook, the chosen one), swap test."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: Love, then Joy and the long view. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: first the chosen teaching said through their own belief word (with Love), then how it looks in their life (Joy and the long view). Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: name a strength they showed (a fact from their message, never a cheer), reveal a warm, certain new way of seeing their actual concern, inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling of earlier efforts, no generic motivation, no unsupported reassurance. You may name the demands they wrote, never the action or a deadline. No exclamation mark needed."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: name a strength they showed (a fact from their message, never a cheer), reveal a warm, certain new way of seeing their actual concern, inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling of earlier efforts, no generic motivation, no unsupported reassurance. You may name the demands they wrote, never the action or a deadline. No exclamation mark needed. No semicolon and no quotation marks."
     )
 
 
 class ReasonCard(Card):
     """Same fields and order as Card, with Reason thinking and lengths."""
+
+    teaching: str = ""  # Reason uses distinctions, not the teaching list.
 
     reflection: str = Field(
         description="Internal thinking, never shown to the person. At most 250 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Reason section, in order, one short note per quality check: facts versus interpretation, assumptions and bias (the ONE distinction), complexity, causation (the loop and the long view), discernment (what is in their control), intelligent action. Then split the idea: two short lines, the one thing the hook will say (the real variable) and a different thing expanded will say (why it happens, the loop, the long view); if line 2 could be used as the hook, change it. Then three draft finishing lines and the chosen one, and the swap test. Then note yes or no for each question in the Reason final standard, and fix any no before writing the card."
@@ -166,6 +171,12 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
     """The hook and practise may each end with one exclamation mark; expanded holds none, or at most one for Willingness. No
     question marks outside expanded, and at most one there."""
     fields = card.model_dump()
+    # A crisis card (teaching "none") may use a semicolon.
+    if fields["teaching"] != "none" and ";" in fields["hook"]:
+        raise ModelRetry("The hook has a semicolon. Write two full sentences instead.")
+    for name in ("hook", "expanded", "closing"):
+        if any(mark in fields[name] for mark in ('"', "\u201c", "\u201d")):
+            raise ModelRetry(f"The {name} has a quotation. Do not quote; say it in your own sentence.")
     for name in ("hook", "practise", "closing"):
         if "!" in fields[name].rstrip()[:-1]:
             raise ModelRetry(
@@ -274,6 +285,9 @@ def _run(situation: str, perspective: str):
         finally:  # also runs when retries are used up, which is when the reason matters most
             for number, reason in enumerate(retry_reasons(messages), start=1):
                 print(f"[{perspective}] [retry {number}] {reason}")
+
+    if isinstance(result.output, Card) and result.output.teaching:
+        print(f"[{perspective}] [teaching] {result.output.teaching}")
 
     usage = result.usage
     print(f"[{perspective}] {usage}")
