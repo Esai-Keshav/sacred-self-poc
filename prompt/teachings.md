@@ -62,7 +62,7 @@ Pick one teaching from the list below. Write a new teaching only if none fits, a
 Part: D
 Teaching: Your effort is yours. The result is not.
 Pick when: they fear failing and say it will all be on them.
-Voice: Your part is to show up and give your best, and no outcome rests on one person alone. Be willing to let the result be what it is, even when failure feels close.
+Voice: Your part is to show up and give your best. No outcome rests on you alone, so let the result be what it is, even when failure feels close.
 Not for: someone who blames themselves as a person.
 Source: list
 
@@ -70,7 +70,7 @@ Source: list
 Part: D
 Teaching: Push the river and it pushes back.
 Pick when: they try to make someone else act or change.
-Voice: Pushing harder only makes the other person push back. Be willing to step back and invite them instead of forcing.
+Voice: The harder you push, the more they push back. Try stepping back and inviting them in instead.
 Not for: a child or person in danger who needs protection.
 Source: episode (When your Child refuses to Study)
 
@@ -78,7 +78,7 @@ Source: episode (When your Child refuses to Study)
 Part: D
 Teaching: Notice what makes you feel open, and move toward it.
 Pick when: they are stuck between choices.
-Voice: No choice comes with a guarantee, and waiting does not bring one. Be willing to take the step that leaves you more open, then learn from it.
+Voice: No choice comes with a guarantee, and waiting won't bring one. Take the step that leaves you more open, and learn from what it shows you.
 Not for: choices that involve risk to safety.
 Source: episode (Stuck in decision making)
 
@@ -86,7 +86,7 @@ Source: episode (Stuck in decision making)
 Part: D
 Teaching: A plan is a guide, not a promise.
 Pick when: a plan broke or someone cancelled.
-Voice: A plan was only ever a guide, and this day is still here. Be willing to work with what this day brings now.
+Voice: A plan was only ever a guide, and the day is still here. You can work with what it brings you now.
 Not for: a loss that needs grieving.
 Source: episode (When someone is late or cancels plans)
 
@@ -94,7 +94,7 @@ Source: episode (When someone is late or cancels plans)
 Part: C
 Teaching: A mistake asks for attention, not shame.
 Pick when: they are ashamed of something they did.
-Voice: Shame keeps your eyes on the past, while learning moves you on. Be willing to look at the mistake and take what it teaches.
+Voice: Shame keeps your eyes on the past. Learning moves you on, so look at the mistake and take what it teaches you.
 Not for: a harm to someone that still needs repair first.
 Source: episode 37 (the mistake)
 
@@ -102,7 +102,7 @@ Source: episode 37 (the mistake)
 Part: C
 Teaching: Stay on your own side, even when others do not understand you.
 Pick when: they feel misunderstood and start to doubt themselves.
-Voice: Others may not see you clearly yet, and that is no reason to leave your own side. Be willing to keep standing by yourself while you explain.
+Voice: Others may not see you clearly yet, and that's no reason to leave your own side. Keep standing by yourself while you explain.
 Not for: real isolation with thoughts of harm.
 Source: episode 34 (judged)
 
@@ -110,7 +110,7 @@ Source: episode 34 (judged)
 Part: C
 Teaching: What others think is their view. Yours counts too.
 Pick when: they worry about what people will think.
-Voice: Every opinion is just one view among many. Be willing to ask what you think first, and give that view a place too.
+Voice: Every opinion is one view among many. Ask yourself what you think first, and give your view a place too.
 Not for: feedback they truly need to hear.
 Source: episode 34 (judged)
 
@@ -118,7 +118,7 @@ Source: episode 34 (judged)
 Part: C
 Teaching: Confidence comes from stepping in, not from feeling ready.
 Pick when: they say they are not good enough.
-Voice: Good enough grows by doing, not by waiting to feel ready. Be willing to take part now and let confidence follow.
+Voice: You get good enough by doing, not by waiting to feel ready. Take part now and let the confidence catch up.
 Not for: comparing with one particular person (use 11).
 Source: episode (How to boost your confidence)
 
@@ -126,7 +126,7 @@ Source: episode (How to boost your confidence)
 Part: C
 Teaching: Rest and slow days are part of moving forward.
 Pick when: they call themselves lazy or unmotivated.
-Voice: Rest is part of the path, and a pause is not the same as being lazy. Be willing to rest, then begin with one small part.
+Voice: Rest is part of the path, and a pause isn't laziness. Let yourself rest, then begin with one small part.
 Not for: long low mood that may need support.
 Source: episode (No Motivation to Work)
 
@@ -134,7 +134,7 @@ Source: episode (No Motivation to Work)
 Part: D
 Teaching: What ended still gave you something.
 Pick when: they ask whether time, effort or a friendship was wasted.
-Voice: Time shared is never wasted, because it shaped who you are now. Be willing to thank it and let it go.
+Voice: Time you shared is never wasted. It shaped who you are now, so you can thank it and let it go.
 Not for: a fresh loss of someone who died (use 12).
 Source: episode (Fading Friendships is a Grace Too)
 
@@ -142,7 +142,7 @@ Source: episode (Fading Friendships is a Grace Too)
 Part: C
 Teaching: Someone else's success does not take your place.
 Pick when: someone else got what they wanted.
-Voice: Someone else's success shows what is possible for you. Be willing to learn from it and keep growing in your own way.
+Voice: Someone else's success shows you what's possible. Learn from it, and keep growing in your own way.
 Not for: real unfair treatment.
 Source: list
 
@@ -150,7 +150,7 @@ Source: list
 Part: A
 Teaching: Grief stays as long as the love does.
 Pick when: they think they should be over a loss.
-Voice: Missing someone shows how much they mattered, and that has no deadline. Be willing to let the missing stay as long as it needs.
+Voice: Missing someone shows how much they mattered, and that has no deadline. Let the missing stay as long as it needs to.
 Not for: loss mixed with thoughts of self-harm.
 Source: general
 
@@ -158,7 +158,7 @@ Source: general
 Part: A
 Teaching: Under anger there is often a hurt.
 Pick when: anger keeps coming back.
-Voice: Anger often protects a hurt underneath. Be willing to pause and ask what hurt sits under it.
+Voice: Anger often guards a hurt underneath. Pause and ask yourself what that hurt is.
 Not for: anger that threatens to harm anyone.
 Source: general
 
@@ -166,7 +166,7 @@ Source: general
 Part: D
 Teaching: You only need to carry today.
 Pick when: they feel they will never get out of a hard place.
-Voice: Never is too far ahead for anyone to see. Be willing to take only today's step and let tomorrow wait.
+Voice: Never is too far ahead for anyone to see. Take today's step, and let tomorrow wait.
 Not for: hopeless talk with any sign of danger.
 Source: general
 
@@ -174,7 +174,7 @@ Source: general
 Part: C
 Teaching: Your body is on your side, even when it struggles.
 Pick when: illness, pain or their body seems to let them down.
-Voice: Even when it struggles, your body is still doing its best for you. Be willing to treat it as a friend.
+Voice: Even when it struggles, your body is still doing its best for you. Try treating it like a friend.
 Not for: symptoms that need a doctor now.
 Source: general
 
@@ -182,7 +182,7 @@ Source: general
 Part: B
 Teaching: Closeness begins with one small reach.
 Pick when: they feel lonely or left out.
-Voice: Closeness often begins when one person reaches first. Be willing to be that person with one small message.
+Voice: Closeness often starts when one person reaches out first. You can be that person, with one small message.
 Not for: someone being bullied or shut out on purpose.
 Source: general
 
@@ -190,7 +190,7 @@ Source: general
 Part: B
 Teaching: Saying no kindly keeps your yes honest.
 Pick when: they feel guilty for saying no.
-Voice: A real yes needs room for a no, and saying no is not selfish. Be willing to say it kindly and clearly.
+Voice: A real yes needs room for a no, and saying no isn't selfish. Say it kindly and clearly.
 Not for: duties of care they truly owe a child.
 Source: general
 
@@ -198,7 +198,7 @@ Source: general
 Part: B
 Teaching: You can care fully and still have limits.
 Pick when: they give and give and still feel it is not enough.
-Voice: Enough is not measured by how tired you are. Be willing to give what you can and name what you cannot.
+Voice: Enough isn't measured by how tired you are. Give what you can, and say plainly what you can't.
 Not for: neglect of someone who depends on them.
 Source: general
 
@@ -206,7 +206,7 @@ Source: general
 Part: C
 Teaching: Losing a role does not mean losing your worth.
 Pick when: they feel useless after losing a job or role.
-Voice: Work is something you do, not who you are. Be willing to see what you still bring, with or without a role.
+Voice: Work is something you do, not who you are. Look at what you still bring, with or without a role.
 Not for: money danger that needs practical help first.
 Source: general
 
@@ -214,7 +214,7 @@ Source: general
 Part: B
 Teaching: Listening first opens the door to being heard.
 Pick when: they say others never listen.
-Voice: Both sides may be waiting to be heard. Be willing to listen fully first and watch the door open.
+Voice: Both of you may be waiting to be heard. Listen fully first, and watch how the door opens.
 Not for: someone who is being shouted at or put down.
 Source: general
 
@@ -222,7 +222,7 @@ Source: general
 Part: D
 Teaching: You cannot choose every task, but you choose what you bring.
 Pick when: they hate their work, study or chores.
-Voice: Some tasks cannot be chosen, but what you bring to them can. Be willing to give one thing you love a place in your work.
+Voice: You can't always choose the task, but you can choose what you bring to it. Give one thing you love a place in your work.
 Not for: unsafe or abusive places. Never push quitting or staying.
 Source: yours
 

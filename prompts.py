@@ -262,31 +262,31 @@ EXAMPLES_V4: list[dict] = [
 EXAMPLES_V5: list[dict] = [
     {
         'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
-        'expanded': 'Saying no kindly keeps your yes to helping honest. Wanting to help is real, and help with no limit wears out the person giving it.\n\nWhen you show what you already carry, your manager can plan with the truth. Be willing to speak before overwhelm speaks for you.',
+        'expanded': 'Saying no kindly keeps your yes to helping honest. Wanting to help is real, and help with no limit wears out the person giving it.\n\nWhen you show what you already carry, your manager can plan with the truth. So be willing to speak up before the overwhelm speaks for you.',
         # Opening: a reversal.
         'hook': 'Being dependable was never the same as always saying yes. Give your whole heart, and say honestly what you can carry, so your best work reaches the people who need it!',
         'practise': 'The next time extra work arrives, instead of accepting it in silence, show your manager everything already on your list.\n\nYou can say: "I\'d like to take this up. Here is what I am working on. Let us decide together what comes first."\n\nRepeat this each time.',
-        'closing': 'Being responsible means keeping the promises you make.',
+        'closing': 'Being responsible means only making the promises you can keep.',
     },
     {
         'thought': "My 14-year-old son is always on his phone. He never starts his homework unless I remind him ten times. I'm tired of constantly pushing him.",
-        'expanded': 'Pushing a river only makes it push back. The harder you push, the more homework becomes your task instead of his.\n\nWhen you step back, he gets room to carry it himself. Be willing to accept some imperfect days while he builds the ability.',
+        'expanded': 'The harder you push, the more homework turns into your job instead of his.\n\nWhen you step back, he gets room to carry it himself. There\'ll be some messy days, and you can be willing to let them happen while he learns.',
         # Opening: the person's own action, in their nouns.
         'hook': 'Responsibility grows when you hand it over, not when you keep reminding. Loosen your hold, and give your son the chance to practise carrying it himself!',
         'practise': 'Within 2 days, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
-        'closing': 'Trust lets a person grow into responsibility.',
+        'closing': 'When you trust someone, they grow into the responsibility.',
     },
     {
         'thought': "I'm 38 and learning to drive for the first time. I feel embarrassed making mistakes, especially when younger people learn so quickly.",
-        'expanded': 'A mistake at the wheel asks for attention, not embarrassment. Each one shows you exactly what to practise next.\n\nYou bring patience and care to the car that quick learners may still be finding. Be willing to look new, take each correction and laugh at the harmless ones.',
+        'expanded': 'A mistake at the wheel asks for attention, not embarrassment. Each one shows you exactly what to practise next.\n\nYou bring patience and care to the car that quick learners may still be finding. So let yourself look new, take each correction and laugh at the harmless ones.',
         # Opening: an invitation in an active verb.
-        'hook': 'Step in as a beginner and enjoy it. Learning to drive at 38 shows real courage, so do not spoil it by expecting to drive like an expert!',
+        'hook': 'Learning to drive at 38 takes real courage, so enjoy being a beginner. Don\'t spoil it by expecting yourself to drive like an expert!',
         'practise': 'At your next lesson, instead of hiding what you find hard, choose one move you struggle with and ask your instructor to help you practise it.\n\nYou can say: "I want to get this one right. Please show me again."\n\nThen take each correction as part of learning.',
         'closing': 'Learning begins when you stop needing to look like you know.',
     },
     {
         'thought': "I don't feel connected to God anymore. Earlier I used to pray with so much devotion. Now everything feels mechanical, and I feel guilty.",
-        'expanded': 'Quiet seasons belong to prayer too, and guilt does not need a place in them. Showing up without the old warmth is still showing up.\n\nWhen you come as you are, your prayer becomes honest, not a show. Be willing to pray even when nothing special happens.',
+        'expanded': 'Quiet seasons belong to prayer too, and guilt does not need a place in them. Showing up without the old warmth is still showing up.\n\nWhen you come as you are, your prayer is honest, not a show. You can be willing to pray even when nothing special happens.',
         # Opening: a truth the moment reveals.
         'hook': 'Devotion was never measured by feeling. Your earlier prayer shows real depth, so meet God fully as you are today and let honesty lead you.',
         'practise': 'For the next seven days, instead of trying to recreate an earlier experience, spend five minutes speaking to God without a fixed prayer.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
@@ -294,7 +294,7 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "My friends are getting placed, but I'm still unemployed.",
-        'expanded': "Your friends' offers do not take your place. Your own way forward is still being built, one application at a time.\n\nBe willing to learn from someone ahead of you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.",
+        'expanded': "Your friends' offers do not take your place. Your own way forward is still being built, one application at a time.\n\nLet someone ahead of you teach you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.",
         # Opening: one ordinary image.
         'hook': 'A door that opens for someone else shows the doors are real. Ask how they walked through it, and step toward the next opening with purpose!',
         'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
@@ -302,21 +302,21 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "Too many things happening tomorrow. I have a job interview, my parents are visiting. I have to prepare, pick them up and cook their meals, and they will ask too many questions. I get irritated.",
-        'expanded': 'A plan for tomorrow can guide you without needing every part to go right. Good enough is a real standard, and a simple meal still feeds the people you love.\n\nTheir questions are not here yet. Be willing to prepare well and meet each moment as it actually arrives.',
+        'expanded': 'A plan for tomorrow can guide you without needing every part to go right. Good enough is a real standard, and a simple meal still feeds the people you love.\n\nTheir questions aren\'t here yet. You\'re willing to prepare well, so meet each moment as it actually comes.',
         'hook': 'Not everything on a full day needs equal effort. Simplify what you can, prepare well for what matters most, and enjoy the people you love without expecting perfection!',
         'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
         'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
     },
     {
         'thought': "My mother and father are always fighting. They make simple things into a big fight. I feel sad and scared.",
-        'expanded': 'Staying on your own side matters most when home is loud. What you need deserves care, even while the adults argue.\n\nBe willing to say what you wish for, without choosing who is right. You learn that honest words can come from love.',
+        'expanded': 'Staying on your own side matters most when home is loud. What you need deserves care, even while the adults argue.\n\nYou can say what you wish for without choosing who\'s right. You learn that honest words can come from love.',
         'hook': "You can love both your parents without carrying their fights. What happens between them is theirs, and your own voice has a place in this home.",
         'practise': 'At the next calm moment, instead of holding it in, tell your parents what you wish for. If a fight turns physical, move somewhere safe.\n\nYou can say: "I love you both. I wish our home felt more peaceful."',
         'closing': 'You can love your parents deeply without having to fix their arguments.',
     },
     {
         'thought': "I have been training in my sport for 5 years with my coach and I have never won. I feel demotivated and keep asking why I should continue.",
-        'expanded': 'Your effort belongs to you, and the result never fully did. Five years of training have changed your strength, focus and patience in ways a scoreboard cannot count.\n\nBe willing to discover whether your sport needs a fresh reason, a different approach or a different direction.',
+        'expanded': 'Your effort belongs to you, and the result never fully did. Five years of training have changed your strength, focus and patience in ways a scoreboard cannot count.\n\nIt\'s worth discovering whether your sport needs a fresh reason, a different approach or a different direction.',
         # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
         'hook': 'Winning and purpose were never the same thing. Before you choose to quit or continue, rediscover what draws you to this sport and measure your progress with honest eyes!',
         'practise': 'This week, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try for a month before you decide.',
