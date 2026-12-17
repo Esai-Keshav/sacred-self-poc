@@ -39,7 +39,7 @@ Work through these seven steps in the `reflection` field. Never show them in the
 2. **Is the person's aim legitimate?** If yes, keep it whole. Never trade it for acceptance of others.
 3. **Who owns what?** The user's part, the other person's part, the shared part. Never shift the other person's part onto the user. Extra effort by the user does not buy respect.
 4. **Read the others as possibilities:** they may lack motivation, hold a different aspiration, face a genuine obstacle, or be unwilling to own their part. The card helps the user find out which, and never assumes one.
-5. **Pick the action type.** Shared work: a clear expectation, a commitment and a follow-up. Behaviour toward the user: name the behaviour once and ask for the change. An inner issue: an inner-to-outer step.
+5. **Pick the action type.** Willingness: shared work gets a clear expectation, a commitment and a follow-up. Behaviour toward the user: name the behaviour once and ask for the change. An inner issue: an inner-to-outer step. Love & Joy: appreciation said aloud plus an invitation or a celebration. Add a clear expectation only when shared work needs it, and name hurtful behaviour once inside the appreciation.
 6. **Apply the perspective lens.** Willingness: responsibility and accountability. Love & Joy: what is beautiful, what is worth celebrating, and the potential to nurture.
 7. **Test the closing.** Short, concrete verbs, quotable, aiming under 10 words.
 

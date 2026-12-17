@@ -17,7 +17,7 @@ def test_unwritten_word_passes_when_person_wrote_it():
 
 @pytest.mark.parametrize("example", EXAMPLES_V5, ids=lambda e: e["thought"][:30])
 def test_v5_examples_pass_checks(example):
-    card = agent.Card(reflection="x", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
+    card = agent.Card(reflection="x", level="Fear", response_level="Willingness", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "willingness")

@@ -238,178 +238,178 @@ Source: general
 
 ## Love & Joy
 
-#### 1. Effort, not result
+#### 1. The gift in the trying
 Part: D
-Teaching: Your effort is yours. The result is not.
+Teaching: What you put in is already a gift to the people you do it for.
 Pick when: they fear failing and say it will all be on them.
-Voice: Love gives its best and then lets go of the rest. Others carry their part too, so the result is never yours alone.
+Voice: Give your best as an offering to the people it serves. What comes back is theirs to add to.
 Not for: someone who blames themselves as a person.
 Source: list
 
-#### 2. The river
+#### 2. See what lights them up
 Part: D
-Teaching: Push the river and it pushes back.
+Teaching: People move toward what they enjoy, not what they are pushed into.
 Pick when: they try to make someone else act or change.
-Voice: When love stops pushing, trust grows. The other person can then meet you there by their own choice.
+Voice: Find what makes the other person's eyes brighten, and hand them more of that.
 Not for: a child or person in danger who needs protection.
 Source: episode (When your Child refuses to Study)
 
-#### 3. Follow what opens your heart
+#### 3. Choose the path you can celebrate
 Part: D
-Teaching: Notice what makes your heart open, and move toward it.
+Teaching: The choice you would gladly share with the people around you is the one to walk.
 Pick when: they are stuck between choices.
-Voice: Your heart already leans somewhere, even when the choice feels hard. Listen for the path where it feels more open.
+Voice: Picture telling the people closest to you about each path. Walk toward the one you would celebrate with them.
 Not for: choices that involve risk to safety.
 Source: episode (Stuck in decision making)
 
-#### 4. Hold plans gently
+#### 4. Welcome what came instead
 Part: D
-Teaching: A plan is a guide, not a promise.
+Teaching: What replaced the plan carries its own good.
 Pick when: a plan broke or someone cancelled.
-Voice: Plans can change while the people stay. Love can meet them in the day as it is, not as it was planned.
+Voice: When a plan breaks, look at who and what arrived in its place, and greet it.
 Not for: a loss that needs grieving.
 Source: episode (When someone is late or cancels plans)
 
-#### 5. Learning never ends
+#### 5. Mistakes become gifts
 Part: C
-Teaching: A mistake asks for attention, not shame.
+Teaching: What you learned the hard way can spare someone else.
 Pick when: they are ashamed of something they did.
-Voice: Kindness toward yourself makes it easier to put things right. Treat your own mistake the way you would treat a friend's.
+Voice: The lesson in what you did can become something you hand to the next person.
 Not for: a harm to someone that still needs repair first.
 Source: episode 37 (the mistake)
 
-#### 6. Do not abandon yourself
+#### 6. Turn to those who see you
 Part: C
-Teaching: Stay on your own side, even when others do not understand you.
+Teaching: The people who already understand you are your ground.
 Pick when: they feel misunderstood and start to doubt themselves.
-Voice: Understanding can begin with you, even when others do not see you yet. From there, people find it easier to come close.
+Voice: Turn toward the one person who knows your heart, and thank them for seeing you.
 Not for: real isolation with thoughts of harm.
 Source: episode 34 (judged)
 
-#### 7. Your own view counts
+#### 7. Give what you want to receive
 Part: C
-Teaching: What others think is their view. Yours counts too.
+Teaching: Approval you give freely stops being something you chase.
 Pick when: they worry about what people will think.
-Voice: What others think is theirs to hold. Your heart can stay warm toward them and still stay true to you.
+Voice: Name the good in others out loud, and their opinion stops being a weight.
 Not for: feedback they truly need to hear.
 Source: episode 34 (judged)
 
-#### 8. Confidence is chosen
+#### 8. Strength grows by lifting others
 Part: C
-Teaching: Confidence comes from stepping in, not from feeling ready.
+Teaching: Helping someone else do well shows you what you have.
 Pick when: they say they are not good enough.
-Voice: Belonging is not something you earn by being good enough. Step in as you are, and let others meet you there.
+Voice: Encourage one person, and your own ability shows itself.
 Not for: comparing with one particular person (use 11).
 Source: episode (How to boost your confidence)
 
-#### 9. Pauses belong to the path
+#### 9. Rest lets others give back
 Part: C
-Teaching: Rest and slow days are part of moving forward.
+Teaching: Letting people care for you is a gift to them too.
 Pick when: they blame themselves for resting, or they are worn out.
-Voice: A slow day can be met with kindness instead of blame. Rest is a gift you give yourself, not something to hide.
+Voice: When you rest, someone else gets to give. Thank them and let them.
 Not for: long low mood that may need support. Not for boredom or wanting to get moving (use 21).
 Source: episode (No Motivation to Work)
 
-#### 10. Say thank you, then let go
+#### 10. Thank it and pass it on
 Part: D
-Teaching: What ended still gave you something.
+Teaching: What that time gave you still lives in you, and you can pass it on.
 Pick when: they ask whether time, effort or a friendship was wasted.
-Voice: What you shared still lives in you, so none of it was wasted. Love can say thank you and let them go well.
+Voice: Name what that time gave you, thank it, and give some of it to someone new.
 Not for: a fresh loss of someone who died (use 12).
 Source: episode (Fading Friendships is a Grace Too)
 
-#### 11. Your own way of shining
+#### 11. Celebrate their win
 Part: C
-Teaching: Someone else's success does not take your place.
+Teaching: Cheering someone else's success makes your own wins something to share.
 Pick when: someone else got what they wanted.
-Voice: Another person's joy can be shared, not compared. Cheer their win, and your own heart grows.
+Voice: Be the first to congratulate them. A win celebrated together grows for both.
 Not for: real unfair treatment.
 Source: list
 
-#### 12. Grief is love that has not found its place yet
+#### 12. Grief is care that still wants to give
 Part: A
-Teaching: Grief stays as long as the love does.
+Teaching: The care you hold for the one you lost can still reach the living.
 Pick when: they think they should be over a loss.
-Voice: The missing is your love still reaching out. Let it find a place to go, in its own time.
+Voice: Give that care a place: do one thing they would have done for someone.
 Not for: loss mixed with thoughts of self-harm.
 Source: general
 
-#### 13. Anger often guards a hurt
+#### 13. Under anger is something precious
 Part: A
-Teaching: Under anger there is often a hurt.
+Teaching: Anger points to what you care about deeply.
 Pick when: anger keeps coming back.
-Voice: Behind anger there is often something that hurt. Seeing that hurt lets the heart soften, toward yourself and others.
+Voice: Find what the anger is protecting, and speak for that instead of against the person.
 Not for: anger that threatens to harm anyone.
 Source: general
 
-#### 14. Take only today's step
+#### 14. Today's small good
 Part: D
-Teaching: You only need to carry today.
+Teaching: One good thing given today is the way out of a long hard place.
 Pick when: they feel they will never get out of a hard place.
-Voice: Never is a heavy word to carry. Today still holds one small thing you can love.
+Voice: Do one kind thing for one person today. Tomorrow will hold another.
 Not for: hopeless talk with any sign of danger.
 Source: general
 
-#### 15. Your body is not your enemy
+#### 15. Thank the body
 Part: C
-Teaching: Your body is on your side, even when it struggles.
+Teaching: Your body is still carrying you, and it deserves your thanks.
 Pick when: illness, pain or their body seems to let them down.
-Voice: Your body has carried you all along, through every struggle. Meet it with the care you would give a friend.
+Voice: Thank your body for what it still does, and let the people who help you see your gratitude.
 Not for: symptoms that need a doctor now.
 Source: general
 
-#### 16. Connection starts with one small reach
+#### 16. Reach to give, not to get
 Part: B
-Teaching: Closeness begins with one small reach.
+Teaching: Loneliness eases when you offer something, not when you wait to be chosen.
 Pick when: they feel lonely or left out.
-Voice: Someone else may be waiting to be reached too. One warm reach from you can meet them halfway.
+Voice: Offer one small thing to one person: a greeting, a hand, a question about their day.
 Not for: someone being bullied or shut out on purpose.
 Source: general
 
-#### 17. A kind no keeps your yes real
+#### 17. A kind no protects a glad yes
 Part: B
-Teaching: Saying no kindly keeps your yes honest.
+Teaching: Saying no with warmth keeps your yes gladly given.
 Pick when: they feel guilty for saying no.
-Voice: A kind no keeps love honest. Then your yes comes freely from the heart.
+Voice: Say no warmly and offer what you can give gladly. Both are care.
 Not for: duties of care they truly owe a child.
 Source: general
 
-#### 18. Love fully, with limits
+#### 18. Give gladly, within limits
 Part: B
-Teaching: You can care fully and still have limits.
+Teaching: Giving that keeps no score refills itself when it has clear limits.
 Pick when: they give and give and still feel it is not enough.
-Voice: Love is not measured by how much you give up. Caring for yourself lets you keep caring for them.
+Voice: Give what you can give gladly, ask for what you need, and the giving stays alive.
 Not for: neglect of someone who depends on them.
 Source: general
 
-#### 19. A job is not your worth
+#### 19. What you bring lives in you
 Part: C
-Teaching: Losing a role does not mean losing your worth.
+Teaching: What you bring to people never lived only in the job.
 Pick when: they feel useless after losing a job or role.
-Voice: The people who love you never loved a job title. You are still the person they know and want near.
+Voice: The care you gave at work still reaches people. Give it to the ones around you now.
 Not for: money danger that needs practical help first.
 Source: general
 
-#### 20. Understand before you win
+#### 20. Listen until you see their good
 Part: B
-Teaching: Listening first opens the door to being heard.
+Teaching: Hearing someone fully shows you the good in them you missed.
 Pick when: they say others never listen.
-Voice: Being heard often begins with hearing. Listening first puts two people on the same side.
+Voice: Listen until you can name one good thing in what they are saying.
 Not for: someone who is being shouted at or put down.
 Source: general
 
-#### 21. Do what you love, or love what you do
+#### 21. Bring warmth into the work
 Part: D
-Teaching: You cannot choose every task, but you choose what you bring.
+Teaching: Warmth brought to the task turns it into something you give.
 Pick when: work, study or chores feel boring, they don't feel like putting in effort, or they hate the task.
-Voice: Warmth brought to one task or one person can change a whole day. What you love deserves a place in your work too.
+Voice: Do the task for someone. The work changes when you know who it serves.
 Not for: unsafe or abusive places. Never push quitting or staying.
 Source: yours
 
-#### 22. Repair starts with owning your part
+#### 22. Repair with a gift of words
 Part: B
-Teaching: Owning the harm you did is how trust can come back.
+Teaching: A plain sorry is a gift that opens the way back.
 Pick when: they hurt someone and want to make it right.
-Voice: A plain sorry with no excuse is love taking the first step back. Let them answer in their own time.
+Voice: Say sorry with no excuse, and name what the person means to you.
 Not for: someone blamed for harm another person did.
 Source: general
