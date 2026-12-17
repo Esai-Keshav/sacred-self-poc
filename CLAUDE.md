@@ -11,7 +11,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Architecture
 
-`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy) in parallel. Each returns a `Card` or a `Fallback`. `Card` fields are `expanded`, `hook`, `practise`, in that order. The hook word range is checked by an output validator that raises `ModelRetry`. Prompt text is in `prompt/` as Markdown: `language_common.md` (safety, scope, grounding, identity and card rules shared by every perspective), `willingness.md` and `love_joy.md` (one perspective each) and `language_v1.md`, `language_v2.md` or `language_v4.md` (the voice guide). `config.PROMPT_VERSION` picks the voice guide, which with the examples applies to Willingness only; `prompts.py` builds the system prompt. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`). Prompt text is in `prompt/` as Markdown: `language_common.md` (scope, grounding, decision ladder, card and practise rules, crisis exception, shared by every perspective), `willingness.md`, `love_joy.md` and `reason.md` (one perspective each), `teachings.md` (fills `{TEACHINGS}`) and `language_v1`–`v5.md` (the voice guide). `config.PROMPT_VERSION` picks the voice guide, which with the examples in `prompts.py` applies to Willingness only; `prompts.py` builds the system prompt. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+
+## Prompt changes from client feedback
+
+- Client feedback lives in `docs/feedback/`. `docs/feedback/client-bans.md` is the consolidated list of what the client rejected. Check every prompt edit against it.
+- Fix the rule that causes a fault, never patch one example. Examples in prompts must use new scenarios, never the client's test queries (they are the held-out eval set).
+- Love & Joy only: find the user's dream or milestone first (step 4a), celebrate it, appreciate the other person's good. Not for Willingness.
+- Willingness: accountability and clear commitments, never accommodation.
+- Practise uses a natural moment, never a mechanical timeframe ("within 2 days", "ten minutes").
+- Verify with a manual run of the client queries plus unseen ones; append results to `docs/feedback/manual_run_<date>.md`. Each run writes rows to Supabase.
 
 ## Workflow
 

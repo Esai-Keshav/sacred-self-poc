@@ -273,7 +273,7 @@ EXAMPLES_V5: list[dict] = [
         'expanded': 'The harder you push, the more homework turns into your job instead of his.\n\nWhen you step back, he gets room to carry it himself. There\'ll be some messy days, and you can be willing to let them happen while he learns.',
         # Opening: the person's own action, in their nouns.
         'hook': 'Responsibility grows when you hand it over, not when you keep reminding. Loosen your hold, and give your son the chance to practise carrying it himself!',
-        'practise': 'Within 2 days, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
+        'practise': 'Tonight, instead of reminding him, agree on a homework routine with your son and let him choose his own reminder.\n\nYou can say: "I\'d like you to take charge of this. I\'m here if you need help."\n\nThen step back.',
         'closing': 'When you trust someone, they grow into the responsibility.',
     },
     {
@@ -297,7 +297,7 @@ EXAMPLES_V5: list[dict] = [
         'expanded': "Your friends' offers show the way in is open. Your own way forward is still being built, one application at a time.\n\nLet someone ahead of you teach you. Ask, listen and adjust your approach. Every application you send teaches you something about the next one.",
         # Opening: one ordinary image.
         'hook': 'A door that opens for someone else shows the doors are real. Ask how they walked through it, and step toward the next opening with purpose!',
-        'practise': 'Within 2 days, instead of comparing in silence, message one friend who got placed and ask for 15 minutes on how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
+        'practise': 'The next time you hear a friend got placed, instead of comparing in silence, message them and ask how they prepared.\n\nYou can say: "Congratulations on your offer. I would love to hear how you prepared."\n\nThen use one idea in your next application.',
         'closing': "A friend's success can light the road you walk next.",
     },
     {
