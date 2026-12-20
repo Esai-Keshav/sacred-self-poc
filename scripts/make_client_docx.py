@@ -1,0 +1,128 @@
+"""Build the client Word doc from live prompts.
+
+    uv run --with python-docx python scripts/make_client_docx.py [version]
+
+No version: current config version, output named after current git branch.
+With version (e.g. v3): doc built as if that language version were active,
+app config untouched, output named after the version.
+Prompts stay verbatim; only heading/list/bold markup becomes Word styling.
+"""
+
+import re
+import subprocess
+import sys
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+
+import prompts as prompts_mod
+from prompts import build_system_prompt
+
+VERSION = sys.argv[1] if len(sys.argv) > 1 else None
+if VERSION:
+    prompts_mod.LANGUAGE_FILES.setdefault(VERSION, f"language_{VERSION}.md")
+    prompts_mod.config.PROMPT_VERSION = VERSION
+
+OUT_DIR = Path(__file__).parent.parent / "docs"
+HEADING_LEVELS = {"#": 2, "##": 2, "###": 3, "####": 4}
+BOLD, ITALIC, CODE = re.compile(r"\*\*(.+?)\*\*"), re.compile(r"\*(.+?)\*"), re.compile(r"`([^`]+?)`")
+LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
+
+
+def rich(par, text):
+    text = LINK.sub(r"\1", text)
+    parts = re.split(r"(\*\*.+?\*\*|\*[^*]+?\*|`[^`]+?`)", text)
+    for part in parts:
+        if not part:
+            continue
+        run = par.add_run()
+        if BOLD.fullmatch(part):
+            run.text, run.bold = part[2:-2], True
+        elif CODE.fullmatch(part):
+            run.text, run.font.name = part[1:-1], "Consolas"
+        elif ITALIC.fullmatch(part):
+            run.text, run.italic = part[1:-1], True
+        else:
+            run.text = part
+
+
+def add_prompt(doc, prompt):
+    in_code = False
+    for raw in prompt.splitlines():
+        line = raw.strip()
+        if line.startswith("```"):
+            in_code = not in_code
+            continue
+        if not line or set(line) <= {"-", "_", "*"}:
+            continue
+        heading = re.match(r"^(#{1,4})\s+(.*)", line)
+        if heading and not in_code:
+            doc.add_heading(level=HEADING_LEVELS[heading.group(1)]).add_run(heading.group(2).replace("**", ""))
+            continue
+        if line.startswith("|"):
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if all(set(c) <= {"-", " "} for c in cells):
+                continue
+            rich(doc.add_paragraph(), " — ".join(cells))
+            continue
+        if line.startswith(("- ", "* ")):
+            rich(doc.add_paragraph(style="List Bullet"), line[2:])
+        elif re.match(r"^\d+\.\s", line):
+            rich(doc.add_paragraph(style="List Number"), re.sub(r"^\d+\.\s", "", line))
+        elif line.startswith("> "):
+            par = doc.add_paragraph()
+            rich(par, line[2:])
+            for r in par.runs:
+                r.italic = True
+        else:
+            rich(doc.add_paragraph(), line)
+
+
+def build():
+    if VERSION:
+        suffix = VERSION
+    else:
+        suffix = subprocess.run(["git", "branch", "--show-current"], capture_output=True, text=True).stdout.strip() or "branch"
+    doc = Document()
+    doc.core_properties.title = "Sacred Self — AI Prompts"
+    doc.core_properties.subject = f"Prompts version {VERSION or prompts_mod.config.PROMPT_VERSION}"
+
+    title = doc.add_heading("Sacred Self — AI Prompts", level=0)
+    title.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    doc.add_paragraph(f"For review. Prepared {date.today().strftime('%d %B %Y')}.").alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    doc.add_heading("What the AI receives each time", level=1)
+    for bullet in (
+        "The person's own message, exactly as written.",
+        "Today's date, so words like \"today\" and \"this week\" make sense.",
+        "Nothing else about the person. No name, no account details, no past messages or cards.",
+    ):
+        doc.add_paragraph(bullet, style="List Bullet")
+
+    doc.add_heading("The two cards", level=1)
+    doc.add_paragraph(
+        "Every message produces two cards. The Willingness card helps the person take part in their own "
+        "growth: see what is theirs to own, learn from the moment, and take one clear step. The Love & Joy "
+        "card looks at the same moment from kindness and appreciation: what is good in the people involved, "
+        "and one warm, natural thing to do or say."
+    )
+    doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
+
+    doc.add_heading("Prompt 1 — Willingness", level=1)
+    add_prompt(doc, build_system_prompt("willingness"))
+
+    doc.add_heading("Prompt 2 — Love & Joy", level=1)
+    add_prompt(doc, build_system_prompt("love_joy"))
+
+    out = OUT_DIR / f"Sacred-Self-AI-Prompts-{suffix}.docx"
+    doc.save(out)
+    print(f"wrote {out} ({out.stat().st_size:,} bytes)")
+    return out
+
+
+if __name__ == "__main__":
+    build()
