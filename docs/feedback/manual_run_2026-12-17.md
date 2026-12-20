@@ -508,3 +508,652 @@ INPUT: My son wants to quit engineering in third year to do music.
   practise_words: 54
   closing: "Love stays close as a son's path takes shape."
   closing_words: 9
+
+# Run 4 (L&J own teachings, split action type, no love/joy words, holistic examples, level print)
+
+Run: `uv run python run.py` (scratchpad script), both perspectives, 4 client queries + 3 unseen (E, F, G). Saved ids 530-543.
+
+Findings:
+- Teachings now differ in content for every query. Slot numbers still match (D-2 The river vs D-2 See what lights them up).
+- Love & Joy card fields hold zero love/loving/loved/joy/joyful.
+- Hooks differ: Willingness names responsibility, Love & Joy celebrates the dream (B.Ed teacher, son music).
+- Practise still converges: Love & Joy on A, C, F asks for tasks, deadlines and a review, same as Willingness. Only the opener ("I value...") differs.
+- Love & Joy hooks and closings stay abstract ("A partnership grows when...", "Family care grows when both parents have a part"), breaking the no-abstract-subject rule.
+- User level judged differently per perspective (A: Anger vs Desire).
+
+```
+
+=== QUERY A ===
+INPUT: None in my office team have the will to earn and grow.. they are too comfortable to take up any task.. they lack the fire to grow.. i am finding it hard to persuade them.. they are not matching my speed
+                 pydantic-ai v2.68.0 • Python 3.12.13
+
+      / \        model: openai:gpt-6.1-terra • output: LoveJoyCard | Fallback • tools: 0
+     /   \         capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Anger (150) -> response Willingness (310)
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=531
+  teaching: 'D-2 The river'
+  hook: "You cannot create someone else's desire to grow or earn. Set a clear expectation and invite a commitment to shared work!"
+  expanded: 'Will belongs to each person, while work needs shared ownership. Clear expectations make it possible to see who commits.\n\nA different speed may reflect an obstacle or different aims. Learn from their answers and adjust how you lead. Each person remains responsible for their own part.'
+  practise: 'At your next team meeting, instead of persuading everyone to feel differently, ask each person to own a specific task and agree on a finish date.\n\nYou can say: "I want us to make progress together. Please choose a task and a finish date. Let\'s review it then."'
+  closing: 'Shared work moves when each person carries their own part.'
+
+--- love_joy | failed=False | saved_id=530
+  teaching: 'D-2 See what lights them up'
+  hook: "A team that earns and grows together is worth celebrating. Each person's own ambition can bring fresh life to that shared goal."
+  expanded: 'None may yet show what earning and growth mean. Each team member can have a different reason to grow.\n\nIn the office, those different aims can meet real tasks. The team can connect individual hopes with shared results.'
+  practise: 'At your next office team meeting, invite each person to share what they want to earn or learn, then ask each to take a task and agree when to review it together.\n\nYou can say: "I value what we can build together. Tell me what growth means to you, and let\'s agree on a task and a review."'
+  closing: 'Different hopes can give shared work its deepest meaning.'
+
+=== QUERY B ===
+INPUT: i am currently studying B.ed. In my final semester. i asked my husband if we can keep a maid for domestic help so that i can concentrate on my exams.. but he is not agreeing. how much ever i step up at home, he keeps pointing out mistakes like table is not clean, sofa is not clean.. he will tell he will offer help but while offering it he will constantly scold.. like while washing vessels he will shout why soo many vessels.. those vessels are used for basic cooking
+[willingness] [teaching] B-NEW: Shared domestic work needs respectful words and a clear agreement.
+[willingness] [level] user Fear (100) -> response Willingness (310)
+[love_joy] [teaching] B-18 Give gladly, within limits
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=533
+  teaching: 'B-NEW: Shared domestic work needs respectful words and a clear agreement.'
+  hook: 'Asking for help shows you have already taken an important step. Your exam preparation calls for a fair arrangement, not flawless housework!'
+  expanded: 'Mistakes in housework leave your need for help unchanged. Respectful words matter when work is being shared.\n\nYour exams deserve practical support, alongside basic household needs. Learn what arrangement your husband will actually agree to. That clarity helps you make choices beyond this semester.'
+  practise: 'At a calm moment, if it is safe, ask your husband to agree on domestic help and speak without scolding.\n\nYou can say: "I want time to study. Let\'s agree on maid help or a share of chores. Please speak without shouting."\n\nListen to his response.'
+  closing: 'Help meets a need, not a test of perfect housekeeping.'
+
+--- love_joy | failed=False | saved_id=532
+  teaching: 'B-18 Give gladly, within limits'
+  hook: 'Your dream of becoming a teacher deserves support throughout your final semester. A home can make space for that dream through shared care.'
+  expanded: 'The help your husband offers can include respectful words. A clean table need not decide whose work matters.\n\nYour final semester deserves practical support at home. Your exams and the household both call for care.'
+  practise: 'Before your next exam preparation session, speak with your husband about help rather than trying to do more alone. Appreciate his offer and ask for both practical help and respectful words.\n\nYou can say: "I appreciate your offer to help. I\'d like us to hire a maid for my exams and speak without scolding over the vessels."'
+  closing: "A teacher's dream deserves care beyond a spotless home."
+
+=== QUERY C ===
+INPUT: My co-founder keeps missing deadlines and I end up doing his share.
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Anger (150) -> response Love (500)
+
+--- willingness | failed=False | saved_id=535
+  teaching: 'D-2 The river'
+  hook: 'You have kept the work moving by taking on his share. You cannot create his desire, but you can ask for commitment!'
+  expanded: 'His share needs his own agreement to carry it. A deadline matters when its owner stands behind it.\n\nA clear reply helps you discover what stands in the way. You can then choose how to work together with open eyes.'
+  practise: 'Before the next deadline, instead of taking over his share, ask your co-founder to commit to a specific part and date.\n\nYou can say: "I want us both to own our work. Please commit to your part and a date, and let\'s agree when to check in."'
+  closing: 'A partnership grows stronger when responsibility has two owners.'
+
+--- love_joy | failed=False | saved_id=534
+  teaching: 'D-2 See what lights them up'
+  hook: "The venture you are building together deserves each founder's full participation. A partnership grows when both people can contribute to its future."
+  expanded: "A deadline can bring both founders into one agreement. Each person's share deserves a clear and willing commitment.\n\nYour co-founder may see possibilities you haven't yet considered. Together, you can shape work that each person owns."
+  practise: 'At your next work discussion, rather than taking on his share, invite your co-founder to agree on the work and deadlines he can own, and when you\'ll check progress together.\n\nYou can say: "I value what we\'re building together. Let\'s agree on your tasks, deadlines, and a time to check progress."'
+  closing: 'Partnership gives each founder a real part to carry.'
+
+=== QUERY D ===
+INPUT: My son wants to quit engineering in third year to do music.
+[willingness] [teaching] D-3 Follow what opens your heart
+[willingness] [level] user Neutrality (250) -> response Willingness (310)
+[love_joy] [teaching] D-3 Choose the path you can celebrate
+[love_joy] [level] user Fear (100) -> response Love (500)
+
+--- willingness | failed=False | saved_id=537
+  teaching: 'D-3 Follow what opens your heart'
+  hook: 'A serious choice invites curiosity before anyone reaches a verdict. Give both possibilities a fair hearing and let his own judgment develop!'
+  expanded: 'Music deserves a serious look alongside the engineering degree. Each direction brings different demands and possibilities to consider.\n\nYour son owns the choice and its consequences. You can offer support while he learns what each path requires. This helps him build judgment for choices beyond college.'
+  practise: 'When you talk with your son, invite him to explore both paths with you before either of you settles on an answer.\n\nYou can say: "I want to understand your plans. Let\'s look at the remaining degree, music work and costs together."\n\nListen to his view as you explore.'
+  closing: 'His future takes shape through choices he understands for himself.'
+
+--- love_joy | failed=False | saved_id=536
+  teaching: 'D-3 Choose the path you can celebrate'
+  hook: "Your son's dream of music deserves a thoughtful hearing from you. His own vision can help you both see the choice more fully."
+  expanded: "Music can be a path worth understanding together. Engineering also deserves a clear look before any decision.\n\nYour son may see possibilities you haven't yet considered. You can share your questions about the future, too."
+  practise: 'When you speak with your son about engineering and music, invite him to share his plans before settling on an answer. Talk together about what continuing or leaving engineering would mean.\n\nYou can say: "I want to understand what music means to you. Let\'s look at your plans and the engineering decision together."'
+  closing: 'His future deserves both a dream and careful thought.'
+
+=== QUERY E (unseen) ===
+INPUT: I teach class 6. One parent messages me every night complaining that I give too much homework, and the principal wants better results this term.
+[willingness] [teaching] B-NEW: Clear shared expectations let a teacher respond to different demands without carrying the decision alone.
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] B-20 Listen until you see their good
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=539
+  teaching: 'B-NEW: Clear shared expectations let a teacher respond to different demands without carrying the decision alone.'
+  hook: 'Teaching toward better results calls for choices, not simply more work. Bring the different expectations together and find an approach you can own!'
+  expanded: "Better results begin with clear expectations about homework. The amount alone tells you little about its value.\n\nA parent's concern and a principal's goal both matter. Learn from their views while keeping your own judgment. Shared expectations help you make thoughtful teaching choices."
+  practise: 'At your next conversation with the principal, bring the homework concerns into the discussion about results and ask for an agreed approach.\n\nYou can say: "I want to improve results. Let\'s agree on homework expectations and how I should respond to the parent\'s messages."'
+  closing: 'Good teaching grows when expectations are shared and examined.'
+
+--- love_joy | failed=False | saved_id=538
+  teaching: 'B-20 Listen until you see their good'
+  hook: 'Better results for your class 6 are worth working towards together. Your principal and the parent each have a view worth hearing.'
+  expanded: "Too much homework can invite a closer shared look. A parent's view can show how assignments reach home.\n\nYour class 6 pupils carry learning between two places. Their work at home can inform your classroom choices. Better results can matter to everyone involved."
+  practise: 'Invite the parent to one conversation about homework and the term\'s results. Rather than settling the amount through nightly messages, ask what their child experiences and agree on a suitable time for updates.\n\nYou can say: "I appreciate you sharing your concerns. Let\'s discuss the homework and agree when to exchange updates."'
+  closing: "A child's learning reaches beyond the last classroom bell."
+
+=== QUERY F (unseen) ===
+INPUT: I manage a small accounts team. Two of my juniors don't talk to each other since an argument last month, and the audit starts soon.
+[willingness] [teaching] D-NEW: Clear work agreements allow cooperation without forcing personal reconciliation.
+[willingness] [level] user Neutrality (250) -> response Willingness (310)
+[love_joy] [teaching] B-20 Listen until you see their good
+[love_joy] [level] user Fear (100) -> response Love (500)
+
+--- willingness | failed=False | saved_id=541
+  teaching: 'D-NEW: Clear work agreements allow cooperation without forcing personal reconciliation.'
+  hook: 'Your role as manager gives you a place to set expectations. Ask for professional cooperation while leaving personal reconciliation to them!'
+  expanded: 'Audit work needs clear agreements, even when differences remain. Each person remains responsible for their own part.\n\nA clear agreement makes missing information easier to spot. You can learn where support or follow-up is needed. This builds a way of leading through shared responsibility.'
+  practise: 'Before the audit, if it is safe, bring both juniors together to agree who handles each audit task and when you will check progress.\n\nYou can say: "I want us ready for the audit. Let\'s agree who owns each task and when we\'ll review progress."\n\nFollow up as agreed.'
+  closing: 'Working together begins with a shared job, not shared feelings.'
+
+--- love_joy | failed=False | saved_id=540
+  teaching: 'B-20 Listen until you see their good'
+  hook: 'A team preparing for an audit can find its way forward together. Each junior has a voice worth welcoming into that shared work.'
+  expanded: "Talking brings two views to the same accounts. Each junior can notice details the other misses.\n\nTheir different views can strengthen the team's audit work. Both voices deserve a hearing as the team prepares."
+  practise: 'Before the audit starts, bring both juniors together. Instead of leaving the silence to settle, appreciate each person\'s contribution and invite both views. Ask them to agree on audit duties, how they\'ll communicate, and when to check progress.\n\nYou can say: "I value what each of you brings. Let\'s agree on the work, communication and a check-in."'
+  closing: 'Good accounts grow clearer when more than one voice contributes.'
+
+=== QUERY G (unseen) ===
+INPUT: My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+[willingness] [teaching] C-NEW: A child's sleep pattern offers information rather than a grade on a parent.
+[willingness] [level] user Guilt (30) -> response Willingness (310)
+[love_joy] [teaching] C-8 Strength grows by lifting others
+[love_joy] [level] user Guilt (30) -> response Love (500)
+
+--- willingness | failed=False | saved_id=543
+  teaching: "C-NEW: A child's sleep pattern offers information rather than a grade on a parent."
+  hook: 'Your care for your child reaches beyond any single bedtime. Give yourself the same patience you offer a growing child!'
+  expanded: "Feeling like you're failing calls for a kinder reading. A child's sleep pattern gives you information to work with.\n\nA familiar routine offers your child cues for sleep. Notice what happens and learn as your child grows."
+  practise: 'Tonight, instead of treating the hour as a verdict, begin a simple bedtime routine with your child: dim the lights, read a book, and settle together. Keep the same order on following evenings and notice how your child responds.'
+  closing: 'Care grows through attention, not through a perfect bedtime.'
+
+--- love_joy | failed=False | saved_id=542
+  teaching: 'C-8 Strength grows by lifting others'
+  hook: 'A settled bedtime is a hope worth holding with your family. Motherhood has a meaning far beyond the hour your child sleeps.'
+  expanded: "Failing cannot sum up a mother's care at bedtime. Your two-year-old's sleep is one part of family life.\n\nYour husband has a place in that care too. Together, you can find what fits around his work."
+  practise: 'When your husband is home, invite him to plan a bedtime routine together, including one part he can take on around his work.\n\nYou can say: "I value caring for our child together. Let\'s make a bedtime plan that includes both of us."'
+  closing: 'Family care grows when both parents have a part.'
+```
+
+# Run 5 (L&J practise leads with appreciation + invitation, no deadlines/reviews; final checks 14-15; tailoring example deadline removed)
+
+Saved ids after 543. 14/14 cards, no retries.
+
+Findings:
+- Love & Joy practise no longer asks for deadlines or reviews on A, E, F, G. C still asks "what you can commit to".
+- Abstract-subject closings remain on A, B, C, F ("A team grows when...", "A partnership takes two people...").
+- Zero love/joy words in Love & Joy card fields.
+
+```
+
+=== QUERY A ===
+INPUT: None in my office team have the will to earn and grow.. they are too comfortable to take up any task.. they lack the fire to grow.. i am finding it hard to persuade them.. they are not matching my speed
+                 pydantic-ai v2.68.0 • Python 3.12.13
+
+      / \        model: openai:gpt-6.1-terra • output: LoveJoyCard | Fallback • tools: 0
+     /   \         capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Anger (150) -> response Love (500)
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Anger (150) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=545
+  teaching: 'D-2 The river'
+  hook: 'Your wish for the team to grow gives work direction. You cannot create their desire, so invite clear ownership of shared tasks!'
+  expanded: "Fire for growth belongs to each person who chooses it. Clear agreements give shared work a practical starting point.\n\nA person's response can reveal obstacles or different aims. Let those answers teach you how to lead together."
+  practise: 'At the next team meeting, rather than persuading everyone to feel the same, ask each person to commit to a specific task and date, then agree when to review progress.\n\nYou can say: "I want us to grow together. Please each choose a task and completion date. Let\'s agree when we\'ll review progress."'
+  closing: 'Shared work grows through ownership, not through borrowed fire.'
+
+--- love_joy | failed=False | saved_id=544
+  teaching: 'D-2 See what lights them up'
+  hook: 'Your hope for a team that earns and grows together deserves celebration. Each person can bring their own reasons to that shared goal.'
+  expanded: 'The will to grow can look different across your team. Each person may want something different from the work.\n\nIn the office, their ideas about earning can matter. Their own hopes can give each task shared meaning.'
+  practise: 'At your next team meeting, invite your team to share what earning and growth mean to them, and which task they would like to take on.\n\nYou can say: "I value what we can build together. Tell me what you hope to earn and grow toward, and which task you would like to take on."'
+  closing: "A team grows when each person's hopes find a voice."
+
+=== QUERY B ===
+INPUT: i am currently studying B.ed. In my final semester. i asked my husband if we can keep a maid for domestic help so that i can concentrate on my exams.. but he is not agreeing. how much ever i step up at home, he keeps pointing out mistakes like table is not clean, sofa is not clean.. he will tell he will offer help but while offering it he will constantly scold.. like while washing vessels he will shout why soo many vessels.. those vessels are used for basic cooking
+[love_joy] [teaching] B-18 Give gladly, within limits
+[love_joy] [level] user Anger (150) -> response Love (500)
+[willingness] [teaching] B-NEW: Ask clearly for shared work and respectful speech.
+[willingness] [level] user Fear (100) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=547
+  teaching: 'B-NEW: Ask clearly for shared work and respectful speech.'
+  hook: 'You have already asked for help while continuing your studies. Bring that same purpose to a clear conversation about shared work and respectful words!'
+  expanded: 'Domestic help is a practical way to protect study time. Shared work calls for an arrangement both people understand.\n\nA clean home involves choices about time and work. Listen to his reasons and learn what arrangement is possible. Respectful words belong in that arrangement too.'
+  practise: 'At a calm moment, if it is safe, ask your husband to agree on domestic help or a fair division of work, and to stop shouting.\n\nYou can say: "I want time to study. Let\'s agree on help and speak without shouting."'
+  closing: 'A shared home rests on shared care and respectful words.'
+
+--- love_joy | failed=False | saved_id=546
+  teaching: 'B-18 Give gladly, within limits'
+  hook: 'Your dream of becoming a teacher deserves to be celebrated and supported. Your final semester is a meaningful part of that shared life.'
+  expanded: "Help with vessels can be offered with kindness. Your husband’s offer matters, and his words matter too.\n\nA maid could support your studies and your home. Your exams deserve attention alongside the household's everyday needs."
+  practise: 'When you speak with your husband about the exams, appreciate his offer to help and ask for both domestic help and a change in how he speaks.\n\nYou can say: "I appreciate your offer to help. I want us to discuss hiring a maid and for you to stop shouting about the vessels."'
+  closing: 'A home that supports learning speaks with care.'
+
+=== QUERY C ===
+INPUT: My co-founder keeps missing deadlines and I end up doing his share.
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Anger (150) -> response Love (500)
+
+--- willingness | failed=False | saved_id=549
+  teaching: 'D-2 The river'
+  hook: 'You cannot create his desire to take responsibility for shared work. Your contribution matters, so seek a clear commitment and let his actions reveal what follows!'
+  expanded: 'His share needs his own agreement to carry it. A deadline works best when ownership is clear.\n\nHis answer can reveal an obstacle or a difference in commitment. Learn from what he agrees to and does. This builds a clearer way to work together.'
+  practise: 'At your next conversation, instead of taking over his share, ask him to commit to a deadline and a follow-up.\n\nYou can say: "I want us both to own our work. Please commit to your share and a date. Let\'s agree when to check in."'
+  closing: 'A partnership stands on two people owning their own work.'
+
+--- love_joy | failed=False | saved_id=548
+  teaching: 'D-2 See what lights them up'
+  hook: 'The partnership you are building deserves two people who can speak honestly about their work. Each founder has a part in making that partnership dependable.'
+  expanded: "His share of the work deserves his own attention. His answer can show what he wants to take on.\n\nA deadline gives both founders something concrete to discuss. Each person's part becomes clearer across the work you share."
+  practise: 'At your next discussion about the work, rather than taking on his share, tell your co-founder you value the partnership and invite an honest agreement about his deadlines.\n\nYou can say: "I value what we\'re building together. Tell me what you can commit to and what stands in your way."'
+  closing: 'A partnership takes two people standing behind their work.'
+
+=== QUERY D ===
+INPUT: My son wants to quit engineering in third year to do music.
+[willingness] [teaching] B-NEW: Care for someone's choice by understanding their reasons and its practical demands.
+[willingness] [level] user Neutrality (250) -> response Willingness (310)
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=551
+  teaching: "B-NEW: Care for someone's choice by understanding their reasons and its practical demands."
+  hook: 'Good guidance helps your son think for himself about his future. Give his choice your attention and make space for an honest conversation!'
+  expanded: 'Music deserves a hearing alongside the realities of engineering. A meaningful choice also needs a practical plan.\n\nYour son owns his decision and its consequences. You can offer perspective while learning what matters to him. This kind of listening helps you guide without choosing for him.'
+  practise: 'At a calm moment, invite your son to talk through both finishing engineering and pursuing music, including costs and what each path would involve.\n\nYou can say: "I want to understand what matters to you. Let\'s look at both paths together."\n\nListen to his reasons before offering your view.'
+  closing: 'Good guidance gives his own choices a stronger voice.'
+
+--- love_joy | failed=False | saved_id=550
+  teaching: 'D-2 See what lights them up'
+  hook: 'Your son’s dream of making music deserves a warm hearing. His future can be considered with both openness and care.'
+  expanded: 'Your son’s music may hold aspirations worth understanding fully. His reasons can bring meaning to the choice ahead.\n\nHis third year of engineering matters in that picture. So do the costs and possibilities of pursuing music.'
+  practise: 'When you speak with your son about engineering, welcome his wish to pursue music before weighing the choice together. Invite him to share what draws him to it and how he sees the practical side.\n\nYou can say: "I appreciate how much music means to you. Tell me what you hope for and how you see the way forward."'
+  closing: 'A son’s dream deserves a hearing before a verdict.'
+
+=== QUERY E (unseen) ===
+INPUT: I teach class 6. One parent messages me every night complaining that I give too much homework, and the principal wants better results this term.
+[willingness] [teaching] B-NEW: Clear shared expectations turn competing demands into a plan that can be reviewed.
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=553
+  teaching: 'B-NEW: Clear shared expectations turn competing demands into a plan that can be reviewed.'
+  hook: 'Two demands can be brought together around one clear purpose. Invite shared priorities and make space for thoughtful teaching decisions!'
+  expanded: 'Better results and homework belong in one shared discussion. The amount of work alone cannot settle its value.\n\nLook at what pupils are learning from each task. Their work can teach you where adjustments are needed. Shared priorities help you keep making thoughtful choices.'
+  practise: 'Before your next discussion with the principal, ask to agree on a homework approach that supports this term’s results and addresses the parent’s concern.\n\nYou can say: "I want homework to support better results. Let’s agree on an approach and review it together."'
+  closing: 'Teaching grows stronger when priorities are chosen together.'
+
+--- love_joy | failed=False | saved_id=552
+  teaching: 'D-2 See what lights them up'
+  hook: 'Better results for class 6 are worth working towards together. The parent can offer a view of learning that reaches beyond the classroom.'
+  expanded: "Homework gains meaning when children can use it well. A parent's view can reveal what happens at home.\n\nYour class 6 lessons and home practice belong together. Your principal's goal gives that conversation a shared direction."
+  practise: 'When the parent next messages about homework, invite their view rather than simply defending the amount. Thank them for raising it and ask for one specific detail, while sharing your aim for the class.\n\nYou can say: "Thank you for telling me about the homework. I want class 6 to learn well, and I\'d like to know which part takes the most time at home."'
+  closing: 'Good homework serves learning beyond the classroom walls.'
+
+=== QUERY F (unseen) ===
+INPUT: I manage a small accounts team. Two of my juniors don't talk to each other since an argument last month, and the audit starts soon.
+[willingness] [teaching] B-NEW: Workable cooperation begins with clear shared expectations, even when personal differences remain.
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] B-20 Listen until you see their good
+[love_joy] [level] user Desire (125) -> response Love (500)
+
+--- willingness | failed=False | saved_id=555
+  teaching: 'B-NEW: Workable cooperation begins with clear shared expectations, even when personal differences remain.'
+  hook: 'Your role as manager lets you set a practical standard. You cannot create friendship, but you can seek clear commitments for the work!'
+  expanded: 'Audit readiness grows from clear ownership and dependable communication. Each person remains responsible for their own work.\n\nA shared agreement makes gaps easier to see. Learn from how it works and adjust your support. This builds a team that handles differences through work.'
+  practise: 'Before the audit starts, if it is safe, bring both juniors together and agree who will share which audit information, by when, and when you will check progress.\n\nYou can say: "I want us ready for the audit. Let\'s agree on handoffs and a check-in."'
+  closing: 'A clear agreement lets shared work move across differences.'
+
+--- love_joy | failed=False | saved_id=554
+  teaching: 'B-20 Listen until you see their good'
+  hook: 'Your accounts team has an audit worth meeting with everyone’s voice. Each junior has a place in shaping how that work happens.'
+  expanded: 'Each junior can offer a view of the accounts. Hearing both makes different ways forward more visible.\n\nThe audit gives the team a shared task. Their separate views can guide how work is shared.'
+  practise: 'Before the audit, bring both juniors together rather than letting silence guide the work. Acknowledge their part in the accounts and invite each to suggest how they can communicate during the audit.\n\nYou can say: "I value the work you both do on our accounts. Let’s agree how you’ll communicate during the audit."'
+  closing: 'Colleagues build trust through the work they share.'
+
+=== QUERY G (unseen) ===
+INPUT: My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+[willingness] [teaching] C-NEW: A child's sleep is information for care, not a verdict on a parent.
+[willingness] [level] user Guilt (30) -> response Willingness (310)
+[love_joy] [teaching] C-8 Strength grows by lifting others
+[love_joy] [level] user Guilt (30) -> response Love (500)
+
+--- willingness | failed=False | saved_id=557
+  teaching: "C-NEW: A child's sleep is information for care, not a verdict on a parent."
+  hook: 'Caring for your child includes finding support for the practical parts. Let your wish to help guide you toward answers, not judgment!'
+  expanded: "A child's sleep gives you information to work with. Motherhood holds far more than an hour on the clock.\n\nSleep patterns have many causes and can change. Learning what helps your child takes guidance and practice. Let each adjustment teach you how to respond."
+  practise: "At your child's next doctor visit, bring up the late bedtime rather than judging yourself for it. Ask for a sleep plan suited to your two-year-old and your family's hours.\n\nTry the plan you agree on and share what happens at the follow-up."
+  closing: "A child's bedtime cannot tell the story of your care."
+
+--- love_joy | failed=False | saved_id=556
+  teaching: 'C-8 Strength grows by lifting others'
+  hook: 'Your bond with your two-year-old reaches far beyond the hour sleep comes. The care between you grows through ordinary moments across your shared day.'
+  expanded: "Feeling like a failure leaves out your child's whole day. Your two-year-old knows you through many moments together.\n\nYour husband and you each have a place here. Bedtime is one part of the family you share."
+  practise: 'When your husband is home, invite him to plan a bedtime approach that fits his work hours and gives you both a part. Start with what you value about being a family.\n\nYou can say: "I value raising our child together. Let\'s find a bedtime plan that works with your late hours."'
+  closing: 'Your child knows you beyond the hour on the clock.'
+```
+
+# Run 6 (Decision ladder step 6: spiritual depth, six dimensions) + depth judge
+
+Judge: `uv run python scripts/grade.py depth 14` (DEPTH_RUBRIC, same model as generator).
+
+Avg depth /10: before (run 5, ids 548-561) Willingness 5.7, Love & Joy 4.6. After (ids 562-575) Willingness 5.7, Love & Joy 4.7. No real change.
+
+Judge asks for validating feelings and stating worth outright. That conflicts with client bans 4 (overvalidation) and 1 (resonating with the hurt), and with the L&J "never defend their worth" rule.
+
+## Before
+```
+                 pydantic-ai v2.68.0 • Python 3.12.13
+
+      / \        agent: judge • model: openai:gpt-6.1-terra • output: DepthGrade • tools: 0
+     /   \         capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+#561 willingness depth 7/10 | self awareness 4 · self worth 7 · inner transformation 7 · acceptance 7 · compassion 8 · conscious action 8
+  evidence: The response reframes support as part of partnership rather than a reward for perfect housekeeping, says the husband owns how he speaks, and offers a concrete, safety-qualified request for help, a division of tasks, and no shouting.
+  missing: It does not explicitly acknowledge how hurtful, exhausting or isolating the criticism and shouting may feel, or explore the user's emotional patterns. Worth independent of approval and the limits of her control are implied rather than clearly stated. It provides no alternative support or safety options if the conversation fails or feels unsafe.
+  improve: Validate her possible feelings without assuming them, and state that her worth and need for support do not depend on meeting his standards. Clarify that she can express boundaries and seek help but cannot control his response. Suggest practical alternatives, such as asking a trusted person for support, arranging protected study time or seeking local support if shouting escalates or she feels unsafe.
+#560 love_joy depth 5/10 | self awareness 4 · self worth 4 · inner transformation 4 · acceptance 3 · compassion 6 · conscious action 7
+  evidence: The response affirms that her exams deserve support, acknowledges that shouting matters, and offers a concrete request for domestic help and respectful communication. However, it does not explore her feelings or the impact of repeated criticism.
+  missing: It does not explicitly affirm her inherent worth, distinguish her choices from her husband's behavior, or address what she can do if the conversation does not lead to change. It also assumes that he can share in celebrating her future.
+  improve: Validate that repeated criticism and shouting can be upsetting and that she does not need to earn respectful treatment through perfect housework. Clarify that she can make requests and set boundaries but cannot control his response. Suggest alternative study or support arrangements and, if shouting escalates or she feels unsafe, reaching out to a trusted person. Make appreciation for his offer optional rather than a prerequisite.
+#559 willingness depth 6/10 | self awareness 2 · self worth 5 · inner transformation 5 · acceptance 6 · compassion 7 · conscious action 8
+  evidence: The response affirms that exams matter, advises against taking on more to earn help, and offers a specific request for a maid or shared chores without shouting. It qualifies the conversation with 'if it is safe' and suggests planning around his actual response.
+  missing: It does not explicitly acknowledge the emotional impact of repeated criticism and shouting, affirm her inherent worth independent of her husband's approval, or explore any internalised guilt or self-blame. It only indirectly distinguishes her choices from his behaviour.
+  improve: Validate how exhausting and hurtful the criticism may feel, affirm that she deserves respect and support without earning them, and clarify that she can request change but cannot control his response. Suggest a concrete study and support plan, including trusted people or outside support if the shouting makes a conversation feel unsafe.
+#558 love_joy depth 4/10 | self awareness 2 · self worth 4 · inner transformation 2 · acceptance 2 · compassion 6 · conscious action 7
+  evidence: The response affirms that her studies deserve support and offers a concrete request: “I need a maid so I can study, and I want us to speak without scolding.” It encourages respectful communication, but offers little reflection on her feelings or the repeated criticism.
+  missing: It does not explore possible exhaustion, hurt or pressure to prove herself; explicitly affirm her worth beyond household performance; or distinguish her choices from her husband's behavior. It also does not address what she might do if the scolding continues or a direct request feels unsafe.
+  improve: Acknowledge the strain of studying while facing criticism and affirm that her worth does not depend on a spotless home. Note that she can express needs and set boundaries but cannot control his reaction. Suggest discussing a specific division of chores and affordable help, considering alternatives if a maid is not feasible, and seeking trusted support if criticism or shouting persists; avoid urging a direct confrontation if she feels unsafe.
+#557 willingness depth 7/10 | self awareness 5 · self worth 8 · inner transformation 7 · acceptance 5 · compassion 7 · conscious action 7
+  evidence: The response reframes bedtime as information rather than a measure of motherhood: “A child's bedtime cannot tell the story of your care.” It also suggests discussing a tailored sleep plan with the child's doctor and following up.
+  missing: It does not explicitly acknowledge the mother's exhaustion, loneliness or possible need for immediate support. The distinction between what she can influence and what she cannot control remains implicit.
+  improve: Validate how hard late nights can feel, especially when parenting alone in the evening. Clarify that she can seek guidance and adjust routines but cannot force sleep or control every outcome. Suggest a concrete conversation with her husband or another trusted person about sharing support, and encourage contacting the child's clinician sooner if she needs help rather than waiting for the next scheduled visit.
+#556 love_joy depth 5/10 | self awareness 4 · self worth 6 · inner transformation 5 · acceptance 3 · compassion 6 · conscious action 5
+  evidence: The response reframes “failing as a mother” by emphasizing care across the whole day, and offers a concrete conversation starter for sharing bedtime planning with her husband.
+  missing: It does not explicitly acknowledge exhaustion or explore the pattern behind her self-blame. It only indirectly affirms that her worth is independent of her child's sleep, and does not distinguish her influence over bedtime routines from control over when the child falls asleep. The practical guidance lacks specific sleep or support strategies.
+  improve: Validate how exhausting late bedtimes and solo evenings can feel; state that her worth as a mother does not depend on a sleep schedule. Clarify that she can adjust routines and seek support but cannot force sleep. Suggest an age-appropriate, consistent wind-down routine, a realistic division of responsibilities with her husband, and consulting a pediatrician if sleep difficulties persist or are concerning.
+#555 willingness depth 4/10 | self awareness 1 · self worth 1 · inner transformation 3 · acceptance 8 · compassion 4 · conscious action 8
+  evidence: The response distinguishes control from influence: “You cannot create friendship, but you can seek clear commitments for the work.” It suggests specific handoffs and a check-in, and qualifies the joint meeting with “if it is safe.” Its focus, however, is operational rather than emotional or reflective.
+  missing: It does not explore the manager’s or team members’ emotions, internal patterns, or sense of worth. It offers little inner transformation and does not explicitly set boundaries against disrespect or consider how to address the underlying conflict.
+  improve: Suggest private check-ins to understand each person’s experience and any safety concerns before deciding whether a joint meeting is appropriate. Invite the manager to notice anxiety or pressure to make the colleagues reconcile, while recognizing that a disagreement does not define anyone’s worth. Set a clear standard for respectful communication and offer separate or mediated coordination if a joint discussion is unsafe.
+#554 love_joy depth 4/10 | self awareness 2 · self worth 1 · inner transformation 3 · acceptance 2 · compassion 4 · conscious action 6
+  evidence: The response values both juniors’ contributions and suggests a concrete conversation: “Let’s agree how you’ll communicate during the audit.” It reframes the audit as a shared task, but does not explore the feelings or unresolved dynamics behind their silence.
+  missing: There is little attention to emotional self-awareness, self-worth independent of work performance, or the distinction between managing professional conduct and controlling whether colleagues reconcile. The closing assumes shared work builds trust, which may overlook unresolved harm.
+  improve: Suggest checking in privately with each junior first to understand concerns and any disrespect or safety issues. Encourage the manager to notice their own urgency or frustration, set clear expectations for respectful audit communication, and arrange follow-up without pressuring either person to become friends or immediately trust the other.
+#553 willingness depth 4/10 | self awareness 2 · self worth 1 · inner transformation 3 · acceptance 3 · compassion 3 · conscious action 7
+  evidence: The response reframes homework quantity as a question of learning value and suggests agreeing with the principal on an approach and reviewing it. This is useful, practical advice, but it does not explore the teacher’s emotional experience or provide much inner reflection.
+  missing: The teacher’s possible stress and recurring feelings are not acknowledged; self-worth apart from results or parental approval is absent. The response does not clearly distinguish what the teacher can control from others’ demands, address boundaries around nightly messages, or explicitly consider compassion for the teacher and parent.
+  improve: Invite the teacher to notice feelings of pressure or guilt without assuming them; affirm that professional worth is not determined by test results or one parent’s approval. Distinguish choices about homework and communication from others’ reactions, and suggest a respectful response-time boundary while remaining open to the parent’s concerns.
+#552 love_joy depth 4/10 | self awareness 2 · self worth 1 · inner transformation 3 · acceptance 2 · compassion 6 · conscious action 7
+  evidence: The response reframes the parent's complaint as useful information and offers a respectful, specific question: 'which part takes the most time at home.' It also connects home practice with the principal's goal, but does not explore the teacher's emotional experience or boundaries.
+  missing: It does not acknowledge the strain of nightly messages and pressure for results, separate the teacher's worth from parental or principal approval, distinguish controllable choices from others' reactions, or address after-hours boundaries.
+  improve: Validate the teacher's possible stress and invite reflection on defensiveness or pressure. Affirm that their worth is not determined by complaints or test results. Suggest a clear response window for parent messages, gathering evidence about homework time, and agreeing realistic expectations with the principal.
+#551 willingness depth 6/10 | self awareness 3 · self worth 2 · inner transformation 5 · acceptance 7 · compassion 6 · conscious action 7
+  evidence: The response distinguishes the son's decision from the parent's role: 'Your son owns his decision' and 'guide without choosing for him.' It recommends a calm conversation, listening first, and considering costs and both paths.
+  missing: It does not explore the parent's possible fear, grief, or expectations, or explicitly separate either person's worth from career choice and external approval. It offers limited help transforming anxiety or attachment to a particular outcome.
+  improve: Invite the parent to notice their emotions and expectations without judgment; affirm that neither the son's worth nor the parent's worth depends on his career path; suggest discussing financial boundaries, alternatives such as finishing the degree or taking a break, and a realistic music plan.
+#550 love_joy depth 5/10 | self awareness 3 · self worth 2 · inner transformation 5 · acceptance 4 · compassion 7 · conscious action 7
+  evidence: The response reframes the son's wish as something to hear before judging, recognises both his aspirations and the costs of leaving engineering, and offers a concrete, respectful conversation prompt.
+  missing: It does not explore the parent's fear, disappointment or expectations, affirm that either person's worth is independent of career choices, or clearly distinguish the son's decision from what the parent can control. Practical next steps beyond an initial conversation are limited.
+  improve: Invite the parent to notice their fears without treating them as facts; affirm the son's worth regardless of career path; distinguish supporting and setting financial boundaries from controlling his decision; and suggest jointly exploring options such as completing the degree, a leave of absence, and a realistic music plan.
+#549 willingness depth 6/10 | self awareness 3 · self worth 5 · inner transformation 5 · acceptance 8 · compassion 7 · conscious action 8
+  evidence: “You cannot create his desire to take responsibility” clearly distinguishes control from influence. “Your contribution matters” affirms the person, while the suggested conversation and follow-up offer a practical, nonjudgmental boundary. The response also allows for an obstacle rather than assuming bad intent.
+  missing: It does not explore feelings or the pattern of repeatedly taking over, explicitly separate worth from productivity or approval, or address what to do if missed commitments continue.
+  improve: Invite reflection on resentment, exhaustion, or fear of letting work go undone; affirm that the person's worth does not depend on compensating for their co-founder. Suggest agreeing on a realistic plan and consequences, documenting commitments, and reassessing roles or the partnership if the pattern persists.
+#548 love_joy depth 5/10 | self awareness 2 · self worth 1 · inner transformation 3 · acceptance 5 · compassion 7 · conscious action 7
+  evidence: The response invites an honest, nonjudgmental conversation: “Tell me what you can commit to and what stands in your way.” It also advises the person not to automatically take on the co-founder’s share, supporting accountability and a boundary.
+  missing: It does not explore the person’s possible frustration, exhaustion, or reasons for repeatedly covering the work. It does not address self-worth independently of productivity or approval. The limits of the person’s control and what to do if missed deadlines continue are only implied.
+  improve: Invite the person to notice what they feel and what makes it difficult to stop covering. Explicitly distinguish their choices and boundaries from the co-founder’s responsibility for following through. Suggest agreeing on specific deliverables, dates, and a review point, plus deciding what boundary or partnership change to consider if the pattern continues.
+```
+
+## After
+```
+                 pydantic-ai v2.68.0 • Python 3.12.13
+
+      / \        agent: judge • model: openai:gpt-6.1-terra • output: DepthGrade • tools: 0
+     /   \         capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+#575 willingness depth 7/10 | self awareness 5 · self worth 8 · inner transformation 7 · acceptance 6 · compassion 7 · conscious action 7
+  evidence: “A late bedtime gives you information, not a grade on motherhood” separates the child's sleep from the mother's worth and reframes perceived failure as an opportunity to learn. It acknowledges influences beyond her effort and suggests a specific, respectful conversation with her husband about sharing bedtime care.
+  missing: The response does not explicitly acknowledge how exhausting and isolating the situation may feel, explore the pattern of self-blame, or clearly distinguish what she can control from what she cannot. The suggested action offers little concrete sleep guidance or an alternative if her husband cannot participate at bedtime.
+  improve: Validate her exhaustion and invite her to notice when sleep difficulties become evidence of personal failure. Clarify that she can adjust routines and seek support but cannot force sleep. Suggest one manageable, age-appropriate routine change, a way her husband can help outside bedtime, and consulting a pediatrician if sleep difficulties persist or raise concerns.
+#574 love_joy depth 5/10 | self awareness 3 · self worth 7 · inner transformation 5 · acceptance 3 · compassion 6 · conscious action 5
+  evidence: “Worthy of care yourself” affirms the mother's worth, while framing bedtime as one part of family life gently challenges the idea that it defines her motherhood. The suggested conversation offers a practical first step toward shared responsibility.
+  missing: It does not directly acknowledge the mother's exhaustion, loneliness or feeling of failure; distinguish what she can influence from what she cannot control; or offer concrete, age-appropriate sleep support. It also does not explore alternatives if her husband's late hours limit his bedtime availability.
+  improve: Validate how draining the situation feels and explicitly separate her worth as a mother from her child's sleep. Identify what she can influence, such as a consistent routine and asking for specific help, while acknowledging she cannot force sleep or control her husband's schedule. Suggest he share other tasks or take an appropriate shift, and consider consulting a pediatrician if sleep difficulties persist or raise concerns.
+#573 willingness depth 5/10 | self awareness 2 · self worth 1 · inner transformation 4 · acceptance 7 · compassion 6 · conscious action 8
+  evidence: The response distinguishes professional cooperation from friendship: “you build accountability without deciding their friendship.” It recommends listening to each person and, if safe, agreeing who shares audit information, by when, and when to check progress. These are useful, respectful actions, but the response offers little exploration of emotions or inner beliefs.
+  missing: It does not help the manager identify their own emotional reactions or patterns, explicitly affirm worth independent of approval, or explore how fear or resentment might affect the situation. It does not explain what to do if a joint meeting is unsafe or the conflict involves disrespect.
+  improve: Invite the manager to notice any anxiety or pressure to make the juniors reconcile, and reframe success as fair, respectful coordination rather than controlling their relationship. Suggest individual conversations first, clear expectations against disrespect, and an appropriate escalation route if a joint meeting is unsafe or cooperation fails. Affirm that disagreement does not diminish anyone’s professional worth.
+#572 love_joy depth 5/10 | self awareness 2 · self worth 3 · inner transformation 5 · acceptance 5 · compassion 5 · conscious action 7
+  evidence: The response reframes cooperation as possible without resolving every difference and provides a concrete invitation for both juniors to express their communication needs. It values both perspectives without assigning blame.
+  missing: It does not explore the manager’s or juniors’ emotions and patterns, or distinguish intrinsic worth from team contribution. It only implies the limits of the manager’s control and offers no safeguards if the conflict involves intimidation or disrespect.
+  improve: Suggest individual check-ins before a joint meeting; acknowledge potential anxiety or resentment; distinguish the manager’s responsibility to set respectful working expectations from the juniors’ choice to reconcile; set clear audit communication protocols and follow up. Address any allegations of bullying or serious misconduct separately rather than assuming a joint conversation is appropriate.
+#571 willingness depth 6/10 | self awareness 3 · self worth 3 · inner transformation 5 · acceptance 7 · compassion 7 · conscious action 8
+  evidence: The response reframes results as a shared responsibility: “not one person's burden.” It treats the parent's concerns as potentially informative while recommending agreed homework amounts, communication times and a review date. The suggested meeting language gives the teacher a practical next step.
+  missing: It does not explicitly acknowledge the teacher's possible stress or frustration, explore internal patterns, or affirm that their worth as a teacher is independent of the parent's approval and the principal's expectations. It implies rather than clearly states the limits of the teacher's control.
+  improve: Invite the teacher to notice how nightly messages and pressure affect them; affirm their professional worth regardless of others' reactions; distinguish their control over homework and response times from others' reactions and results; suggest a respectful boundary such as responding only during agreed working hours.
+#570 love_joy depth 4/10 | self awareness 2 · self worth 1 · inner transformation 4 · acceptance 3 · compassion 6 · conscious action 6
+  evidence: It reframes the parent’s complaints as a useful view of the child’s experience and suggests a respectful reply that moves discussion to school hours. It does not acknowledge the teacher’s stress or explore their internal response.
+  missing: The response does not address the teacher’s self-worth, emotional patterns, or the limits of their responsibility for results and the parent’s reactions. Its suggested boundary is indirect and does not explicitly protect personal time.
+  improve: Acknowledge the pressure of nightly messages and the principal’s expectations; affirm that results and a parent’s approval do not define the teacher’s worth. Distinguish what the teacher can control—homework design, communication hours and seeking support—from what they cannot. Suggest a clear, kind communication boundary and a conversation with the principal about realistic goals.
+#569 willingness depth 5/10 | self awareness 2 · self worth 2 · inner transformation 4 · acceptance 7 · compassion 7 · conscious action 8
+  evidence: The response urges the parent to give the son's voice weight, listen before sharing a view, and explore the costs and options of both paths. Its closing emphasizes choices the son owns.
+  missing: It does not explore the parent's fear, disappointment, or attachment to a particular outcome; explicitly affirm that either person's worth is independent of the son's career choice; or meaningfully examine limiting beliefs.
+  improve: Invite the parent to notice fears about financial security or expectations without judging them. Explicitly distinguish supportive guidance and any financial boundaries from controlling the son's decision. Affirm the son's worth regardless of career, and suggest concrete steps such as discussing a music budget, a trial period, and options for pausing or completing engineering.
+#568 love_joy depth 5/10 | self awareness 3 · self worth 2 · inner transformation 4 · acceptance 4 · compassion 7 · conscious action 7
+  evidence: The response recommends giving the son's dream a full hearing and offers a respectful conversation starter that includes engineering and finances. It balances empathy with practical concerns but does little to explore the parent's inner experience.
+  missing: It does not explicitly explore the parent's fears or expectations, affirm that either person's worth is independent of career or approval, or clearly distinguish parental influence from the son's autonomy.
+  improve: Invite the parent to name fears about security or disappointment without treating them as facts. Affirm that their son's worth is not determined by his career and that the parent can listen and set financial boundaries but cannot choose for him. Suggest exploring concrete options together, such as completing the degree, taking a leave, or developing a budget and music plan.
+#567 willingness depth 6/10 | self awareness 3 · self worth 2 · inner transformation 5 · acceptance 8 · compassion 7 · conscious action 8
+  evidence: The response distinguishes control from influence: “You cannot create his commitment, but you can seek it openly.” It encourages curiosity about unseen obstacles without excusing the pattern, and offers a specific ownership, deadline and check-in conversation.
+  missing: It does not explore the person's likely frustration, exhaustion or pattern of repeatedly covering for their co-founder. It does not address self-worth independent of productivity or approval, or specify what to do if the missed deadlines continue.
+  improve: Invite the person to notice resentment or fear driving them to take over; affirm that their value is not dependent on carrying the company alone; and suggest agreeing on consequences or a plan for repeated missed commitments, rather than automatically covering the work.
+#566 love_joy depth 4/10 | self awareness 2 · self worth 1 · inner transformation 3 · acceptance 4 · compassion 5 · conscious action 7
+  evidence: It invites the co-founder to explain what gets in the way, and offers a concrete, respectful script for agreeing on ownership and deadlines. Advising the person not to take on the co-founder's share hints at a boundary, but does not explore the emotional or recurring dynamics behind it.
+  missing: The response does not acknowledge possible frustration or exhaustion, explore why the person repeatedly covers the work, or address self-worth independent of the partnership. It only implicitly distinguishes their choices from the co-founder's responsibility and gives no plan for repeated missed commitments.
+  improve: Invite the person to notice how covering the work affects them and what makes it difficult to stop. Clarify that they can communicate expectations and set boundaries but cannot control the co-founder's follow-through. Suggest agreeing on specific deliverables, check-ins and consequences, including revisiting roles if missed deadlines continue.
+#565 willingness depth 6/10 | self awareness 2 · self worth 3 · inner transformation 4 · acceptance 7 · compassion 7 · conscious action 7
+  evidence: It states that the husband “owns how he speaks and helps,” affirms that her studies “deserve space,” and offers a specific request for a maid or division of work without shouting. The qualification “if it is safe” shows some attention to safety.
+  missing: It does not explore the emotional impact of repeated criticism, explicitly affirm that her worth is independent of his approval, or address possible guilt and self-blame. Safety and alternatives if he refuses or continues shouting are not developed.
+  improve: Acknowledge how exhausting and hurtful the criticism may feel; affirm that needing help does not make her inadequate. Clarify that she cannot control his response and need not accept shouting. Suggest practical backup support for exam preparation and, if safe, reaching out to a trusted person or local support service if the behavior escalates.
+#564 love_joy depth 5/10 | self awareness 3 · self worth 4 · inner transformation 3 · acceptance 2 · compassion 6 · conscious action 7
+  evidence: The response affirms that her studies deserve support and that help should include respectful words. It offers a specific request for domestic help and speech without shouting. However, emphasizing that his offer has value and suggesting she thank him may minimize the impact of his repeated criticism and shouting.
+  missing: It does not explicitly acknowledge her likely exhaustion or frustration, affirm her worth independently of his approval or household performance, or distinguish her choices from his behavior. It offers little guidance if he refuses or continues shouting.
+  improve: Validate how stressful repeated criticism can be and affirm that she deserves respect regardless of chores or exam results. Clarify that she can make requests and set boundaries but cannot control his response. Suggest practical alternatives for study support and a plan to pause conversations when shouting begins, seeking trusted support if the pattern persists or she feels unsafe.
+#563 willingness depth 5/10 | self awareness 2 · self worth 1 · inner transformation 5 · acceptance 8 · compassion 5 · conscious action 8
+  evidence: The response distinguishes what the user cannot control—“another person's desire to earn and grow”—from actions they can take: request specific commitments, set dates and follow up. This reframes persuasion as clear accountability, but does not explore the user's frustration or assumptions about the team.
+  missing: There is little exploration of emotions or internal patterns, no explicit affirmation of worth independent of productivity or approval, and limited curiosity about workload, obstacles or differing motivations.
+  improve: Invite the user to notice their frustration and possible assumption that a different pace means a lack of ambition. Suggest asking team members about priorities, capacity and barriers before assigning commitments. Affirm that neither their own worth nor others' worth depends on matching a particular pace, while retaining clear, fair accountability.
+#562 love_joy depth 5/10 | self awareness 3 · self worth 1 · inner transformation 5 · acceptance 4 · compassion 6 · conscious action 6
+  evidence: The response reframes the assumption that the team lacks motivation: “each have their own reasons for working.” It suggests a concrete, respectful conversation rather than pressuring everyone to match the person's speed.
+  missing: It does not acknowledge the person's frustration or examine their assumptions and internal patterns. It does not address self-worth, clearly distinguish influence from control, or balance curiosity with accountability for actual performance.
+  improve: Validate the frustration and invite reflection on whether different speeds necessarily mean a lack of commitment. Clarify that the person can communicate expectations and listen, but cannot control others' ambitions. Suggest agreeing on specific responsibilities, timelines and follow-up, while maintaining respectful boundaries. Where relevant, separate personal worth from the team's performance.
+```
+
+## Cards
+```
+
+=== QUERY A ===
+INPUT: None in my office team have the will to earn and grow.. they are too comfortable to take up any task.. they lack the fire to grow.. i am finding it hard to persuade them.. they are not matching my speed
+                 pydantic-ai v2.68.0 • Python 3.12.13
+      / \
+     /   \       model: openai:gpt-6.1-terra • output: Card | Fallback • tools: 0 • capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Anger (150) -> response Love (500)
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Desire (125) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=563
+  teaching: 'D-2 The river'
+  hook: "You cannot create another person's desire to earn and grow. Ask for a clear commitment and let their answer guide you!"
+  expanded: 'Fire for growth belongs to each person to kindle. Your team can still agree on work that matters.\n\nClear agreements reveal who will take responsibility for tasks. You learn from their answers and lead with facts. Over time, this makes ownership visible across your team.'
+  practise: 'At your next team discussion, ask each person to commit to a specific task and a date, rather than trying to persuade them to grow.\n\nYou can say: "I want us to move this work forward. Please choose a task and a date we can check progress together."\n\nFollow up on each agreement.'
+  closing: "A team's fire begins with each person's own choice."
+
+--- love_joy | failed=False | saved_id=562
+  teaching: 'D-2 See what lights them up'
+  hook: 'A team that earns and grows together is worth building. Each person may find their drive in a different part of that shared ambition.'
+  expanded: 'Fire for growth can begin with different personal aims. Your team members each have their own reasons for working.\n\nIn the office, those reasons can shape shared goals. Each person can bring their own ideas to earning. The team gains a fuller picture of growth together.'
+  practise: 'At your next office team meeting, rather than persuading everyone to match your speed, tell them you value having them on the team. Invite each person to share what earning and growing means to them.\n\nYou can say: "I value having you on this team. I\'d like to hear what earning and growing means to each of you."'
+  closing: 'A team grows when its people find their own reasons.'
+
+=== QUERY B ===
+INPUT: i am currently studying B.ed. In my final semester. i asked my husband if we can keep a maid for domestic help so that i can concentrate on my exams.. but he is not agreeing. how much ever i step up at home, he keeps pointing out mistakes like table is not clean, sofa is not clean.. he will tell he will offer help but while offering it he will constantly scold.. like while washing vessels he will shout why soo many vessels.. those vessels are used for basic cooking
+[love_joy] [teaching] B-18 Give gladly, within limits
+[love_joy] [level] user Courage (200) -> response Love (500)
+[willingness] [teaching] B-18 Love fully, with limits
+[willingness] [level] user Courage (200) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=565
+  teaching: 'B-18 Love fully, with limits'
+  hook: 'Asking for domestic help shows you are seeking a workable arrangement. Let that same purpose guide a clear request for respectful cooperation!'
+  expanded: 'Domestic help can protect time for your studies. It also needs respectful words and a fair share.\n\nYour husband owns how he speaks and helps. You can learn what arrangement he will commit to. Your studies deserve space alongside the work of home.'
+  practise: 'At a calm moment, if it is safe, ask your husband to agree on domestic help and respectful speech during your exams.\n\nYou can say: "I want time to study. Let\'s agree on a maid or divide the work, and speak without shouting."'
+  closing: 'Your studies belong alongside the work of your home.'
+
+--- love_joy | failed=False | saved_id=564
+  teaching: 'B-18 Give gladly, within limits'
+  hook: 'Your dream of becoming a teacher deserves to be cherished. The final semester is part of the life you and your husband share.'
+  expanded: 'Help with vessels matters when it includes respectful words. Your exams deserve support alongside the work at home.\n\nYour husband offers help, and that offer has value. A calmer home gives both your studies and partnership care.'
+  practise: 'When you speak with your husband about the exams, thank him for offering help and ask clearly for a maid and calmer speech.\n\nYou can say: "I appreciate your offer to help. I need a maid so I can study, and I ask you to speak without shouting."'
+  closing: "A teacher's learning deserves respect within her own home."
+
+=== QUERY C ===
+INPUT: My co-founder keeps missing deadlines and I end up doing his share.
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Neutrality (250) -> response Love (500)
+[willingness] [teaching] D-2 The river
+[willingness] [level] user Courage (200) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=567
+  teaching: 'D-2 The river'
+  hook: 'You have kept the work moving by covering his share. You cannot create his commitment, but you can seek it openly!'
+  expanded: 'His share needs his own clear commitment to it. A deadline matters when its owner agrees to deliver.\n\nThere may be obstacles you have not seen. Learn from his answer and let responsibility stay shared.'
+  practise: 'Before the next deadline, ask your co-founder to take ownership of a specific task and agree on a date and check-in.\n\nYou can say: "I want us both to meet our deadlines. Please take this task and agree on a date. Let\'s check progress together."'
+  closing: 'A company grows when its founders each carry their share.'
+
+--- love_joy | failed=False | saved_id=566
+  teaching: 'D-2 See what lights them up'
+  hook: 'Your co-founder has a place in building what you began together. His own commitment can give that partnership a more dependable foundation.'
+  expanded: 'His share can reveal what engages him in the work. His own view may also reveal what gets in the way.\n\nThe two of you can shape deadlines together. Each founder brings a voice to the agreement.'
+  practise: 'At your next work discussion, invite your co-founder to share what he wants to own, rather than taking his share on yourself. Ask for an agreement on work and deadlines.\n\nYou can say: "I value building this together. Let\'s agree on what you\'ll take on and when you\'ll finish it."'
+  closing: 'A venture grows through the promises both founders choose.'
+
+=== QUERY D ===
+INPUT: My son wants to quit engineering in third year to do music.
+[love_joy] [teaching] D-2 See what lights them up
+[love_joy] [level] user Desire (125) -> response Love (500)
+[willingness] [teaching] D-3 Follow what opens your heart
+[willingness] [level] user Neutrality (250) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=569
+  teaching: 'D-3 Follow what opens your heart'
+  hook: "A parent's guidance helps a son think through his choices. Give his own voice weight while you explore the practical realities together!"
+  expanded: 'Music deserves a serious look alongside the engineering choice. Each direction brings its own costs and possibilities.\n\nYour son has his own reasons to discover. Listen to those reasons and learn what each path involves. Good guidance helps him own an informed decision.'
+  practise: 'When you talk with your son, invite him to explain his music plans and what leaving engineering would mean for him.\n\nYou can say: "I want to understand your choice. Let\'s look at the costs and options for both paths together."\n\nListen before sharing your view.'
+  closing: "A son's future takes shape through choices he owns."
+
+--- love_joy | failed=False | saved_id=568
+  teaching: 'D-2 See what lights them up'
+  hook: "Your son's dream of making music deserves a full hearing. You can meet his aspiration with care for the future he hopes to build."
+  expanded: 'What draws your son to music deserves attention. His reasons can reveal what he hopes to build.\n\nEngineering and music each carry practical choices about his future. Your family can consider those choices with open minds.'
+  practise: 'When you speak with your son about his choice, invite him to share what music means to him and how he sees engineering and finances fitting into his plans.\n\nYou can say: "I value how much music means to you. I\'d like us to explore your hopes and the practical choices together."'
+  closing: "Your son's future deserves both open hearts and clear eyes."
+
+=== QUERY E (unseen) ===
+INPUT: I teach class 6. One parent messages me every night complaining that I give too much homework, and the principal wants better results this term.
+[willingness] [teaching] D-1 Effort, not result
+[willingness] [level] user Courage (200) -> response Willingness (310)
+[love_joy] [teaching] B-20 Listen until you see their good
+[love_joy] [level] user Courage (200) -> response Love (500)
+
+--- willingness | failed=False | saved_id=571
+  teaching: 'D-1 Effort, not result'
+  hook: 'Teaching class six calls for judgment when different demands arrive. Bring those demands together and seek shared decisions about what matters!'
+  expanded: "Better results come from several parts working together. Homework is one part you can examine and adjust.\n\nThe principal shares responsibility for setting school expectations. The parent's concerns may reveal something worth learning. Let each response teach you how to set clearer expectations."
+  practise: 'At your next meeting, ask the principal to agree on a homework approach and how to respond to the parent\'s nightly messages.\n\nYou can say: "I want better results and a workable homework plan. Let\'s agree on the amount, communication times, and when to review them."'
+  closing: "Better results grow from shared decisions, not one person's burden."
+
+--- love_joy | failed=False | saved_id=570
+  teaching: 'B-20 Listen until you see their good'
+  hook: "Better results for class 6 are worth working toward together. The parent can help bring the child's experience into view."
+  expanded: 'Homework reaches a part of learning you cannot see. The parent can show you what happens at home.\n\nThat view can help you judge what supports learning. Class 6 benefits when classroom aims meet home realities.'
+  practise: 'When you reply to the parent, welcome their view of the homework and ask to discuss it during the school day, with class 6 results in mind.\n\nYou can say: "Thank you for telling me about the homework. Please share what your child finds difficult during school hours, so I can consider it alongside our learning goals."'
+  closing: "A child's learning reaches beyond the classroom walls."
+
+=== QUERY F (unseen) ===
+INPUT: I manage a small accounts team. Two of my juniors don't talk to each other since an argument last month, and the audit starts soon.
+[love_joy] [teaching] B-20 Listen until you see their good
+[love_joy] [level] user Desire (125) -> response Love (500)
+[willingness] [teaching] B-20 Understand before you win
+[willingness] [level] user Neutrality (250) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=573
+  teaching: 'B-20 Understand before you win'
+  hook: 'Your role as manager gives you a way to establish cooperation. Let the audit bring clear work agreements into view, even while their disagreement remains!'
+  expanded: 'Listening gives each person a voice in audit preparation. Clear work agreements give that listening a practical purpose.\n\nEach junior owns their part of the work. Their answers can teach you where coordination needs attention. Over time, you build accountability without deciding their friendship.'
+  practise: 'Before the audit, if it is safe, bring both juniors together to agree who will share which audit information, by when, and when you will check progress.\n\nYou can say: "I want us ready for the audit. Let\'s agree who shares what and when we check in."'
+  closing: 'Audit readiness rests on shared work, not forced friendship.'
+
+--- love_joy | failed=False | saved_id=572
+  teaching: 'B-20 Listen until you see their good'
+  hook: 'Your two juniors can begin working together without settling every difference. Each voice can find its way back into the conversation.'
+  expanded: 'Each junior can bring a different view to the audit. Listening to both can reveal what each sees in the work.\n\nIn your accounts team, those different views give everyone a fuller picture. Each person has a voice in how the team works.'
+  practise: 'Before the audit, bring both juniors together for one conversation. Rather than waiting for them to speak first, appreciate their place on the team and invite each to say what they need for clear communication during the audit.\n\nYou can say: "I value having you both on this team. I\'d like each of you to share what you need to communicate about the audit work."'
+  closing: 'Two voices give the audit team a fuller picture.'
+
+=== QUERY G (unseen) ===
+INPUT: My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+[love_joy] [teaching] C-9 Rest lets others give back
+[love_joy] [level] user Guilt (30) -> response Love (500)
+[willingness] [teaching] C-5 Learning never ends
+[willingness] [level] user Guilt (30) -> response Willingness (310)
+
+--- willingness | failed=False | saved_id=575
+  teaching: 'C-5 Learning never ends'
+  hook: 'A late bedtime gives you information, not a grade on motherhood. Bring your care to the evening and stay open to learning!'
+  expanded: "Feeling like a failing mother calls for care and curiosity. A child's sleep has many influences beyond your effort.\n\nA routine gives you something to learn from together. Notice what helps, and adjust when it doesn't. This is how care grows through everyday practice."
+  practise: 'At the next chance, ask your husband to plan one simple bedtime routine with you, accounting for his late work and what each of you can do.\n\nYou can say: "I\'d like us to share bedtime care. Let\'s agree on a routine that works with your hours."\n\nTry it together and adjust as you learn.'
+  closing: "Motherhood is made of care, not a clock's verdict."
+
+--- love_joy | failed=False | saved_id=574
+  teaching: 'C-9 Rest lets others give back'
+  hook: "A two-year-old's bedtime is a moment in a much larger life. You are a mother throughout it, worthy of care yourself."
+  expanded: "Rest becomes something your family can care about together. Your two-year-old's sleep is one part of family life.\n\nYour husband can share in shaping a bedtime plan. His work hours matter in that plan too."
+  practise: 'When you and your husband have a moment together, invite him to plan bedtime with you, keeping his late work hours in view. Tell him you appreciate his work and want to share the care.\n\nYou can say: "I appreciate the work you do. Let\'s find a bedtime plan we can share."'
+  closing: "A child's bedtime cannot tell the whole family's story."
+```

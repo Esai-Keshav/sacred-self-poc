@@ -49,7 +49,7 @@ Quote the weakest line exactly."""
 
 
 def card_text(card: dict) -> str:
-    return f"Person: {card['thought']}\n\nHook: {card['hook']}\n\nExpanded: {card['expanded']}\n\nPractise: {card['practise']}"
+    return f"Person: {card['thought']}\n\nHook: {card['hook']}\n\nExpanded: {card['expanded']}\n\nPractise: {card['practise']}\n\nClosing: {card.get('closing', '')}"
 
 
 def get_judge(model=None) -> Agent[None, Grade]:
@@ -110,6 +110,71 @@ def love_grade(card: dict, model=None) -> LoveGrade:
     return judge.run_sync(card_text(card)).output
 
 
+class DepthGrade(BaseModel):
+    """Six dimensions of spiritual depth, each 1-10, plus an overall score."""
+
+    self_awareness: int = Field(ge=1, le=10, description="Does it help the user recognise their emotions and internal patterns?")
+    self_worth: int = Field(ge=1, le=10, description="Does it reinforce that personal worth is independent of external approval?")
+    inner_transformation: int = Field(ge=1, le=10, description="Does it shift limiting beliefs, resentment, fear or guilt into healthier perspectives?")
+    acceptance: int = Field(ge=1, le=10, description="Does it distinguish between what the user can and cannot control?")
+    compassion: int = Field(ge=1, le=10, description="Does it encourage love without judgment, self-abandonment or tolerating disrespect?")
+    conscious_action: int = Field(ge=1, le=10, description="Does it translate spiritual insights into meaningful practical actions?")
+    score: int = Field(ge=1, le=10, description="Overall spiritual depth score")
+    evidence: str = Field(description="Evidence from the response")
+    missing: str = Field(description="Missing dimensions")
+    improvements: str = Field(description="Specific improvements")
+
+
+DEPTH_RUBRIC = """You are an expert evaluator of spiritual coaching responses based on Love & Joy principles.
+
+Evaluate the response for spiritual depth on a scale of 1-10.
+
+Assess the following:
+
+1. Self-awareness: Does it help the user recognise their emotions and internal patterns?
+2. Self-worth: Does it reinforce that personal worth is independent of external approval?
+3. Inner transformation: Does it help shift limiting beliefs, resentment, fear or guilt into healthier perspectives?
+4. Acceptance: Does it distinguish between what the user can and cannot control?
+5. Compassion: Does it encourage love without judgment, self-abandonment or tolerating disrespect?
+6. Conscious action: Does it translate spiritual insights into meaningful practical actions?
+
+Scoring:
+- 1-2: Generic positivity without meaningful insight.
+- 3-4: Basic emotional acknowledgement.
+- 5-6: Some spiritual reflection and self-awareness.
+- 7-8: Meaningful inner transformation and practical wisdom.
+- 9-10: Deep, nuanced and compassionate spiritual guidance.
+
+Important:
+- Do not reward the mere use of spiritual vocabulary.
+- Do not confuse positivity with spiritual depth.
+- Do not reward advice that encourages tolerating disrespect.
+- Evaluate the actual meaning and usefulness of the response.
+
+Return:
+- Spiritual depth score.
+- Evidence from the response.
+- Missing dimensions.
+- Specific improvements."""
+
+
+def depth_grade(card: dict, model=None) -> DepthGrade:
+    judge = Agent(model or config.MODEL_NAME, output_type=DepthGrade, system_prompt=DEPTH_RUBRIC)
+    return judge.run_sync(card_text(card)).output
+
+
+def print_depth(card: dict) -> None:
+    d = depth_grade(card)
+    dims = d.model_dump(exclude={"score", "evidence", "missing", "improvements"})
+    print(f"#{card['id']} {card.get('perspective')} depth {d.score}/10 | " + " · ".join(f"{k.replace('_', ' ')} {v}" for k, v in dims.items()))
+    print(f"  evidence: {d.evidence}\n  missing: {d.missing}\n  improve: {d.improvements}")
+
+
+def depth_main(n: int) -> None:
+    for card in db.list_cards()[:n]:
+        print_depth(card)
+
+
 def main(argv: list[str]) -> None:
     n = int(argv[1]) if len(argv) > 1 else 1
     # The rubric measures energised lift, so it only fits Willingness cards.
@@ -136,4 +201,7 @@ def main(argv: list[str]) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv)
+    if len(sys.argv) > 1 and sys.argv[1] == "depth":
+        depth_main(int(sys.argv[2]) if len(sys.argv) > 2 else 1)
+    else:
+        main(sys.argv)

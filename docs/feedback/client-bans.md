@@ -31,3 +31,15 @@ The user asked for one list of everything the client said to avoid. Sources are 
 21. **Strengthened position instead of expanded heart.** The closing must leave an expanded heart. (2026-12-17)
 22. **Inviting opinions only.** Discover motivations, connect tasks to strengths, set expectations. (2026-12-17)
 
+
+## Willingness (senior-coach review, 2026-12-17)
+23. **Understanding the other before the user's need.** "Your husband may have reasons you haven't heard" can justify disrespect.
+24. **Request-only action.** Asking only the other person to change; the step must include the user's own part.
+25. **Practical advice without a shift.** Managing the situation instead of a wiser way of taking part in it.
+26. **Truisms and restated closings.** Lines that fit any conflict; a closing that repeats expanded.
+
+## Willingness (senior-coach review 2, 2026-12-17)
+27. **Self-judgement left standing.** Observation and judgement must be separated.
+28. **Context detail dropped.** E.g. a partner away who leaves the load on the user.
+29. **Generic reasoning.** "Every child is different" with no plausible cause named.
+30. **Instruction instead of discovery, and closing reusing the hook's image.**

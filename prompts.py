@@ -5,8 +5,18 @@ import config
 
 PROMPT_DIR = Path(__file__).parent / "prompt"
 
-# Rules shared by every perspective. Each perspective adds one <name>.md file.
-COMMON_FILE = "language_common.md"
+# Each perspective adds one <name>.md file after the common rules.
+# Rules shared by every perspective, joined in this order. Keep them identical for every
+# perspective, with no perspective-specific numbers, so the start of the prompt is one
+# cacheable prefix. Crisis and Final check stay as the last two (build_system_prompt slices on them).
+COMMON_FILES = [
+    "core.md",
+    "process.md",
+    "identity_voice.md",
+    "card_rules.md",
+    "crisis.md",
+    "final_check.md",
+]
 PERSPECTIVE = "willingness"
 
 LANGUAGE_FILES = {
@@ -18,8 +28,8 @@ LANGUAGE_FILES = {
 
 # Placed above the language guide so the model knows which rules win when they clash.
 PRECEDENCE = (
-    "The guide below sets wording and tone only. If it conflicts with Who you are, Crisis exception, "
-    "Scope, Grounding or Card fields above, those win. Example responses inside the guide "
+    "The guide below sets wording and tone only. If it conflicts with What wins when rules clash, Who you are, "
+    "Crisis exception, Scope, Grounding or Card fields above, those win. Example responses inside the guide "
     "show voice only; their length, number of questions and layout do not apply."
 )
 
@@ -289,7 +299,7 @@ EXAMPLES_V5: list[dict] = [
         'expanded': 'Quiet seasons belong to prayer too, and guilt does not need a place in them. Showing up without the old warmth is still showing up.\n\nWhen you come as you are, your prayer is honest, not a show. You can be willing to pray even when nothing special happens.',
         # Opening: a truth the moment reveals.
         'hook': 'Devotion was never measured by feeling. Your earlier prayer shows real depth, so meet God fully as you are today and let honesty lead you!',
-        'practise': 'For the next seven days, instead of trying to recreate an earlier experience, spend five minutes speaking to God without a fixed prayer.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
+        'practise': 'At your next prayer, instead of trying to recreate an earlier experience, speak to God without a fixed prayer and say what is true that day.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
         'closing': 'Devotion that expects nothing back makes every moment a gift to God.',
     },
     {
@@ -319,7 +329,7 @@ EXAMPLES_V5: list[dict] = [
         'expanded': 'Your effort belongs to you, and the result was always shared with others. Five years of training have changed your strength, focus and patience in ways a scoreboard cannot count.\n\nIt\'s worth discovering whether your sport needs a fresh reason, a different approach or a different direction.',
         # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
         'hook': 'Your reason for playing is bigger than any one result. Before you choose to quit or continue, rediscover what draws you to this sport and measure your progress with honest eyes!',
-        'practise': 'This week, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try for a month before you decide.',
+        'practise': 'At your next session, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try before you decide.',
         'closing': 'Let your reason for playing, not the scoreboard alone, guide you!',
     },
 ]
@@ -391,7 +401,10 @@ def teachings(perspective: str) -> str:
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     """Common rules plus the perspective file. The language guide and examples are
     the Willingness voice, so only that perspective gets them."""
-    common = _fill((PROMPT_DIR / COMMON_FILE).read_text(encoding="utf-8"), perspective)
+    common = _fill(
+        "\n\n".join((PROMPT_DIR / name).read_text(encoding="utf-8").strip() for name in COMMON_FILES),
+        perspective,
+    )
     if not config.CRISIS_RULES:
         common = common[: common.index("## Crisis exception")] + common[common.index("## Final check") :]
     own = _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)
