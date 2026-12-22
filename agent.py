@@ -56,7 +56,7 @@ class LoveJoyCard(Card):
         description="Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'Thinking before writing' in the Love & Joy section."
     )
     teaching: str = Field(
-        description='Never shown. "Shift <n>: <name>" or "Principle <n>: <sentence>" from the Love & Joy section. "none" on a crisis card.'
+        description='Never shown. "Shift <n>: <name>" or "Principle <n>: <sentence>" from the Love & Joy section, or "New: <name>". "none" on a crisis card.'
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy."
@@ -65,10 +65,10 @@ class LoveJoyCard(Card):
         description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
     )
     practise: str = Field(
-        description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. The Actionable Step: help the person experience or embody the wisdom offered."
+        description=f"Under {config.practise_words('love_joy')[1] + 1} words. The Actionable Step: help the person experience or embody the wisdom offered."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
+        description=f"Under {config.closing_words('love_joy')[1] + 1} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
     )
     response_level: Literal[tuple(config.CONSCIOUSNESS_LEVELS)] = Field(
         description="Never shown. Filled last: the level on the Map of Consciousness this card speaks from, judged honestly from the card you wrote. A Love & Joy card should speak from Love or Joy. The person's own state may differ."
@@ -128,24 +128,25 @@ def check_expanded(expanded: str) -> None:
 def check_practise(practise: str, perspective: str | None = None) -> None:
     low, high = config.practise_words(perspective)
     n = word_count(practise)
-    if not low <= n <= high + config.WORD_LIMIT_SLACK:
+    if not low <= n <= high + config.word_slack(perspective):
         raise ModelRetry(
             f"practise has {n} words. Write it in {low}-{high} words, following the Practise rules of your perspective."
         )
 
 
-def check_closing(closing: str) -> None:
+def check_closing(closing: str, perspective: str | None = None) -> None:
     """The closing is one or two punchy sentences within the config word range."""
+    low, high = config.closing_words(perspective)
     text = closing.strip()
     n = word_count(text)
     if (
         "\n" in text
-        or not config.CLOSING_MIN_WORDS <= n <= config.CLOSING_MAX_WORDS + config.WORD_LIMIT_SLACK
+        or not low <= n <= high + config.word_slack(perspective)
         or len(re.findall(r"[.!]\s+(?=\S)", text)) > 1
     ):
         raise ModelRetry(
             f"The closing has {n} words. Write one or two sentences, "
-            f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total on a single line, with punch and no third sentence."
+            f"{low}-{high} words in total on a single line, with punch and no third sentence."
         )
 
 
@@ -233,8 +234,10 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
         if isinstance(output, Card):
             check_hook_length(output.hook)
             check_expanded(output.expanded)
-            check_practise(output.practise, perspective)
-            check_closing(output.closing)
+            # Safety outranks word limits: a Love & Joy crisis card skips the hard limits.
+            if not (perspective == "love_joy" and output.teaching == "none"):
+                check_practise(output.practise, perspective)
+                check_closing(output.closing, perspective)
             check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
             check_punctuation(output, perspective)
             if perspective in ("willingness", "love_joy"):

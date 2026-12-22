@@ -75,11 +75,25 @@ CLOSING_MAX_WORDS = 12
 # Words allowed over any field's max before the validator asks for a retry.
 WORD_LIMIT_SLACK = 5
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (30, 60), "reason": (30, 49)}
+PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (1, 49), "reason": (30, 49)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:
     return PRACTISE_WORDS.get(perspective, (PRACTISE_MIN_WORDS, PRACTISE_MAX_WORDS))
+
+
+# Per-perspective closing range; perspectives not listed use CLOSING_MIN/MAX_WORDS.
+CLOSING_WORDS = {"love_joy": (1, 9)}
+# Perspectives whose practise and closing maximums are hard limits, with no slack.
+STRICT_LIMITS = {"love_joy"}
+
+
+def closing_words(perspective: str | None = None) -> tuple[int, int]:
+    return CLOSING_WORDS.get(perspective, (CLOSING_MIN_WORDS, CLOSING_MAX_WORDS))
+
+
+def word_slack(perspective: str | None = None) -> int:
+    return 0 if perspective in STRICT_LIMITS else WORD_LIMIT_SLACK
 
 
 # --- History ---

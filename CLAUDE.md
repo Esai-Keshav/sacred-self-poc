@@ -34,7 +34,7 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ## Architecture
 
-`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; `prompts.LOVE_JOY_FILES` for Love & Joy). `config.PROMPT_VERSION` picks the voice guide, which with the examples in `prompts.py` applies to Willingness only. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; `prompts.LOVE_JOY_FILES` for Love & Joy). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Examples are in `prompts.py`: Willingness and Love & Joy each have their own. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
 
 ## Prompt map
 
@@ -56,6 +56,7 @@ PERSPECTIVE (one per call)
      + the Willingness section (love_joy.md and reason.md have none)
 LOVE & JOY ONLY
   9. prompt/language_love_joy.md  how Love & Joy speaks
+     then "Examples" = prompts.EXAMPLES_LOVE_JOY
 WILLINGNESS ONLY
   10. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
   11. "Examples" = prompts.EXAMPLES / EXAMPLES_V4 / EXAMPLES_V5 (by PROMPT_VERSION)
@@ -81,7 +82,7 @@ Every rule is stated in exactly one file. Other files may point to it, never res
 | Love & Joy wisdom source, word-range and field rules | `prompt/love_joy.md`, from `docs/love/love_and_joy.md` |
 | Teaching content                                     | `prompt/teachings.md` (add via Opus agent)             |
 | Wording and tone for Willingness                     | `prompt/language_v1`–`v5.md`                           |
-| Examples (voice only)                                | `prompts.py` `EXAMPLES*`                               |
+| Examples (voice and depth, never rules)              | `prompts.py` `EXAMPLES*`                               |
 | Numeric limits                                       | `config.py`                                            |
 | What the client rejected                             | `docs/feedback/client-bans.md`                         |
 

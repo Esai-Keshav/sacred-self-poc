@@ -67,7 +67,7 @@ Numbers in the prompt text are filled from config at build time: hook {config.HO
 
 ### Willingness only
 
-Willingness also gets the v5 voice guide (`prompt/language_v5.md`, chosen by `PROMPT_VERSION = "{config.PROMPT_VERSION}"`) and 8 worked examples in the `EXAMPLES_V5` list in `prompts.py`. Love & Joy gets neither and has no examples.
+Willingness also gets the v5 voice guide (`prompt/language_v5.md`, chosen by `PROMPT_VERSION = "{config.PROMPT_VERSION}"`) and 8 worked examples in the `EXAMPLES_V5` list in `prompts.py`. Love & Joy gets no voice guide and has its own examples in the `EXAMPLES_LOVE_JOY` list.
 
 ### Output format sent with every call
 
@@ -105,7 +105,7 @@ Everything the model receives as system prompt for a Willingness card, in order:
 
 ## Full prompt — Love & Joy
 
-Everything the model receives as system prompt for a Love & Joy card, in order: the common language, identity and voice, and crisis files, then the Love & Joy file. No voice guide, no examples.
+Everything the model receives as system prompt for a Love & Joy card, in order: the common language, identity and voice, and crisis files, then the Love & Joy file. No voice guide; its own examples come last.
 
 ```text
 {l}

@@ -22,8 +22,10 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 import prompts as prompts_mod
 from prompts import build_system_prompt
 
-VERSION = sys.argv[1] if len(sys.argv) > 1 else None
-ONLY_LOVE = len(sys.argv) > 2 and sys.argv[2] == "love"
+_ARGS = sys.argv[1:]
+VERSION = next((a for a in _ARGS if a not in ("love", "wr")), None)
+ONLY_LOVE = "love" in _ARGS
+WILLINGNESS_REASON = "wr" in _ARGS
 if VERSION:
     prompts_mod.LANGUAGE_FILES.setdefault(VERSION, f"language_{VERSION}.md")
     prompts_mod.config.PROMPT_VERSION = VERSION
@@ -86,6 +88,8 @@ def add_prompt(doc, prompt):
 def build():
     if ONLY_LOVE:
         suffix = f"{VERSION or 'love'}-love-and-joy" if VERSION else "love-and-joy"
+    elif WILLINGNESS_REASON:
+        suffix = f"{VERSION or 'wr'}-willingness-reason" if VERSION else "willingness-reason"
     elif VERSION:
         suffix = VERSION
     else:
@@ -109,11 +113,25 @@ def build():
     if ONLY_LOVE:
         doc.add_heading("The Love & Joy card", level=1)
         doc.add_paragraph(
-            "The Love & Joy card looks at the person's moment from kindness and appreciation: what is good "
-            "in the people involved, and one warm, natural thing to do or say."
+            "The Love & Joy card helps the person discover a more expansive way of experiencing the same situation. "
+            "It recognises overlooked goodness, dissolves separation, reveals the possibilities of unconditional love "
+            "and discovers what can genuinely be appreciated, nurtured or celebrated, even before the problem is resolved."
         )
         doc.add_paragraph("Its full instructions follow, exactly as given to the AI.")
         doc.add_heading("Prompt — Love & Joy", level=1)
+        add_prompt(doc, build_system_prompt("love_joy"))
+    elif WILLINGNESS_REASON:
+        doc.add_heading("The two cards", level=1)
+        doc.add_paragraph(
+            "Every message can produce these two cards. The Willingness card helps the person take part in their own "
+            "growth: see what is theirs to own, learn from the moment, and take one clear step. The Reason card helps "
+            "the person see the situation clearly: separate what happened from what it means, and understand what to do next."
+        )
+        doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
+        doc.add_heading("Prompt 1 — Willingness", level=1)
+        add_prompt(doc, build_system_prompt("willingness"))
+        doc.add_heading("Prompt 2 — Reason", level=1)
+        add_prompt(doc, build_system_prompt("reason"))
     else:
         doc.add_heading("The two cards", level=1)
         doc.add_paragraph(
@@ -126,7 +144,7 @@ def build():
         doc.add_heading("Prompt 1 — Willingness", level=1)
         add_prompt(doc, build_system_prompt("willingness"))
         doc.add_heading("Prompt 2 — Love & Joy", level=1)
-    add_prompt(doc, build_system_prompt("love_joy"))
+        add_prompt(doc, build_system_prompt("love_joy"))
 
     out = OUT_DIR / f"Sacred-Self-AI-Prompts-{suffix}.docx"
     doc.save(out)
