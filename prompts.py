@@ -370,9 +370,9 @@ EXAMPLES_LOVE_JOY = [
     },
     {
         'thought': 'There is too much noise in the neighbourhood. It is too disturbing. They are constructing something.',
-        'hook': "Perhaps the noise disturbing your peace is also the sound of someone's prayers being answered. Your heart can make room for their happiness too.",
+        'hook': "Perhaps the noise disturbing your peace is also the sound of someone's long wish coming true. Your heart can make room for their happiness too.",
         'expanded': 'Behind this construction, there may be a family awaiting their new home, workers earning a livelihood, or dreams finally taking shape. When your heart expands to include their happiness, what felt only like a disturbance can become an opportunity to celebrate life beyond your own world.',
-        'practise': 'The next time you hear the noise, silently bless the hands that are building and the people who will inhabit that space. Wish for their happiness, while taking necessary steps to protect your comfort with the same love you extend to others.',
+        'practise': 'The next time you hear the noise, silently wish well to the hands that are building and the people who will live there. Wish for their happiness, while taking necessary steps to protect your comfort with the same love you extend to others.',
         'closing': 'When your heart expands, reasons to rejoice multiply.',
     },
     {

@@ -75,7 +75,7 @@ CLOSING_MAX_WORDS = 12
 # Words allowed over any field's max before the validator asks for a retry.
 WORD_LIMIT_SLACK = 5
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (1, 49), "reason": (30, 49)}
+PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (25, 49), "reason": (30, 49)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:
