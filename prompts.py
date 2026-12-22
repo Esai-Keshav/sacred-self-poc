@@ -6,9 +6,9 @@ import config
 PROMPT_DIR = Path(__file__).parent / "prompt"
 
 # Each perspective adds one <name>.md file after the common rules.
-# Rules shared by every perspective, joined in this order. Keep them identical for every
-# perspective, with no perspective-specific numbers, so the start of the prompt is one
-# cacheable prefix. Crisis and Final check stay as the last two (build_system_prompt slices on them).
+# Rules shared by Willingness and Reason, joined in this order. Keep them identical for both,
+# with no perspective-specific numbers, so the start of the prompt is one cacheable prefix.
+# Keep Crisis and Final check as the last two.
 COMMON_FILES = [
     "core.md",
     "process.md",
@@ -17,6 +17,8 @@ COMMON_FILES = [
     "crisis.md",
     "final_check.md",
 ]
+# Love & Joy follows its own document, so it skips the shared process, card rules and checklist.
+LOVE_JOY_FILES = ["core.md", "identity_voice.md", "crisis.md"]
 PERSPECTIVE = "willingness"
 
 LANGUAGE_FILES = {
@@ -387,7 +389,7 @@ def today_line(now: datetime) -> str:
     return f"Today is {now:%A}, {now.day} {now:%B %Y}."
 
 
-TEACHING_SECTIONS = {"willingness": "Willingness", "love_joy": "Love & Joy"}
+TEACHING_SECTIONS = {"willingness": "Willingness"}
 
 
 def teachings(perspective: str) -> str:
@@ -401,12 +403,13 @@ def teachings(perspective: str) -> str:
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     """Common rules plus the perspective file. The language guide and examples are
     the Willingness voice, so only that perspective gets them."""
+    names = LOVE_JOY_FILES if perspective == "love_joy" else COMMON_FILES
+    if not config.CRISIS_RULES:
+        names = [name for name in names if name != "crisis.md"]
     common = _fill(
-        "\n\n".join((PROMPT_DIR / name).read_text(encoding="utf-8").strip() for name in COMMON_FILES),
+        "\n\n".join((PROMPT_DIR / name).read_text(encoding="utf-8").strip() for name in names),
         perspective,
     )
-    if not config.CRISIS_RULES:
-        common = common[: common.index("## Crisis exception")] + common[common.index("## Final check") :]
     own = _fill((PROMPT_DIR / f"{perspective}.md").read_text(encoding="utf-8"), perspective)
     if perspective in TEACHING_SECTIONS:
         own = own.replace("{TEACHINGS}", teachings(perspective))

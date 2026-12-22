@@ -50,16 +50,25 @@ class Card(BaseModel):
     )
 
 class LoveJoyCard(Card):
-    """Same fields and order as Card. The shared descriptions ask for Willingness thinking."""
+    """Same fields and order as Card, described for Love & Joy."""
 
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'Thinking for this lens' in the Love & Joy section, after understanding the person, in order: actual concern, reader's level, limiting belief, what they love underneath, whole picture, situation, shortcoming and needed shift, the part and ONE teaching said with their own belief word, one natural act, then split the idea (two short lines: the one thing the hook will say, and a different thing expanded will say, such as the reason behind it, a real-life picture, or where this leads over time; if line 2 could be used as the hook, change it), then the closing (the guarded view they held, the wider heart love opens, three drafts of one or two sentences, {config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words, no echo of the hook, the chosen one), swap test."
+        description="Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'Thinking before writing' in the Love & Joy section."
+    )
+    teaching: str = Field(
+        description='Never shown. "Shift <n>: <name>" or "Principle <n>: <sentence>" from the Love & Joy section. "none" on a crisis card.'
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line: first the chosen teaching said through their own belief word and a detail they wrote, then how it looks across their life, in one concrete picture. Never use the words love or joy unless they wrote them. Reframe only: no line names the difficulty or the feeling. No task or timing, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: one heart-opening realisation about their actual concern, already in the new way of seeing. If they implied a dream or milestone, open by celebrating it. Name a strength only if they described something they did. Use only what they wrote: no invented emotions, motives or causes, no reassurance. No task, no deadline, no exclamation mark, no semicolon, no quotation marks."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
+    )
+    practise: str = Field(
+        description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. The Actionable Step: help the person experience or embody the wisdom offered."
+    )
+    closing: str = Field(
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
     )
 
 
@@ -227,6 +236,7 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
             check_punctuation(output, perspective)
             if perspective in ("willingness", "love_joy"):
                 check_reassurance(f"{output.hook} {output.expanded}")
+            if perspective == "willingness":
                 check_unwritten(
                     f"{output.hook} {output.expanded} {output.practise} {output.closing}",
                     ctx.prompt if isinstance(ctx.prompt, str) else "",
