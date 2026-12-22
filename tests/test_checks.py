@@ -1,3 +1,5 @@
+import json
+
 import pytest
 from pydantic_ai import ModelRetry
 
@@ -49,3 +51,11 @@ def test_all_teachings_reach_the_prompt(perspective):
     prompt = build_system_prompt(perspective)
     assert "{TEACHINGS}" not in prompt
     assert all(e.splitlines()[0] in prompt for e in entries)
+
+
+def test_love_joy_has_no_willingness_voice():
+    prompt = build_system_prompt("love_joy")
+    for text in ("Her way of seeing", "Lift is how the insight is delivered", "across a table", "full energy and certainty", "A Willingness card should speak from"):
+        assert text not in prompt, text
+    assert "A Willingness card" not in json.dumps(agent.LoveJoyCard.model_json_schema())
+

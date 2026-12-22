@@ -23,6 +23,7 @@ import prompts as prompts_mod
 from prompts import build_system_prompt
 
 VERSION = sys.argv[1] if len(sys.argv) > 1 else None
+ONLY_LOVE = len(sys.argv) > 2 and sys.argv[2] == "love"
 if VERSION:
     prompts_mod.LANGUAGE_FILES.setdefault(VERSION, f"language_{VERSION}.md")
     prompts_mod.config.PROMPT_VERSION = VERSION
@@ -83,7 +84,9 @@ def add_prompt(doc, prompt):
 
 
 def build():
-    if VERSION:
+    if ONLY_LOVE:
+        suffix = f"{VERSION or 'love'}-love-and-joy" if VERSION else "love-and-joy"
+    elif VERSION:
         suffix = VERSION
     else:
         suffix = subprocess.run(["git", "branch", "--show-current"], capture_output=True, text=True).stdout.strip() or "branch"
@@ -103,19 +106,26 @@ def build():
     ):
         doc.add_paragraph(bullet, style="List Bullet")
 
-    doc.add_heading("The two cards", level=1)
-    doc.add_paragraph(
-        "Every message produces two cards. The Willingness card helps the person take part in their own "
-        "growth: see what is theirs to own, learn from the moment, and take one clear step. The Love & Joy "
-        "card looks at the same moment from kindness and appreciation: what is good in the people involved, "
-        "and one warm, natural thing to do or say."
-    )
-    doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
-
-    doc.add_heading("Prompt 1 — Willingness", level=1)
-    add_prompt(doc, build_system_prompt("willingness"))
-
-    doc.add_heading("Prompt 2 — Love & Joy", level=1)
+    if ONLY_LOVE:
+        doc.add_heading("The Love & Joy card", level=1)
+        doc.add_paragraph(
+            "The Love & Joy card looks at the person's moment from kindness and appreciation: what is good "
+            "in the people involved, and one warm, natural thing to do or say."
+        )
+        doc.add_paragraph("Its full instructions follow, exactly as given to the AI.")
+        doc.add_heading("Prompt — Love & Joy", level=1)
+    else:
+        doc.add_heading("The two cards", level=1)
+        doc.add_paragraph(
+            "Every message produces two cards. The Willingness card helps the person take part in their own "
+            "growth: see what is theirs to own, learn from the moment, and take one clear step. The Love & Joy "
+            "card looks at the same moment from kindness and appreciation: what is good in the people involved, "
+            "and one warm, natural thing to do or say."
+        )
+        doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
+        doc.add_heading("Prompt 1 — Willingness", level=1)
+        add_prompt(doc, build_system_prompt("willingness"))
+        doc.add_heading("Prompt 2 — Love & Joy", level=1)
     add_prompt(doc, build_system_prompt("love_joy"))
 
     out = OUT_DIR / f"Sacred-Self-AI-Prompts-{suffix}.docx"

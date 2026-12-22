@@ -42,20 +42,23 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ```
 COMMON (Willingness and Reason, one cacheable prefix; no perspective-specific numbers)
-Love & Joy loads only 1, 3 and 5 (prompts.LOVE_JOY_FILES)
+Love & Joy loads only 1, 3 and 6 (prompts.LOVE_JOY_FILES)
   1. prompt/core.md            priority order, scope, grounding
   2. prompt/process.md         understanding steps (reflection)
   3. prompt/identity_voice.md  identity, voice, tone, banned words
-  4. prompt/card_rules.md      field shape, word ranges, practise rules
-  5. prompt/crisis.md          safety exception (dropped if config.CRISIS_RULES is False)
-  6. prompt/final_check.md     pass/fail checklist (references rules only)
+  4. prompt/voice_willingness.md  way of seeing, voice, tone, depth moves (Willingness and Reason)
+  5. prompt/card_rules.md      field shape, word ranges, practise rules
+  6. prompt/crisis.md          safety exception (dropped if config.CRISIS_RULES is False)
+  7. prompt/final_check.md     pass/fail checklist (references rules only)
 PERSPECTIVE (one per call)
-  7. prompt/willingness.md | love_joy.md | reason.md
+  8. prompt/willingness.md | love_joy.md | reason.md
      {TEACHINGS} in willingness.md = teachings.md shared choosing rules
      + the Willingness section (love_joy.md and reason.md have none)
+LOVE & JOY ONLY
+  9. prompt/language_love_joy.md  how Love & Joy speaks
 WILLINGNESS ONLY
-  8. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
-  9. "Examples" = prompts.EXAMPLES / EXAMPLES_V4 / EXAMPLES_V5 (by PROMPT_VERSION)
+  10. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
+  11. "Examples" = prompts.EXAMPLES / EXAMPLES_V4 / EXAMPLES_V5 (by PROMPT_VERSION)
 ```
 
 Placeholders `{HOOK_MIN}` etc. are filled from `config.py` by `prompts._fill`. Never type those numbers in prose.
@@ -64,29 +67,33 @@ Placeholders `{HOOK_MIN}` etc. are filled from `config.py` by `prompts._fill`. N
 
 Every rule is stated in exactly one file. Other files may point to it, never restate it.
 
-| Rule type | Owner |
-|---|---|
-| Priority order, scope, grounding | `prompt/core.md` |
-| Understanding steps (the `reflection`) | `prompt/process.md` |
-| Identity, voice, tone, banned words | `prompt/identity_voice.md` |
-| Field shape, word ranges, practise rules | `prompt/card_rules.md` |
-| Safety | `prompt/crisis.md` |
-| Pass/fail checklist | `prompt/final_check.md` (references rules only) |
-| Perspective lens, thinking, fields, Never list | `prompt/willingness.md`, `love_joy.md`, `reason.md` |
+| Rule type                                            | Owner                                                  |
+| ---------------------------------------------------- | ------------------------------------------------------ |
+| Priority order, scope, grounding                     | `prompt/core.md`                                       |
+| Understanding steps (the `reflection`)               | `prompt/process.md`                                    |
+| Identity, shared voice and tone, banned phrases      | `prompt/identity_voice.md`                             |
+| Way of seeing, voice, depth moves, stock words (W+R) | `prompt/voice_willingness.md`                          |
+| How Love & Joy speaks                                | `prompt/language_love_joy.md`                          |
+| Field shape, word ranges, practise rules             | `prompt/card_rules.md`                                 |
+| Safety                                               | `prompt/crisis.md`                                     |
+| Pass/fail checklist                                  | `prompt/final_check.md` (references rules only)        |
+| Perspective lens, thinking, fields, Never list       | `prompt/willingness.md`, `love_joy.md`, `reason.md`    |
 | Love & Joy wisdom source, word-range and field rules | `prompt/love_joy.md`, from `docs/love/love_and_joy.md` |
-| Teaching content | `prompt/teachings.md` (add via Opus agent) |
-| Wording and tone for Willingness | `prompt/language_v1`–`v5.md` |
-| Examples (voice only) | `prompts.py` `EXAMPLES*` |
-| Numeric limits | `config.py` |
-| What the client rejected | `docs/feedback/client-bans.md` |
+| Teaching content                                     | `prompt/teachings.md` (add via Opus agent)             |
+| Wording and tone for Willingness                     | `prompt/language_v1`–`v5.md`                           |
+| Examples (voice only)                                | `prompts.py` `EXAMPLES*`                               |
+| Numeric limits                                       | `config.py`                                            |
+| What the client rejected                             | `docs/feedback/client-bans.md`                         |
 
 ## Adding or removing a prompt rule
 
 Before any change:
+
 1. Search all of `prompt/` and `prompts.py` for the topic.
 2. Check the change against `client-bans.md` and the priority order in `core.md`.
 
 Add:
+
 1. A rule already exists: edit it in its owner file. Never add a second statement elsewhere.
 2. No rule exists: put it in the owner file from the table. Common files only if it holds for every perspective; otherwise the perspective file.
 3. A perspective file may narrow a common rule only by saying "overrides <rule name>" once, in that file.
@@ -97,6 +104,7 @@ Add:
 8. New file: add it to `prompts.COMMON_FILES` (keep `crisis.md` and `final_check.md` last) and to the map above.
 
 Remove:
+
 1. Search for every mention of the rule: other prompt files, `final_check.md`, `prompts.py` examples, validators and constants in `agent.py` and `config.py` (`REASSURANCE`, `UNWRITTEN`, `*_WORDS`).
 2. Delete the rule in its owner file and every pointer to it.
 3. Rule came from client feedback: check `client-bans.md` first and ask before removing.
@@ -141,3 +149,5 @@ Internal testing only. Anon Supabase key with open insert and select policies: n
 - **Simplicity first.** Minimum code that solves the problem. No unrequested features, abstractions, or configurability.
 - **Surgical changes.** Every changed line traces to the request. Match existing style. Mention unrelated dead code but do not delete it. Remove only what your change made unused.
 - **Goal-driven execution.** For multi-step work, state a short plan: `1. [step] → verify: [check]`.
+
+IGNORE REASON PERSPECTIVE FOR NOW

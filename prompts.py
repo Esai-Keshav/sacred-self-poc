@@ -13,6 +13,7 @@ COMMON_FILES = [
     "core.md",
     "process.md",
     "identity_voice.md",
+    "voice_willingness.md",
     "card_rules.md",
     "crisis.md",
     "final_check.md",
@@ -317,7 +318,7 @@ EXAMPLES_V5: list[dict] = [
         'expanded': 'A plan for tomorrow can guide you without needing every part to go right. Good enough is a real standard, and a simple meal still feeds the people you love.\n\nTheir questions aren\'t here yet. You\'re willing to prepare well, so meet each moment as it actually comes.',
         'hook': 'Not everything on a full day needs equal effort. Simplify what you can, prepare well for what matters most, and enjoy the people you love without expecting perfection!',
         'practise': 'Today, instead of carrying tomorrow alone in your head, tell your parents the plan.\n\nYou can say: "I\'m looking forward to seeing you. I have an interview, so I\'ll keep meals simple and need quiet time. After it, let\'s catch up."\n\nThen follow the plan.',
-        'closing': 'A peaceful day does not need everything your way. It needs your willingness to work with what comes.',
+        'closing': 'A peaceful day needs your willingness, not everything your way.',
     },
     {
         'thought': "My mother and father are always fighting. They make simple things into a big fight. I feel sad and scared.",
@@ -414,6 +415,9 @@ def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     if perspective in TEACHING_SECTIONS:
         own = own.replace("{TEACHINGS}", teachings(perspective))
     parts = [common, own]
+    if perspective == "love_joy":
+        voice = (PROMPT_DIR / "language_love_joy.md").read_text(encoding="utf-8").strip()
+        parts.append(_fill(voice, perspective))
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]
     return "\n\n".join(parts)

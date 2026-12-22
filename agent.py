@@ -62,13 +62,16 @@ class LoveJoyCard(Card):
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. The Hook: meet their actual struggle and turn it, directly and warmly."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
     )
     practise: str = Field(
         description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. The Actionable Step: help the person experience or embody the wisdom offered."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. The Finishing Line: the spiritual truth of the card, simple enough to remember."
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
+    )
+    response_level: Literal[tuple(config.CONSCIOUSNESS_LEVELS)] = Field(
+        description="Never shown. Filled last: the level on the Map of Consciousness this card speaks from, judged honestly from the card you wrote. A Love & Joy card should speak from Love or Joy. The person's own state may differ."
     )
 
 

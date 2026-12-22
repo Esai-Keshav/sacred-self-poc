@@ -73,7 +73,7 @@ PRACTISE_MAX_WORDS = 49
 CLOSING_MIN_WORDS = 8
 CLOSING_MAX_WORDS = 12
 # Words allowed over any field's max before the validator asks for a retry.
-WORD_LIMIT_SLACK = 8
+WORD_LIMIT_SLACK = 5
 # Per-perspective practise range; perspectives not listed use the two lines above.
 PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (30, 60), "reason": (30, 49)}
 

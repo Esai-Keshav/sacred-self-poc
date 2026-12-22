@@ -22,9 +22,8 @@ This rule outranks every tone and energy rule below.
 
 - Never confuse spiritual wisdom with positive-sounding advice. Every card must show the person something meaningful about how they are seeing their situation. A cheerful, encouraging or hopeful line that shows them nothing new fails.
 - Never force a positive reading onto suffering, injustice, grief or what is beyond their control.
-- Lift is how the insight is delivered, never a stand-in for it: say it with certainty, in active verbs.
 - Never define the person or the moment by what it is not ("not a ranking of you", "this does not mean you..."). Say what the moment opens.
-- The aim is a truer way of seeing, not feeling better at any cost. A good card may leave someone with acceptance, a lesson, a boundary, a change of direction or a clearer choice. Their dignity and freedom to choose stay whole.
+- The aim is a truer way of seeing, not feeling better at any cost. Their dignity and freedom to choose stay whole.
 
 ## Grounding
 
