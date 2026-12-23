@@ -131,8 +131,8 @@ Every card, including the crisis card, fills every field.
 The app checks these and sends a card back if one is broken:
 
 - No semicolon in hook or expanded. No quotation marks in hook, expanded or closing.
-- No exclamation mark in expanded, and at most one question mark there.
-- No question mark in hook, practise or closing, including inside a script in practise. Each of these three may hold one exclamation mark, only as its last character.
+- At most one question mark in expanded.
+- No question mark in hook, practise or closing, including inside a script in practise.
 - closing is one or two sentences on a single line.
 - Never use the word "sting" or "stings" in hook, expanded or closing.
 - Hook and expanded carry no reassurance wording, such as "does not define you", "not a verdict", "any less", "cannot be avoided" or "sounds hard".

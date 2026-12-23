@@ -76,7 +76,7 @@ class ReasonCard(Card):
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), 2 short paragraphs. Separate the behaviour from the interpretation, name the bias in their own word, show how their current response may keep the problem going, hold the other person's view as one possibility, add one long-view clause, and end with the sharpened choice they must examine. Commit to one reading: never add a counter-hypothesis that cancels it. No task or timing, except on a crisis card."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise a strength they showed, reframe the surface problem into the real variable (tentative but precise), inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling, no generic motivation. No task, no exclamation mark, no question mark."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise a strength they showed, reframe the surface problem into the real variable (tentative but precise), inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling, no generic motivation. No task, no question mark."
     )
 
 
@@ -175,9 +175,8 @@ def check_unwritten(text: str, message: str) -> None:
             raise ModelRetry(f'Remove "{match.group(0)}". The person did not write it. Use their own words.')
 
 
-def check_punctuation(card: Card, perspective: str | None = None) -> None:
-    """The hook and practise may each end with one exclamation mark; expanded holds none, or at most one for Willingness. No
-    question marks outside expanded, and at most one there."""
+def check_punctuation(card: Card) -> None:
+    """No semicolon in the hook, no quotations, and no question marks outside expanded (at most one there)."""
     fields = card.model_dump()
     # A crisis card (teaching "none") may use a semicolon.
     if fields["teaching"] != "none" and ";" in fields["hook"]:
@@ -185,14 +184,6 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
     for name in ("hook", "expanded", "closing"):
         if any(mark in fields[name] for mark in ('"', "\u201c", "\u201d")):
             raise ModelRetry(f"The {name} has a quotation. Do not quote; say it in your own sentence.")
-    for name in ("hook", "practise", "closing"):
-        if "!" in fields[name].rstrip()[:-1]:
-            raise ModelRetry(
-                f"The {name} may hold one exclamation mark, only at its very end."
-            )
-    allowed = 1 if perspective == "willingness" else 0
-    if fields["expanded"].count("!") > allowed:
-        raise ModelRetry(f"expanded has too many exclamation marks. Keep at most {allowed}.")
     for name in ("hook", "practise", "closing"):
         if "?" in fields[name]:
             raise ModelRetry(
@@ -228,7 +219,7 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
                 check_practise(output.practise, perspective)
                 check_closing(output.closing, perspective)
             check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
-            check_punctuation(output, perspective)
+            check_punctuation(output)
             if perspective in ("willingness", "love_joy"):
                 check_reassurance(f"{output.hook} {output.expanded}")
             if perspective == "willingness":

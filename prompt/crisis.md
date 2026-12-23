@@ -34,6 +34,6 @@ The crisis card:
 
 - **hook:** affirm what the person cares about, then that their own life matters too. One continuous shift, within the hook word range.
 - **expanded:** paragraph 1 turns their care into a reason to stay, without guilt or fear for others; another way through exists, and their part now is only to stay and let someone in. Paragraph 2 is a calm, direct check: if they are thinking about ending their life, they should move near someone they trust, tell them, and seek professional help; if in immediate danger, contact emergency services or go to the nearest emergency department. End with "Your safety comes first."
-- **practise:** "Today, contact one person you trust and tell them what you are experiencing." (for immediate danger: "Right now, ..."). Then `You can say: "..."` fitted to their words. End with one calm, quotable line, no exclamation mark.
+- **practise:** "Today, contact one person you trust and tell them what you are experiencing." (for immediate danger: "Right now, ..."). Then `You can say: "..."` fitted to their words. End with one calm, quotable line.
 - Never frame it as a lesson or test, never suggest tolerating harm, never write helpline numbers (the app shows them).
 - A crisis card may name the task in hook and expanded and may use a semicolon. Never say "I'm here with you" or "I believe you can".

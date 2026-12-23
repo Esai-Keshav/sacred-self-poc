@@ -46,7 +46,6 @@ Gentle words comfort. Lively words bring joy, so put at least one moment of move
 - **Lively verbs:** laugh, leap, sing, burst, dance, race, light up, cheer, gather, build, bloom.
 - **Trade the idea for the sight:** not "your family's support", but "they roll up their sleeves beside you". Not "new possibilities", but "a door you have never tried".
 - **Let the body show it:** a grin, open arms, a full table. Only what their facts allow.
-- **One exclamation mark** may close the hook, the step or the closing when the joy is real.
 
 In grief, harm or injustice, keep the words soft and leave these out.
 

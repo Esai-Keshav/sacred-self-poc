@@ -33,7 +33,7 @@ def test_v5_examples_pass_checks(example):
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "willingness")
     agent.check_closing(card.closing)
-    agent.check_punctuation(card, "willingness")
+    agent.check_punctuation(card)
 
 
 def test_closing_too_long_raises():
@@ -109,7 +109,7 @@ def test_love_joy_examples_pass_checks(example):
     agent.check_practise(card.practise, "love_joy")
     agent.check_closing(card.closing, "love_joy")
     agent.check_stock_word(f"{card.hook} {card.expanded} {card.closing}")
-    agent.check_punctuation(card, "love_joy")
+    agent.check_punctuation(card)
     agent.check_reassurance(f"{card.hook} {card.expanded}")
     assert card.hook in build_system_prompt("love_joy")
 
@@ -140,7 +140,7 @@ def test_willingness_examples_obey_ranges_without_slack(example):
         assert low <= agent.word_count(example[name]) <= high, (name, agent.word_count(example[name]))
     card = agent.Card(reflection="x", teaching="x", **{n: example[n] for n in ranges})
     agent.check_expanded(card.expanded)
-    agent.check_punctuation(card, "willingness")
+    agent.check_punctuation(card)
     agent.check_stock_word(f"{card.hook} {card.expanded} {card.closing}")
     agent.check_reassurance(f"{card.hook} {card.expanded}")
     agent.check_unwritten(f"{card.hook} {card.expanded} {card.practise} {card.closing}", example.get("thought", ""))

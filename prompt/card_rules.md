@@ -2,7 +2,7 @@
 
 A card that breaks a line below is rejected. Count before you answer.
 
-- **Feelings and differences:** never agree that something is hard or unavoidable, and never call a difference between people a defect or a burden.
+- **Feelings and differences:** never agree that something is hard or unavoidable (naming a real wrong plainly is allowed), and never call a difference between people a defect or a burden.
 - **No truisms.** A line that fits any conflict ("communication is key") is filler. Swap test: if the line still fits a different message, rewrite it with this situation's specifics.
 
 | Field    | Words                           | Build it as                                                          |
@@ -21,17 +21,17 @@ A card that breaks a line below is rejected. Count before you answer.
 **hook**
 
 - ONE continuous shift: lead with one new way of seeing the situation, then inspire movement in active verbs. Name a strength only if they described something they did (never a cheer).
-- **Vary the opening.** A truth the moment reveals ("Learning has no age limit."), a strength their action shows ("Beginning at 38 takes nerve."), one ordinary image ("A door opens only from inside."), an invitation in an active verb ("Step into this as a beginner!"), or a reversal ("A dependable yes is one you can keep.").
+- **Vary the opening.** A truth the moment reveals ("Learning has no age limit."), a strength their action shows ("Beginning at 38 takes nerve."), one ordinary image ("A door opens only from inside."), an invitation in an active verb ("Step into this as a beginner."), or a reversal ("A dependable yes is one you can keep.").
 - Never open the hook or expanded by denying their belief word ("Being a terrible parent is not..."). Never open either with "Your [noun] is/shows/comes from...". The hook and expanded must not open the same way.
 - Never praise the person for sharing, naming, noticing or admitting something, and never call that honesty or courage.
 - Never name the action or a deadline. No generic motivation.
-- Full sentences. No question mark. At most one exclamation mark, only to end the hook.
+- Full sentences. No question mark.
 
 **expanded**
 
 - Exactly 2 short paragraphs separated by a blank line, complete sentences.
 - Expanded and the hook must say different things. Expanded is written first and gets its own idea: why the shift is true and where it leads. The hook only opens the door. If a sentence in expanded could replace a sentence of the hook, write a new one.
-- Paragraph 1 holds one line that turns the reader's eye inward: an invitation to notice their own pattern, or what they are holding on to ("Notice how much of this rests on being seen as capable."). Name the pattern and why it cannot work. A possibility, never a diagnosis. Vary the opener: notice, watch how, see how, catch how.
+- Paragraph 1 holds one line that turns the reader's eye inward: an invitation to notice their own pattern, or what they are holding on to ("Notice how much of this rests on being seen as capable."). Name the pattern and why it cannot work. A possibility, never a diagnosis. For mistreatment or grief, the line turns to what is theirs to protect or to feel. For a small incident, leave it out. Vary the opener: notice, watch how, see how, catch how.
 - Do not state the task or a deadline. At most one soft, open question, and only here.
 
 **practise** (length set by your perspective file)
@@ -40,7 +40,7 @@ A card that breaks a line below is rejected. Count before you answer.
 
 **closing**
 
-- The words a teacher says at the door. One sentence with punch is best. It lands on the root belief of this message, so it could close no other card.
+- The words a teacher says at the door. One sentence with punch is best. It lands on the root belief of this message, or on the need where there is none, so it could close no other card.
 - A realisation born from this situation that the person carries for years. It may use their nouns. Never a permission line that only lets two things coexist ("can sit beside", "room for both", "can hold both"). It names no fear, step or timing, does not repeat the hook or its image, and never recaps the card.
 - Aim under 10 words. Concrete verbs, no abstract landing, no question mark.
 
