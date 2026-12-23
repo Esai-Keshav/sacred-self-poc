@@ -53,10 +53,6 @@ REASONING_EFFORT = "low"
 # v4 = Spoken Language & Voice (from the Nidra transcripts),
 # v5 = High-energy Willingness voice (from client feedback) ---
 PROMPT_VERSION = "v5"
-# PROMPT_VERSION = "v4"
-# PROMPT_VERSION = "v3"
-# PROMPT_VERSION = "v2"
-# PROMPT_VERSION = "v1"
 
 # --- Perspectives: key (prompt file name and DB value) -> label. Order is display order. ---
 PERSPECTIVES = {
@@ -139,25 +135,3 @@ ERROR_HISTORY = "The history could not be loaded."
 ERROR_FEEDBACK = "Your feedback could not be saved. Please try again."
 ERROR_GENERIC = "Something went wrong while generating the card. Please try again."
 ERROR_NO_PERSPECTIVE = "No perspective is switched on. Turn one on in config.py."
-
-
-# David R. Hawkins, Map of Consciousness: level name -> calibration. Printed per run, never shown.
-CONSCIOUSNESS_LEVELS = {
-    "Shame": 20,
-    "Guilt": 30,
-    "Apathy": 50,
-    "Grief": 75,
-    "Fear": 100,
-    "Desire": 125,
-    "Anger": 150,
-    "Pride": 175,
-    "Courage": 200,
-    "Neutrality": 250,
-    "Willingness": 310,
-    "Acceptance": 350,
-    "Reason": 400,
-    "Love": 500,
-    "Joy": 540,
-    "Peace": 600,
-    "Enlightenment": 700,
-}

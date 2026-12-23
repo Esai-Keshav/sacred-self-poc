@@ -1,4 +1,5 @@
 import json
+import re
 
 import pytest
 from pydantic_ai import ModelRetry, UnexpectedModelBehavior
@@ -6,7 +7,14 @@ from pydantic_ai.models.test import TestModel
 
 import agent
 import config
-from prompts import EXAMPLES_LOVE_JOY, EXAMPLES_V5, TEACHING_SECTIONS, build_system_prompt, teachings
+from prompts import (
+    EXAMPLES_LOVE_JOY,
+    EXAMPLES_V5,
+    PROMPT_DIR,
+    TEACHING_SECTIONS,
+    build_system_prompt,
+    teachings,
+)
 
 
 def test_unwritten_word_raises():
@@ -20,7 +28,7 @@ def test_unwritten_word_passes_when_person_wrote_it():
 
 @pytest.mark.parametrize("example", EXAMPLES_V5, ids=lambda e: e["thought"][:30])
 def test_v5_examples_pass_checks(example):
-    card = agent.Card(reflection="x", level="Fear", response_level="Willingness", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
+    card = agent.Card(reflection="x", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "willingness")
@@ -44,14 +52,11 @@ def test_closing_three_sentences_raise():
 
 @pytest.mark.parametrize("perspective", list(TEACHING_SECTIONS))
 def test_all_teachings_reach_the_prompt(perspective):
-    entries = teachings(perspective).split("\n#### ")[1:]
-    assert [int(e.split(".")[0]) for e in entries] == list(range(1, 23))
-    for entry in entries:
-        for field in ("Teaching:", "Pick when:", "Voice:", "Not for:", "Source:"):
-            assert field in entry, (entry.splitlines()[0], field)
+    lines = re.findall(r"^(\d+)\. .+$", teachings(perspective), re.M)
+    assert [int(n) for n in lines] == list(range(1, 26))
     prompt = build_system_prompt(perspective)
     assert "{TEACHINGS}" not in prompt
-    assert all(e.splitlines()[0] in prompt for e in entries)
+    assert teachings(perspective) in prompt
 
 
 def test_love_joy_has_no_willingness_voice():
@@ -75,7 +80,7 @@ def test_love_joy_limits_are_hard(check, limit):
 def _run_love_joy(teaching):
     words = lambda n: " ".join(["word"] * n)
     args = {
-        "reflection": "x", "level": "Fear", "response_level": "Love", "teaching": teaching,
+        "reflection": "x", "teaching": teaching,
         "hook": words(25), "expanded": words(40), "practise": words(55), "closing": words(14),
     }
     model = TestModel(call_tools=[], custom_output_args=args)
@@ -98,7 +103,7 @@ def test_willingness_limits_keep_slack():
 
 @pytest.mark.parametrize("example", EXAMPLES_LOVE_JOY, ids=lambda e: e["thought"][:30])
 def test_love_joy_examples_pass_checks(example):
-    card = agent.Card(reflection="x", level="Fear", response_level="Love", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
+    card = agent.Card(reflection="x", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "love_joy")
@@ -107,3 +112,51 @@ def test_love_joy_examples_pass_checks(example):
     agent.check_punctuation(card, "love_joy")
     agent.check_reassurance(f"{card.hook} {card.expanded}")
     assert card.hook in build_system_prompt("love_joy")
+
+
+def _willingness_cards():
+    text = (PROMPT_DIR / "willingness.md").read_text(encoding="utf-8")
+    cards = []
+    for chunk in re.split(r"\nPerson", text):
+        fields = dict(re.findall(r"^- (hook|expanded|practise|closing): (.*(?:\n\n  .*)*)", chunk, re.MULTILINE))
+        if len(fields) == 4:
+            cards.append({name: value.replace("\n\n  ", "\n\n") for name, value in fields.items()})
+    return cards
+
+
+def test_willingness_cards_are_found():
+    assert len(_willingness_cards()) == 4
+
+
+@pytest.mark.parametrize("example", _willingness_cards() + EXAMPLES_V5, ids=lambda e: e["closing"][:30])
+def test_willingness_examples_obey_ranges_without_slack(example):
+    ranges = {
+        "hook": (config.HOOK_MIN_WORDS, config.HOOK_MAX_WORDS),
+        "expanded": (config.EXPANDED_MIN_WORDS, config.EXPANDED_MAX_WORDS),
+        "practise": config.practise_words("willingness"),
+        "closing": config.closing_words("willingness"),
+    }
+    for name, (low, high) in ranges.items():
+        assert low <= agent.word_count(example[name]) <= high, (name, agent.word_count(example[name]))
+    card = agent.Card(reflection="x", teaching="x", **{n: example[n] for n in ranges})
+    agent.check_expanded(card.expanded)
+    agent.check_punctuation(card, "willingness")
+    agent.check_stock_word(f"{card.hook} {card.expanded} {card.closing}")
+    agent.check_reassurance(f"{card.hook} {card.expanded}")
+    agent.check_unwritten(f"{card.hook} {card.expanded} {card.practise} {card.closing}", example.get("thought", ""))
+
+
+@pytest.mark.parametrize("teaching, rejected", [("none", False), ("D-4", True)])
+def test_willingness_crisis_card_skips_limits(teaching, rejected):
+    words = lambda n: " ".join(["word"] * n)
+    args = {
+        "reflection": "x", "teaching": teaching,
+        "hook": words(25), "expanded": words(40) + "; word", "practise": words(70), "closing": words(20),
+    }
+    model = TestModel(call_tools=[], custom_output_args=args)
+    run = lambda: agent.get_agent("willingness").run_sync("I am tired", model=model)
+    if rejected:
+        with pytest.raises(UnexpectedModelBehavior):
+            run()
+    else:
+        assert run().output.teaching == "none"

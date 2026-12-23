@@ -59,7 +59,7 @@ LOVE & JOY ONLY
      then "Examples" = prompts.EXAMPLES_LOVE_JOY
 WILLINGNESS ONLY
   10. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
-  11. "Examples" = prompts.EXAMPLES / EXAMPLES_V4 / EXAMPLES_V5 (by PROMPT_VERSION)
+  11. "Examples" = prompts.EXAMPLES_V5
 ```
 
 Placeholders `{HOOK_MIN}` etc. are filled from `config.py` by `prompts._fill`. Never type those numbers in prose.
@@ -81,7 +81,7 @@ Every rule is stated in exactly one file. Other files may point to it, never res
 | Perspective lens, thinking, fields, Never list       | `prompt/willingness.md`, `love_joy.md`, `reason.md`    |
 | Love & Joy wisdom source, word-range and field rules | `prompt/love_joy.md`, from `docs/love/love_and_joy.md` |
 | Teaching content                                     | `prompt/teachings.md` (add via Opus agent)             |
-| Wording and tone for Willingness                     | `prompt/language_v1`–`v5.md`                           |
+| Wording and tone for Willingness                     | `prompt/language_v5.md`                                 |
 | Examples (voice and depth, never rules)              | `prompts.py` `EXAMPLES*`                               |
 | Numeric limits                                       | `config.py`                                            |
 | What the client rejected                             | `docs/feedback/client-bans.md`                         |
