@@ -218,7 +218,7 @@ def check_punctuation(card: Card, perspective: str | None = None) -> None:
 @lru_cache
 def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
     agent = Agent(
-        config.MODEL_NAME,
+        config.model_name(perspective),
         output_type=[{"love_joy": LoveJoyCard, "reason": ReasonCard}.get(perspective, Card), Fallback],
         system_prompt=build_system_prompt(perspective),
         retries=8,
@@ -370,7 +370,7 @@ def get_cards(situation: str) -> list[tuple[str, Card | None, int | None, bool]]
                     card_id = db.save_card(
                         text,
                         card.model_dump(),
-                        config.MODEL_NAME,
+                        config.model_name(perspective),
                         result.usage.input_tokens,
                         result.usage.output_tokens,
                         cost,
