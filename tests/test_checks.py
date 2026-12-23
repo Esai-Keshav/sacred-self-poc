@@ -59,6 +59,11 @@ def test_all_teachings_reach_the_prompt(perspective):
     assert teachings(perspective) in prompt
 
 
+def test_love_joy_prompt_starts_with_the_client_file():
+    text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8").strip()
+    assert build_system_prompt("love_joy").startswith(text + "\n\n## Examples")
+
+
 def test_love_joy_has_no_willingness_voice():
     prompt = build_system_prompt("love_joy")
     for text in ("Her way of seeing", "Lift is how the insight is delivered", "across a table", "full energy and certainty", "A Willingness card should speak from"):

@@ -27,7 +27,8 @@ import prompts as prompts_mod
 from prompts import build_system_prompt
 
 _ARGS = sys.argv[1:]
-VERSION = next((a for a in _ARGS if a not in ("love", "wr", "w", "diff", "raw", "legend") and not a.startswith("base:")), None)
+VERSION = next((a for a in _ARGS if a not in ("love", "wr", "w", "diff", "raw", "legend", "noex") and not a.startswith("base:")), None)
+NOEX = "noex" in _ARGS  # drop the Examples section from built prompts
 DIFF_BASE = next((a.split(":", 1)[1] for a in _ARGS if a.startswith("base:")), "HEAD")
 ONLY_LOVE = "love" in _ARGS
 WILLINGNESS_REASON = "wr" in _ARGS
@@ -154,6 +155,8 @@ def diff_lines(old, new):
 
 def add_p(doc, perspective):
     new = build_system_prompt(perspective)
+    if NOEX:
+        new = new.split("\n\n## Examples")[0]
     if DIFF:
         old = old_prompt(perspective)
         add_prompt(doc, diff_lines(old, new) if old else new)

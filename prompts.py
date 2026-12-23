@@ -18,8 +18,6 @@ COMMON_FILES = [
     "crisis.md",
     "final_check.md",
 ]
-# Love & Joy follows its own document, so it skips the shared process, card rules and checklist.
-LOVE_JOY_FILES = ["core.md", "identity_voice.md", "crisis.md"]
 PERSPECTIVE = "willingness"
 
 LANGUAGE_FILES = {
@@ -214,8 +212,6 @@ def _fill(text: str, perspective: str | None = None) -> str:
         "{PRACTISE_MAX}": practise_max,
         "{CLOSING_MIN}": closing_min,
         "{CLOSING_MAX}": closing_max,
-        "{PRACTISE_UNDER}": practise_max + 1,
-        "{CLOSING_UNDER}": closing_max + 1,
     }
     for placeholder, value in values.items():
         text = text.replace(placeholder, str(value))
@@ -268,9 +264,18 @@ def teachings(perspective: str) -> str:
 
 
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
-    """Common rules plus the perspective file. The language guide is the Willingness
-    voice. Willingness and Love & Joy each get their own examples."""
-    names = LOVE_JOY_FILES if perspective == "love_joy" else COMMON_FILES
+    """Common rules plus the perspective file. The language guide and examples are
+    Willingness only. Love & Joy is the client's text in love_joy.md, unchanged, then its examples."""
+    if perspective == "love_joy":
+        return "\n\n".join(
+            [
+                (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8").strip(),
+                "## Examples",
+                "These show perspective, depth and natural expression. They are not scripts to repeat.",
+                _render_examples(EXAMPLES_LOVE_JOY),
+            ]
+        )
+    names = COMMON_FILES
     if not config.CRISIS_RULES:
         names = [name for name in names if name != "crisis.md"]
     common = _fill(
@@ -281,14 +286,6 @@ def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
     if perspective in TEACHING_SECTIONS:
         own = own.replace("{TEACHINGS}", teachings(perspective))
     parts = [common, own]
-    if perspective == "love_joy":
-        voice = (PROMPT_DIR / "language_love_joy.md").read_text(encoding="utf-8").strip()
-        parts.append(_fill(voice, perspective))
-        parts += [
-            "## Examples",
-            "These show perspective, depth and natural expression. They are not scripts to repeat.",
-            _render_examples(EXAMPLES_LOVE_JOY),
-        ]
     if perspective == PERSPECTIVE:
         parts += ["## Language guide", PRECEDENCE, language_guide(), "## Examples", _render_examples()]
     return "\n\n".join(parts)

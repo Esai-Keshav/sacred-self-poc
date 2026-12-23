@@ -34,7 +34,8 @@ settings = Settings()
 MODEL_NAME = "openai:gpt-6.1-terra"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Per-perspective model; perspectives not listed use MODEL_NAME.
-PERSPECTIVE_MODELS = {"love_joy": "google:gemini-3.7-flash"}
+PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-terra"}
+# PERSPECTIVE_MODELS = {"love_joy": "google:gemini-3.7-flash"}
 
 
 def model_name(perspective: str) -> str:

@@ -34,7 +34,7 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ## Architecture
 
-`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; `prompts.LOVE_JOY_FILES` for Love & Joy). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Examples are in `prompts.py`: Willingness and Love & Joy each have their own. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; Love & Joy is `prompt/love_joy.md` plus its examples). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Examples are in `prompts.py`: Willingness and Love & Joy each have their own. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
 
 ## Prompt map
 
@@ -42,7 +42,7 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ```
 COMMON (Willingness and Reason, one cacheable prefix; no perspective-specific numbers)
-Love & Joy loads only 1, 3 and 6 (prompts.LOVE_JOY_FILES)
+Love & Joy loads none of these: its prompt is prompt/love_joy.md and its examples
   1. prompt/core.md            priority order, scope, grounding
   2. prompt/process.md         understanding steps (reflection)
   3. prompt/identity_voice.md  identity, voice, tone, banned words
@@ -51,15 +51,15 @@ Love & Joy loads only 1, 3 and 6 (prompts.LOVE_JOY_FILES)
   6. prompt/crisis.md          safety exception (dropped if config.CRISIS_RULES is False)
   7. prompt/final_check.md     pass/fail checklist (references rules only)
 PERSPECTIVE (one per call)
-  8. prompt/willingness.md | love_joy.md | reason.md
+  8. prompt/willingness.md | reason.md
      {TEACHINGS} in willingness.md = teachings.md shared choosing rules
-     + the Willingness section (love_joy.md and reason.md have none)
-LOVE & JOY ONLY
-  9. prompt/language_love_joy.md  how Love & Joy speaks
+     + the Willingness section (reason.md has none)
+LOVE & JOY
+  prompt/love_joy.md           client's full text, used unchanged, no other file
      then "Examples" = prompts.EXAMPLES_LOVE_JOY
 WILLINGNESS ONLY
-  10. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
-  11. "Examples" = prompts.EXAMPLES_V5
+  9. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
+  10. "Examples" = prompts.EXAMPLES_V5
 ```
 
 Placeholders `{HOOK_MIN}` etc. are filled from `config.py` by `prompts._fill`. Never type those numbers in prose.
@@ -74,12 +74,11 @@ Every rule is stated in exactly one file. Other files may point to it, never res
 | Understanding steps (the `reflection`)               | `prompt/process.md`                                    |
 | Identity, shared voice and tone, banned phrases      | `prompt/identity_voice.md`                             |
 | Way of seeing, voice, stock words (W+R)              | `prompt/voice_willingness.md`                          |
-| How Love & Joy speaks                                | `prompt/language_love_joy.md`                          |
 | Field shape, word ranges, practise rules             | `prompt/card_rules.md`                                 |
 | Safety                                               | `prompt/crisis.md`                                     |
 | Pass/fail checklist                                  | `prompt/final_check.md` (references rules only)        |
-| Perspective lens, thinking, fields, Never list       | `prompt/willingness.md`, `love_joy.md`, `reason.md`    |
-| Love & Joy wisdom source, word-range and field rules | `prompt/love_joy.md`, from `docs/love/love_and_joy.md` |
+| Perspective lens, thinking, fields, Never list       | `prompt/willingness.md`, `reason.md`    |
+| Everything Love & Joy (client text, do not edit unless asked) | `prompt/love_joy.md` |
 | Teaching content                                     | `prompt/teachings.md` (add via Opus agent)             |
 | Wording and tone for Willingness                     | `prompt/language_v5.md`                                 |
 | Examples (voice and depth, never rules)              | `prompts.py` `EXAMPLES*`                               |
@@ -118,7 +117,7 @@ After either: dry run (`MODEL_NAME=test`). Run real queries only when the user a
 Owner files above hold the rules. This section holds only what is easy to misplace.
 
 - Client feedback lives in `docs/feedback/`. Consolidated list: `client-bans.md`.
-- Love & Joy only (`love_joy.md`): follows `docs/love/love_and_joy.md`. Add no extra limits beyond that document and nothing from Willingness.
+- Love & Joy only (`love_joy.md`): standalone client text. Keep it as the client gave it. The one-rule-one-owner and placeholder rules do not apply to it.
 - Willingness only (`willingness.md`): accountability and clear commitments, never accommodation.
 - Practise uses a natural moment, never a mechanical timeframe (`card_rules.md`).
 - Never run queries against a real model automatically: it costs tokens and writes rows to Supabase. Only when the user asks, run the client queries plus unseen ones and append results to `docs/feedback/manual_run_<date>.md`.

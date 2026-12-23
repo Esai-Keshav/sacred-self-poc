@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import agent
 import config
-from prompts import COMMON_FILES, LOVE_JOY_FILES, build_system_prompt
+from prompts import COMMON_FILES, build_system_prompt
 
 OUT = Path(__file__).parent.parent / "docs" / "client-prompts.md"
 
@@ -61,9 +61,9 @@ Client review copy. Generated {date.today().isoformat()} from the live codebase.
 
 Willingness loads these common files, in this order: {", ".join(f"`prompt/{name}`" for name in COMMON_FILES)}. Together they cover scope, grounding rules, the decision ladder, voice and tone, card field rules, practise rules, the crisis exception, and the final check. It then adds `prompt/willingness.md`, with its 22 teachings from `prompt/teachings.md` inserted at the `{{TEACHINGS}}` marker.
 
-Love & Joy loads only {", ".join(f"`prompt/{name}`" for name in LOVE_JOY_FILES)}, then `prompt/love_joy.md`, which carries its own perspective shifts, principles, safeguards and field rules.
+Love & Joy loads only `prompt/love_joy.md`, which carries its own common rules, crisis rules, lens and voice.
 
-Numbers in the prompt text are filled from config at build time: hook {config.HOOK_MIN_WORDS}–{config.HOOK_MAX_WORDS} words, expanded {config.EXPANDED_MIN_WORDS}–{config.EXPANDED_MAX_WORDS}, closing {config.CLOSING_MIN_WORDS}–{config.CLOSING_MAX_WORDS}, practise {config.practise_words("willingness")} for Willingness and {config.practise_words("love_joy")} for Love & Joy.
+Love & Joy limits are written in its own file. Willingness numbers are filled from config at build time: hook {config.HOOK_MIN_WORDS}–{config.HOOK_MAX_WORDS} words, expanded {config.EXPANDED_MIN_WORDS}–{config.EXPANDED_MAX_WORDS}, closing {config.CLOSING_MIN_WORDS}–{config.CLOSING_MAX_WORDS}, practise {config.practise_words("willingness")}.
 
 ### Willingness only
 
@@ -105,7 +105,7 @@ Everything the model receives as system prompt for a Willingness card, in order:
 
 ## Full prompt — Love & Joy
 
-Everything the model receives as system prompt for a Love & Joy card, in order: the common language, identity and voice, and crisis files, then the Love & Joy file. No voice guide; its own examples come last.
+Everything the model receives as system prompt for a Love & Joy card, which is the Love & Joy file, then its own examples.
 
 ```text
 {l}
