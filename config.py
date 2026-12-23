@@ -28,10 +28,10 @@ settings = Settings()
 
 # --- Model ---
 # Pydantic AI "provider:model" string. The matching API key goes in .env.
-MODEL_NAME = "openai:gpt-6.1-terra"
+# MODEL_NAME = "openai:gpt-6.1-terra"
 # MODEL_NAME = "openai:gpt-5.4-mini"
 # MODEL_NAME = "openai:gpt-6-luna"
-# MODEL_NAME = "google:gemini-3.7-flash"
+MODEL_NAME = "google:gemini-3.7-flash"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Reasoning effort: "minimal", "low", "medium" or "high". None = do not send it.
 REASONING_EFFORT = "low"
