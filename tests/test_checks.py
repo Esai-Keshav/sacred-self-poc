@@ -52,8 +52,8 @@ def test_closing_three_sentences_raise():
 
 @pytest.mark.parametrize("perspective", list(TEACHING_SECTIONS))
 def test_all_teachings_reach_the_prompt(perspective):
-    lines = re.findall(r"^(\d+)\. .+$", teachings(perspective), re.M)
-    assert [int(n) for n in lines] == list(range(1, 26))
+    lines = re.findall(r"^#### (\d+)\. ", teachings(perspective), re.M)
+    assert [int(n) for n in lines] == list(range(1, 23))
     prompt = build_system_prompt(perspective)
     assert "{TEACHINGS}" not in prompt
     assert teachings(perspective) in prompt
@@ -160,3 +160,15 @@ def test_willingness_crisis_card_skips_limits(teaching, rejected):
             run()
     else:
         assert run().output.teaching == "none"
+
+
+def _sentences(text):
+    return [len(s.split()) for s in re.split(r'(?<=[.!])"?\s+|\n+', text.strip()) if s]
+
+
+@pytest.mark.parametrize("example", _willingness_cards() + EXAMPLES_V5, ids=lambda e: e["closing"][:30])
+def test_willingness_examples_keep_sentence_shape(example):
+    hook, expanded = _sentences(example["hook"]), _sentences(example["expanded"])
+    assert len(hook) == 2 and all(10 <= n <= 15 for n in hook), hook
+    assert len(expanded) in (4, 5) and all(8 <= n <= 10 for n in expanded), expanded
+    assert max(_sentences(example["practise"])) <= 20, _sentences(example["practise"])

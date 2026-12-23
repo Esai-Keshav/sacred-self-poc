@@ -24,29 +24,22 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description=f"Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. In order: 1) situation: what is happening and what they asked, in their own words. 2) shortcoming: where their present way of seeing or responding falls short (private, never said in the card, never blame). 3) root: the belief underneath that may keep them stuck, in their own words, and whether their circumstances support it (a possibility, never a fact). 4) needed shift: what they need most (understanding, acceptance, responsibility, compassion, self-respect, learning, a boundary, a decision or a practical step) and the one new way of seeing that answers it. 5) teaching: the part, then ONE teaching from the Teachings section, one line on why it fits, after checking its Not for line. If none fits, write a new one. 6) in their words: that teaching said with their own belief word; if it could be said to anyone, redo. 7) long view, in proportion: how this may repeat across their life only if the message shows a pattern; for an ordinary incident, the honest next move. 8) real or imagined: what is happening now and what is only anticipated. 9) split the idea: two short lines. Line 1: the one thing the hook will say. Line 2: a different thing expanded will say, such as how the teaching works in their life or where it leads. If line 2 could be used as the hook, change it. 10) closing truth: three closing drafts of one or two sentences ({config.CLOSING_MIN_WORDS} to {config.CLOSING_MAX_WORDS} words) total that reverse the root without naming the fear, the step or any timing; keep the one with the most punch."
-    )
-    level: Literal[tuple(config.CONSCIOUSNESS_LEVELS)] = Field(
-        description="Never shown. The person's current level on the Map of Consciousness, judged from their message only."
+        description="Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'How to understand the person', then 'Thinking for this lens'."
     )
     teaching: str = Field(
         description='Never shown. The chosen teaching as part and number with its name, e.g. "D-4 Hold plans gently". If none fits, "D-NEW: <one sentence>" inside the chosen part. "none" on a crisis card.'
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), exactly 2 short paragraphs separated by a blank line. Do not open by restating the person's message. Paragraph 1 opens with the chosen teaching, said through their own belief word, never with the hurt and never by denying the belief word. Paragraph 2 shows it in their life. Then follow the Expanded section of your perspective. Do not state the task or a deadline, except on a crisis card."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. Follow the expanded rules in Card fields and in your perspective."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift in this order: name a strength visible in the person's message (a fact from it, never a cheer), reveal one new insightful way of seeing the moment, inspire movement in active verbs. Use only what the person wrote: do not invent emotions, motives or causes, do not belittle earlier efforts, no generic motivation, no unsupported reassurance. No semicolon and no quotation marks. May end with one exclamation mark. You may name the demands the person wrote, never the action or a deadline. Do not copy the person's message."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. Follow the hook rules in Card fields and in your perspective."
     )
     practise: str = Field(
         description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words in total, one punchy sentence (two only when the second turns the first), the finishing line a teacher says at the door: it lands on this message's root belief, so it could close no other card. Never a permission line like 'can sit beside', 'room for' or 'can hold both'. Do not repeat the hook, name the fear, the step or any timing."
-    )
-
-    response_level: Literal[tuple(config.CONSCIOUSNESS_LEVELS)] = Field(
-        description="Never shown. Filled last: the level on the Map of Consciousness this card speaks from, judged honestly from the card you wrote. A Willingness card should speak from Willingness, a Love & Joy card from Love or Joy. The person's own state may differ."
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. Follow the closing rules in Card fields and in your perspective."
     )
 
 class LoveJoyCard(Card):
@@ -70,10 +63,6 @@ class LoveJoyCard(Card):
     closing: str = Field(
         description=f"Under {config.closing_words('love_joy')[1] + 1} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
     )
-    response_level: Literal[tuple(config.CONSCIOUSNESS_LEVELS)] = Field(
-        description="Never shown. Filled last: the level on the Map of Consciousness this card speaks from, judged honestly from the card you wrote. A Love & Joy card should speak from Love or Joy. The person's own state may differ."
-    )
-
 
 class ReasonCard(Card):
     """Same fields and order as Card, with Reason thinking and lengths."""
@@ -232,10 +221,10 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
     @agent.output_validator
     def _check_card(ctx: RunContext[None], output):
         if isinstance(output, Card):
-            check_hook_length(output.hook)
-            check_expanded(output.expanded)
-            # Safety outranks word limits: a Love & Joy crisis card skips the hard limits.
-            if not (perspective == "love_joy" and output.teaching == "none"):
+            # Safety outranks word limits: a crisis card skips the hard limits.
+            if output.teaching != "none":
+                check_hook_length(output.hook)
+                check_expanded(output.expanded)
                 check_practise(output.practise, perspective)
                 check_closing(output.closing, perspective)
             check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
@@ -310,12 +299,6 @@ def _run(situation: str, perspective: str):
 
     if isinstance(result.output, Card) and result.output.teaching:
         print(f"[{perspective}] [teaching] {result.output.teaching}")
-        level = result.output.level
-        reply = result.output.response_level
-        print(
-            f"[{perspective}] [level] user {level} ({config.CONSCIOUSNESS_LEVELS[level]})"
-            f" -> response {reply} ({config.CONSCIOUSNESS_LEVELS[reply]})"
-        )
 
     usage = result.usage
     print(f"[{perspective}] {usage}")

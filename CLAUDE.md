@@ -46,7 +46,7 @@ Love & Joy loads only 1, 3 and 6 (prompts.LOVE_JOY_FILES)
   1. prompt/core.md            priority order, scope, grounding
   2. prompt/process.md         understanding steps (reflection)
   3. prompt/identity_voice.md  identity, voice, tone, banned words
-  4. prompt/voice_willingness.md  way of seeing, voice, tone, depth moves (Willingness and Reason)
+  4. prompt/voice_willingness.md  way of seeing and voice (Willingness and Reason)
   5. prompt/card_rules.md      field shape, word ranges, practise rules
   6. prompt/crisis.md          safety exception (dropped if config.CRISIS_RULES is False)
   7. prompt/final_check.md     pass/fail checklist (references rules only)
@@ -73,7 +73,7 @@ Every rule is stated in exactly one file. Other files may point to it, never res
 | Priority order, scope, grounding                     | `prompt/core.md`                                       |
 | Understanding steps (the `reflection`)               | `prompt/process.md`                                    |
 | Identity, shared voice and tone, banned phrases      | `prompt/identity_voice.md`                             |
-| Way of seeing, voice, depth moves, stock words (W+R) | `prompt/voice_willingness.md`                          |
+| Way of seeing, voice, stock words (W+R)              | `prompt/voice_willingness.md`                          |
 | How Love & Joy speaks                                | `prompt/language_love_joy.md`                          |
 | Field shape, word ranges, practise rules             | `prompt/card_rules.md`                                 |
 | Safety                                               | `prompt/crisis.md`                                     |

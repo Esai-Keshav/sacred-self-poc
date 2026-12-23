@@ -4,28 +4,21 @@ A teaching changes how the person sees their situation. It is never positivity a
 
 ### Safety first
 
-If the message shows harm or danger to the person or anyone else, choose no teaching. The crisis rules apply instead.
+If the message meets the Crisis exception, choose no teaching.
 
-### Find the central need (private, never shown)
+### Match the central need (private, never shown)
 
-Work through these in order. Stop at the first step that settles the choice.
-
-1. Safety: any harm or danger? Choose no teaching. Crisis rules apply.
-2. Practical reality: name the real facts and legitimate needs (money, health, time, duties, other people's behaviour). The teaching must sharpen practical action, never replace it.
-3. Central dilemma: what are they really asking? Look past the emotion that shows to the decision or question underneath.
-4. Stuck reading: is there a belief or way of reading the situation that may keep them stuck? Use it only if their own words support it.
-5. What they need most: understanding, acceptance, responsibility, compassion, self-respect, learning, a boundary, or a decision.
-6. Teaching: pick the one that answers that need without distorting the facts.
+Work through "How to understand the person" first. The central need is what you found there: the deeper question (step 2) and what they need most (step 6). Pick the one teaching that answers it without distorting the facts. The teaching sharpens practical action and never replaces it.
 
 The entries below are a pool of candidates, not an answer bank.
-- Never match on a keyword or an emotion alone. Match on the central need.
+- Never match on a keyword or an emotion alone.
 - Reject a teaching if it needs a motive the person did not show, minimises harm or unfairness, or dismisses a legitimate need.
 - Check the Not for line before you use any entry.
 - If none fits, write one new teaching in the same plain form, as `<Part letter>-NEW: <one sentence>`.
 
 ### What may be underneath
 
-- These are private possibilities about why a person may be stuck, never facts. Use them only for step 4.
+- These are private possibilities about why a person may be stuck, never facts. Use them only for step 3 (Facts and readings) of "How to understand the person".
 - Pick at most one, and only if the person's own words support it. If none fits, use none.
 - Anger, shame, jealousy or hurt can also be a fitting response to a real wrong. When the facts show unfairness or harm, name that honestly and do not look for a hidden cause.
 - Never state it in the card as their motive.
@@ -137,7 +130,7 @@ Source: episode (No Motivation to Work)
 Part: D
 Teaching: What ended still gave you something.
 Pick when: they ask whether time, effort or a friendship was wasted.
-Voice: Time you shared still shaped who you are now. Thank it and let it go.
+Voice: Time you shared still shaped who you are now. Be thankful for it, and let it be over.
 Not for: a fresh loss of someone who died (use 12).
 Source: episode (Fading Friendships is a Grace Too)
 
@@ -153,7 +146,7 @@ Source: list
 Part: A
 Teaching: Grief has no fixed timetable.
 Pick when: they think they should be over a loss.
-Voice: There is no date by which missing someone should end. Let it move at its own pace while you keep doing what the day asks.
+Voice: There is no date by which missing someone should end. Let it move in its own time while you keep doing what the day asks.
 Not for: loss mixed with thoughts of self-harm.
 Source: general
 
