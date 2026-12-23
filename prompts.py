@@ -38,7 +38,7 @@ EXAMPLES_V5: list[dict] = [
         'thought': "My manager keeps giving me extra work while others leave on time. I want to help, but I'm getting overwhelmed.",
         'expanded': 'Saying no kindly keeps your yes honest. Wanting to help is real, and help with no limit wears out the person giving it.\n\nWhen you show what you already carry, your manager can plan with the truth. So be willing to speak up before the overwhelm speaks for you.',
         # Opening: a reversal.
-        'hook': 'A dependable yes is one you can keep. Give your whole heart, and say honestly what you can carry, so your best work reaches the people who need it!',
+        'hook': 'A dependable yes is one you can truly keep, week after week. Say honestly what you can carry, so your best work reaches people!',
         'practise': 'The next time extra work arrives, instead of accepting it in silence, show your manager everything already on your list.\n\nYou can say: "I\'d like to take this up. Here is what I am working on. Let us decide together what comes first."\n\nRepeat this each time.',
         'closing': 'Honesty today protects every promise you make tomorrow.',
     },
@@ -62,7 +62,7 @@ EXAMPLES_V5: list[dict] = [
         'thought': "I don't feel connected to God anymore. Earlier I used to pray with so much devotion. Now everything feels mechanical, and I feel guilty.",
         'expanded': 'Quiet seasons belong to prayer too, and guilt does not need a place in them. Showing up without the old warmth is still showing up.\n\nWhen you come as you are, your prayer is honest, not a show. You can be willing to pray even when nothing special happens.',
         # Opening: a truth the moment reveals.
-        'hook': 'Devotion was never measured by feeling. Your earlier prayer shows real depth, so meet God fully as you are today and let honesty lead you!',
+        'hook': 'Devotion can run deep even on days that bring little feeling. Meet God fully as you are today, and let honesty lead you!',
         'practise': 'At your next prayer, instead of trying to recreate an earlier experience, speak to God without a fixed prayer and say what is true that day.\n\nYou can say: "Today I do not feel much, but I am here."\n\nSimply let the moment be what it is.',
         'closing': 'What is offered honestly is never offered in vain.',
     },
@@ -90,11 +90,11 @@ EXAMPLES_V5: list[dict] = [
     },
     {
         'thought': "I have been training in my sport for 5 years with my coach and I have never won. I feel demotivated and keep asking why I should continue.",
-        'expanded': 'Effort belongs to you, and the result was always shared with others. Five years of training have changed your strength, focus and patience in ways a scoreboard cannot count.\n\nIt\'s worth discovering whether your sport needs a fresh reason, a different approach or a different direction.',
+        'expanded': 'Effort belongs to you, while outcomes are shared with others. Notice whether winning has quietly become the whole point.\n\nFive years give you plenty to learn from. A new purpose, method or direction deserves a chance.',
         # Opening: a reversal. Deeper question: "why should I continue?", not "how do I win?".
-        'hook': 'A reason for playing is bigger than any one result. Before choosing to quit or continue, rediscover what draws you to this sport and look honestly at your progress!',
+        'hook': 'A reason for playing is bigger than any one result on the day. Before you decide, rediscover what draws you in and look honestly!',
         'practise': 'At your next session, instead of deciding in one heavy moment, review your years in the sport with your coach. Look at your progress, the difficulties that keep returning and what still excites you about playing.\n\nThen choose one realistic change to try before you decide.',
-        'closing': 'A scoreboard records results, never the whole of a person.',
+        'closing': 'What you give your full heart to stays part of you.',
     },
 ]
 

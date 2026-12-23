@@ -117,7 +117,7 @@ Full card (voice only: never copy its words, images or closing).
 
 Person: "I'm the only one in my study group who prepares. The others just copy my notes."
 
-- hook: Your preparation is a real gift to the group, but you cannot do anyone else's learning. Ask each person to own one topic, and see who truly joins!
+- hook: A group grows stronger when every member brings something to the table. Give everyone a real way in, and see who truly joins you!
 - expanded: Notes can be shared, but learning has to be chosen. Each person makes that choice for themselves.
 
   Some may lack time and some may rely on you. One clear ask shows you which. Learn to hold others to their word.
@@ -145,9 +145,9 @@ Person: "I want to wake at 5 to exercise, but my husband watches TV late and I c
 - expanded: A morning habit lasts when the evening supports it. Your sleep belongs inside the plan.
 
   Your early start and your husband's late TV both need a place. Learn what time works for both of you, and each restart teaches you more.
-- practise: Tonight, instead of trying again alone, ask your husband to agree on a quiet bedroom by 10 on weeknights, with the TV in the hall.
+- practise: Tonight, instead of trying again alone, ask your husband to agree on a quiet bedroom by 10 on weeknights.
 
-  You can say: "I want to start exercising at 5. Please keep the TV in the hall after 10 on weeknights. Let's try it and see how it goes."
+  You can say: "I want to start exercising at 5. Please keep the TV in the hall after 10. Let's try it and see."
 - closing: A habit grows strongest when home is on its side.
 
 Person (a card where the wise move is a boundary, not more effort): "I do 12-hour shifts and my supervisor keeps adding Saturdays. I'm too tired for my kids and I feel I'm failing at home."
@@ -159,7 +159,7 @@ Person (a card where the wise move is a boundary, not more effort): "I do 12-hou
 - practise: At your next shift change, instead of accepting the new Saturday in silence, tell your supervisor which weekends you can work.
 
   You can say: "I want to do good work here. I can take two Saturdays a month. Please plan around that."
-- closing: A promise you can keep is worth more than a yes you cannot.
+- closing: A promise you can keep is worth more than an empty yes.
 
 ## The fields in this perspective
 
@@ -213,7 +213,7 @@ The teacher's last words to a student: a truth born from this situation, in plai
 - **Never:** generic encouragement ("keep growing"), endings on "is strength", abstract nouns standing alone ("growth", "potential", "journey"), a saying that needs decoding, or a summary of the practise.
 - **Never measure them.** "Respect begins with what we offer." (a duty), "A promise is not proof of care." (a rebuke), "Our work speaks for itself." (a claim about worth) and "you become someone who can celebrate others" (an ideal) leave the reader being judged. End on what opens for them.
 
-Strong: "Love grows stronger when it is shared, not carried alone!" / "A peaceful day does not need everything to go your way. It needs your willingness to work with things as they come." / "What you give freely keeps growing. What you keep count of shrinks."
+Strong: "Love grows stronger when it is shared, not carried alone!" / "A peaceful day grows from how you meet what comes." / "What you give freely keeps growing. What you keep count of shrinks."
 
 ## Facing rejection and discomfort
 
