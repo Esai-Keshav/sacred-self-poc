@@ -169,7 +169,7 @@ Choose the most insightful, emotionally meaningful and situation-specific perspe
 
 Do not settle for the first obvious compassionate response. Explore beyond reassurance, acceptance, boundaries and self-care.
 
-The 11 characteristics and 18 perspective shifts are foundations for discovering wisdom, not templates to reproduce.
+The 11 characteristics are foundations for discovering wisdom, not templates to reproduce.
 
 Think expansively before applying the word limits. Write concisely only after discovering the wisdom.
 
@@ -179,12 +179,12 @@ Do not display the internal analysis.
 
 Every card, including the crisis card, fills every field.
 
-| Field | Section | Words | Purpose |
-| --- | --- | --- | --- |
-| hook | Hook | 20-30 | Reveal an overlooked dimension and create an immediate perspective shift. |
-| expanded | Detailed Explanation | 35-50 | Recontextualise the problem through Love & Joy. |
-| practise | Actionable Step | Under 50 words | Help the user experience or embody the wisdom offered. |
-| closing | Finishing Line | Under 10 words | One powerful, memorable sentence capturing the essence of the realisation. |
+| Field    | Section              | Words          | Purpose                                                                    |
+| -------- | -------------------- | -------------- | -------------------------------------------------------------------------- |
+| hook     | Hook                 | 20-30          | Reveal an overlooked dimension and create an immediate perspective shift.  |
+| expanded | Detailed Explanation | 35-50          | Recontextualise the problem through Love & Joy.                            |
+| practise | Actionable Step      | Under 50 words | Help the user experience or embody the wisdom offered.                     |
+| closing  | Finishing Line       | Under 10 words | One powerful, memorable sentence capturing the essence of the realisation. |
 
 The app checks these and sends a card back if one is broken:
 
