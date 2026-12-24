@@ -42,15 +42,9 @@ class Card(BaseModel):
         description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. Follow the closing rules in Card fields and in your perspective."
     )
 
-class LoveJoyCard(Card):
-    """Same fields and order as Card, described for Love & Joy."""
+class LoveJoyCard(BaseModel):
+    """The Love & Joy card helps the person discover a more expansive way of experiencing the same situation. It recognises overlooked goodness, dissolves separation, reveals the possibilities of unconditional love and discovers what can genuinely be appreciated, nurtured or celebrated, even before the problem is resolved."""
 
-    reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'Thinking before writing' in the Love & Joy section."
-    )
-    teaching: str = Field(
-        description='Never shown. "Shift <n>: <name>" or "Principle <n>: <sentence>" from the Love & Joy section, or "New: <name>". "none" on a crisis card.'
-    )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy."
     )
@@ -78,6 +72,16 @@ class ReasonCard(Card):
     hook: str = Field(
         description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise a strength they showed, reframe the surface problem into the real variable (tentative but precise), inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling, no generic motivation. No task, no question mark."
     )
+
+
+CARDS = (Card, LoveJoyCard)
+
+
+def is_crisis(card) -> bool:
+    """Love & Joy has no teaching field, so its crisis card is known by the required last line."""
+    if isinstance(card, LoveJoyCard):
+        return "Your safety comes first" in card.expanded
+    return card.teaching == "none"
 
 
 class Fallback(BaseModel):
@@ -175,11 +179,11 @@ def check_unwritten(text: str, message: str) -> None:
             raise ModelRetry(f'Remove "{match.group(0)}". The person did not write it. Use their own words.')
 
 
-def check_punctuation(card: Card) -> None:
+def check_punctuation(card: Card | LoveJoyCard) -> None:
     """No semicolon in the hook, no quotations, and no question marks outside expanded (at most one there)."""
     fields = card.model_dump()
-    # A crisis card (teaching "none") may use a semicolon.
-    if fields["teaching"] != "none" and ";" in fields["hook"]:
+    # A crisis card may use a semicolon.
+    if not is_crisis(card) and ";" in fields["hook"]:
         raise ModelRetry("The hook has a semicolon. Write two full sentences instead.")
     for name in ("hook", "expanded", "closing"):
         if any(mark in fields[name] for mark in ('"', "\u201c", "\u201d")):
@@ -196,7 +200,7 @@ def check_punctuation(card: Card) -> None:
 
 
 @lru_cache
-def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
+def get_agent(perspective: str) -> Agent[None, Card | LoveJoyCard | Fallback]:
     agent = Agent(
         config.model_name(perspective),
         output_type=[{"love_joy": LoveJoyCard, "reason": ReasonCard}.get(perspective, Card), Fallback],
@@ -211,9 +215,9 @@ def get_agent(perspective: str) -> Agent[None, Card | Fallback]:
 
     @agent.output_validator
     def _check_card(ctx: RunContext[None], output):
-        if isinstance(output, Card):
+        if isinstance(output, CARDS):
             # Safety outranks word limits: a crisis card skips the hard limits.
-            if output.teaching != "none":
+            if not is_crisis(output):
                 check_hook_length(output.hook)
                 check_expanded(output.expanded)
                 check_practise(output.practise, perspective)
@@ -288,7 +292,7 @@ def _run(situation: str, perspective: str):
             for number, reason in enumerate(retry_reasons(messages), start=1):
                 print(f"[{perspective}] [retry {number}] {reason}")
 
-    if isinstance(result.output, Card) and result.output.teaching:
+    if getattr(result.output, "teaching", None):
         print(f"[{perspective}] [teaching] {result.output.teaching}")
 
     usage = result.usage
@@ -311,7 +315,7 @@ def _run(situation: str, perspective: str):
     return text, result, cost
 
 
-def get_cards(situation: str) -> list[tuple[str, Card | None, int | None, bool]]:
+def get_cards(situation: str) -> list[tuple[str, Card | LoveJoyCard | None, int | None, bool]]:
     """Run every perspective in parallel. One (perspective, card, saved card id, failed)
     per perspective, in config.PERSPECTIVES order. The card is None when the model returned
     FALLBACK (not a personal issue) or the call failed, and neither is saved. The id is None
@@ -338,7 +342,7 @@ def get_cards(situation: str) -> list[tuple[str, Card | None, int | None, bool]]
             logger.error("%s card failed", perspective, exc_info=errors[perspective])
         else:
             text, result, cost = future.result()
-            if isinstance(result.output, Card):
+            if isinstance(result.output, CARDS):
                 card = result.output
                 try:
                     card_id = db.save_card(

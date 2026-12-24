@@ -82,23 +82,22 @@ def test_love_joy_limits_are_hard(check, limit):
         check("word " * (limit + 1), "love_joy")
 
 
-def _run_love_joy(teaching):
+def _run_love_joy(ending):
     words = lambda n: " ".join(["word"] * n)
     args = {
-        "reflection": "x", "teaching": teaching,
-        "hook": words(25), "expanded": words(40), "practise": words(55), "closing": words(14),
+        "hook": words(25), "expanded": words(40) + ending, "practise": words(55), "closing": words(14),
     }
     model = TestModel(call_tools=[], custom_output_args=args)
     return agent.get_agent("love_joy").run_sync("I am tired", model=model)
 
 
 def test_love_joy_crisis_card_skips_hard_limits():
-    assert _run_love_joy("none").output.teaching == "none"
+    assert agent.is_crisis(_run_love_joy(" Your safety comes first.").output)
 
 
 def test_love_joy_normal_card_over_limit_is_rejected():
     with pytest.raises(UnexpectedModelBehavior):
-        _run_love_joy("Shift 2: Jealousy")
+        _run_love_joy("")
 
 
 def test_willingness_limits_keep_slack():
@@ -108,7 +107,7 @@ def test_willingness_limits_keep_slack():
 
 @pytest.mark.parametrize("example", EXAMPLES_LOVE_JOY, ids=lambda e: e["thought"][:30])
 def test_love_joy_examples_pass_checks(example):
-    card = agent.Card(reflection="x", teaching="x", expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
+    card = agent.LoveJoyCard(expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
     agent.check_hook_length(card.hook)
     agent.check_expanded(card.expanded)
     agent.check_practise(card.practise, "love_joy")

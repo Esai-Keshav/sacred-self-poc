@@ -81,7 +81,7 @@ The model must fill these fields, in this order. Hidden fields shape the visible
 
 #### Love & Joy card fields
 
-Same fields, same order. Six descriptions differ: `reflection`, `teaching`, `expanded`, `hook`, `practise` and `closing`.
+Four fields only, with their own descriptions. There is no `reflection` or `teaching`.
 
 | Field | Shown to person? | Instruction sent to the model |
 |---|---|---|
@@ -118,7 +118,7 @@ Everything the model receives as system prompt for a Love & Joy card, which is t
 - The word "sting" (and variants) is rejected.
 - Reassurance phrases are rejected for Willingness and Love & Joy ("not a verdict", "does not define you", and similar). The card must shift the seeing, not comfort the hurt.
 - For Willingness, loaded words the person never wrote (urgency, impatient, pushy, rushing, pace) are rejected.
-- Crisis cards (teaching "none") skip the reassurance check and may use a semicolon.
+- Crisis cards (Willingness: teaching "none"; Love & Joy: "Your safety comes first" in expanded) skip the reassurance check and may use a semicolon.
 
 ## Change log
 
