@@ -30,10 +30,6 @@ Recognise overlooked goodness, dissolve separation, reveal the possibilities of 
 10. It focuses on the goodness of life and augments that which is positive.
 11. The capacity to love many people simultaneously is accompanied by the discovery that the more one loves, the more one can love.
 
-# 3. Perspective shifts and central principles
-
-Use the following as reference wisdom, not a fixed menu of answers. Combine perspectives or discover entirely new ones when the situation calls for them.
-
 ## Five central principles
 
 - Love is unconditional, not transactional.
