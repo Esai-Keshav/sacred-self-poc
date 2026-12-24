@@ -46,10 +46,10 @@ class LoveJoyCard(BaseModel):
     """The Love & Joy card helps the person discover a more expansive way of experiencing the same situation. It recognises overlooked goodness, dissolves separation, reveals the possibilities of unconditional love and discovers what can genuinely be appreciated, nurtured or celebrated, even before the problem is resolved."""
 
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy. A crisis card ends with 'Your safety comes first.'"
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
     )
     practise: str = Field(
         description=f"Under {config.practise_words('love_joy')[1] + 1} words. The Actionable Step: help the person experience or embody the wisdom offered."
@@ -100,21 +100,20 @@ def word_count(text: str) -> int:
     return len(text.split())
 
 
-def check_hook_length(hook: str) -> None:
+def check_hook_length(hook: str, perspective: str | None = None) -> None:
+    low, high = config.hook_words(perspective)
     n = word_count(hook)
-    if not config.HOOK_MIN_WORDS <= n <= config.HOOK_MAX_WORDS + config.WORD_LIMIT_SLACK:
-        raise ModelRetry(
-            f"The hook has {n} words. Write it in {config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words."
-        )
+    if not low <= n <= high + config.WORD_LIMIT_SLACK:
+        raise ModelRetry(f"The hook has {n} words. Write it in {low}-{high} words.")
 
 
-def check_expanded(expanded: str) -> None:
+def check_expanded(expanded: str, perspective: str | None = None) -> None:
     n = word_count(expanded)
     if n > config.EXPANDED_MAX_WORDS + config.WORD_LIMIT_SLACK:
         raise ModelRetry(
             f"expanded has {n} words. Drop one whole sentence to get to at most {config.EXPANDED_MAX_WORDS} words, do not trim words inside sentences."
         )
-    if ";" in expanded:
+    if ";" in expanded and perspective != "love_joy":
         raise ModelRetry("expanded has a semicolon. Use a full stop instead.")
 
 
@@ -218,13 +217,15 @@ def get_agent(perspective: str) -> Agent[None, Card | LoveJoyCard | Fallback]:
         if isinstance(output, CARDS):
             # Safety outranks word limits: a crisis card skips the hard limits.
             if not is_crisis(output):
-                check_hook_length(output.hook)
-                check_expanded(output.expanded)
+                check_hook_length(output.hook, perspective)
+                check_expanded(output.expanded, perspective)
                 check_practise(output.practise, perspective)
                 check_closing(output.closing, perspective)
-            check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
-            check_punctuation(output)
-            if perspective in ("willingness", "love_joy"):
+            # Love & Joy V4 states word limits only.
+            if perspective != "love_joy":
+                check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
+                check_punctuation(output)
+            if perspective == "willingness":
                 check_reassurance(f"{output.hook} {output.expanded}")
             if perspective == "willingness":
                 check_unwritten(

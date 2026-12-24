@@ -61,13 +61,13 @@ Client review copy. Generated {date.today().isoformat()} from the live codebase.
 
 Willingness loads these common files, in this order: {", ".join(f"`prompt/{name}`" for name in COMMON_FILES)}. Together they cover scope, grounding rules, the decision ladder, voice and tone, card field rules, practise rules, the crisis exception, and the final check. It then adds `prompt/willingness.md`, with its 22 teachings from `prompt/teachings.md` inserted at the `{{TEACHINGS}}` marker.
 
-Love & Joy loads only `prompt/love_joy.md`, which carries its own common rules, crisis rules, lens and voice.
+Love & Joy loads only `prompt/love_joy.md`, which carries its own rules, safety safeguards, voice and examples.
 
 Love & Joy limits are written in its own file. Willingness numbers are filled from config at build time: hook {config.HOOK_MIN_WORDS}–{config.HOOK_MAX_WORDS} words, expanded {config.EXPANDED_MIN_WORDS}–{config.EXPANDED_MAX_WORDS}, closing {config.CLOSING_MIN_WORDS}–{config.CLOSING_MAX_WORDS}, practise {config.practise_words("willingness")}.
 
 ### Willingness only
 
-Willingness also gets the v5 voice guide (`prompt/language_v5.md`, chosen by `PROMPT_VERSION = "{config.PROMPT_VERSION}"`) and 8 worked examples in the `EXAMPLES_V5` list in `prompts.py`. Love & Joy gets no voice guide and has its own examples in the `EXAMPLES_LOVE_JOY` list.
+Willingness also gets the v5 voice guide (`prompt/language_v5.md`, chosen by `PROMPT_VERSION = "{config.PROMPT_VERSION}"`) and 8 worked examples in the `EXAMPLES_V5` list in `prompts.py`. Love & Joy gets no voice guide, and its examples are inside its file.
 
 ### Output format sent with every call
 
@@ -105,7 +105,7 @@ Everything the model receives as system prompt for a Willingness card, in order:
 
 ## Full prompt — Love & Joy
 
-Everything the model receives as system prompt for a Love & Joy card, which is the Love & Joy file, then its own examples.
+Everything the model receives as system prompt for a Love & Joy card, which is the Love & Joy file alone.
 
 ```text
 {l}
@@ -116,7 +116,8 @@ Everything the model receives as system prompt for a Love & Joy card, which is t
 - Word ranges per field, with {config.WORD_LIMIT_SLACK} words of slack before a rewrite is requested.
 - No semicolons or quotation marks in hook, expanded, or closing. At most one exclamation mark, and only at the end of hook or practise (expanded may hold one for Willingness, none for Love & Joy). No question marks outside expanded, at most one inside it.
 - The word "sting" (and variants) is rejected.
-- Reassurance phrases are rejected for Willingness and Love & Joy ("not a verdict", "does not define you", and similar). The card must shift the seeing, not comfort the hurt.
+- Love & Joy is checked for word limits only. The punctuation, "sting" and reassurance checks below do not apply to it.
+- Reassurance phrases are rejected for Willingness ("not a verdict", "does not define you", and similar). The card must shift the seeing, not comfort the hurt.
 - For Willingness, loaded words the person never wrote (urgency, impatient, pushy, rushing, pace) are rejected.
 - Crisis cards (Willingness: teaching "none"; Love & Joy: "Your safety comes first" in expanded) skip the reassurance check and may use a semicolon.
 

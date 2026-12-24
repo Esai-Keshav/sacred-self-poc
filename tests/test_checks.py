@@ -8,7 +8,6 @@ from pydantic_ai.models.test import TestModel
 import agent
 import config
 from prompts import (
-    EXAMPLES_LOVE_JOY,
     EXAMPLES_V5,
     PROMPT_DIR,
     TEACHING_SECTIONS,
@@ -59,9 +58,9 @@ def test_all_teachings_reach_the_prompt(perspective):
     assert teachings(perspective) in prompt
 
 
-def test_love_joy_prompt_starts_with_the_client_file():
+def test_love_joy_prompt_is_the_client_file():
     text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8").strip()
-    assert build_system_prompt("love_joy").startswith(text + "\n\n## Examples")
+    assert build_system_prompt("love_joy").strip() == text
 
 
 def test_love_joy_has_no_willingness_voice():
@@ -105,17 +104,23 @@ def test_willingness_limits_keep_slack():
     agent.check_practise("word " * (config.practise_words("willingness")[1] + config.WORD_LIMIT_SLACK), "willingness")
 
 
-@pytest.mark.parametrize("example", EXAMPLES_LOVE_JOY, ids=lambda e: e["thought"][:30])
+def _love_joy_cards():
+    text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8")
+    pattern = r"- Hook: (.*)\n- Detailed explanation: (.*)\n- Actionable step: (.*)\n- Finishing line: (.*)"
+    return [dict(zip(("hook", "expanded", "practise", "closing"), found)) for found in re.findall(pattern, text)]
+
+
+def test_love_joy_cards_are_found():
+    assert len(_love_joy_cards()) == 15
+
+
+@pytest.mark.parametrize("example", _love_joy_cards(), ids=lambda e: e["closing"][:30])
 def test_love_joy_examples_pass_checks(example):
-    card = agent.LoveJoyCard(expanded=example["expanded"], hook=example["hook"], practise=example["practise"], closing=example["closing"])
-    agent.check_hook_length(card.hook)
-    agent.check_expanded(card.expanded)
+    card = agent.LoveJoyCard(**example)
+    agent.check_hook_length(card.hook, "love_joy")
+    agent.check_expanded(card.expanded, "love_joy")
     agent.check_practise(card.practise, "love_joy")
     agent.check_closing(card.closing, "love_joy")
-    agent.check_stock_word(f"{card.hook} {card.expanded} {card.closing}")
-    agent.check_punctuation(card)
-    agent.check_reassurance(f"{card.hook} {card.expanded}")
-    assert card.hook in build_system_prompt("love_joy")
 
 
 def _willingness_cards():

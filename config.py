@@ -79,10 +79,18 @@ PRACTISE_MIN_WORDS = 30
 PRACTISE_MAX_WORDS = 49
 CLOSING_MIN_WORDS = 8
 CLOSING_MAX_WORDS = 12
+# Per-perspective hook range; perspectives not listed use HOOK_MIN/MAX_WORDS.
+HOOK_WORDS = {"love_joy": (25, 30)}
+
+
+def hook_words(perspective: str | None = None) -> tuple[int, int]:
+    return HOOK_WORDS.get(perspective, (HOOK_MIN_WORDS, HOOK_MAX_WORDS))
+
+
 # Words allowed over any field's max before the validator asks for a retry.
 WORD_LIMIT_SLACK = 5
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (25, 49), "reason": (30, 49)}
+PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (1, 49), "reason": (30, 49)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:

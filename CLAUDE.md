@@ -34,7 +34,7 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ## Architecture
 
-`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`; Love & Joy uses `LoveJoyCard`, which has no `reflection` or `teaching`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; Love & Joy is `prompt/love_joy.md` plus its examples). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Examples are in `prompts.py`: Willingness and Love & Joy each have their own. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`; Love & Joy uses `LoveJoyCard`, which has no `reflection` or `teaching`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; Love & Joy is `prompt/love_joy.md` alone, checked for word limits only). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Willingness examples are in `prompts.py`; Love & Joy examples are inside its prompt file. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
 
 ## Prompt map
 
@@ -42,7 +42,7 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ```
 COMMON (Willingness and Reason, one cacheable prefix; no perspective-specific numbers)
-Love & Joy loads none of these: its prompt is prompt/love_joy.md and its examples
+Love & Joy loads none of these: its whole prompt is prompt/love_joy.md
   1. prompt/core.md            priority order, scope, grounding
   2. prompt/process.md         understanding steps (reflection)
   3. prompt/identity_voice.md  identity, voice, tone, banned words
@@ -55,8 +55,7 @@ PERSPECTIVE (one per call)
      {TEACHINGS} in willingness.md = teachings.md shared choosing rules
      + the Willingness section (reason.md has none)
 LOVE & JOY
-  prompt/love_joy.md           client's full text, used unchanged, no other file
-     then "Examples" = prompts.EXAMPLES_LOVE_JOY
+  prompt/love_joy.md           client's V4 text with its examples, no other file
 WILLINGNESS ONLY
   9. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
   10. "Examples" = prompts.EXAMPLES_V5
