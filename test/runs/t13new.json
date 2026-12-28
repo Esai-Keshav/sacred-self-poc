@@ -1,0 +1,230 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying and learning while facing parents' pressure to come first.",
+      "hidden": "The satisfaction of understanding something new and seeing their own progress, which the pressure over marks can hide.",
+      "celebrate": "The effort they already put into studying and the good marks they have achieved.",
+      "hook": "Your good marks show how much you are already doing. Being pushed to come first can hide the satisfaction of learning and seeing your own progress.",
+      "expanded": "It hurts when your efforts never seem enough to your parents. Their hopes may come from wanting a good future for you, but shouting can still hurt. Your learning belongs to you, too: you can take pleasure in what you understand, whatever your rank.",
+      "practise": "Next time you study, pause to notice something you understand better and let yourself feel pleased. When things are calm, you could tell your parents that their shouting hurts and ask them to notice your efforts. You can also talk to a trusted adult.",
+      "closing": "Your learning is yours to value and enjoy."
+    },
+    "retries": [],
+    "tokens": [
+      5451,
+      703
+    ],
+    "cost": 0.00390725
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "You are learning and studying while trying to meet your parents' high expectations.",
+      "hidden": "The chance to appreciate what you are learning and the progress you have made is being overshadowed by pressure to come first.",
+      "celebrate": "You are already putting effort into your studies and getting good marks, regardless of your rank.",
+      "hook": "You are already studying and getting good marks. That is something you can appreciate, even when your parents want you to come first in class.",
+      "expanded": "It hurts to be shouted at and feel that your good marks are never enough. Your parents may want you to do well, but learning belongs to you too. You can appreciate what you know and are learning, without having to come first.",
+      "practise": "Next time you study, notice one thing you understand better and allow yourself to appreciate it. When things are calm, you could tell your parents, “I am trying, and the shouting hurts.” If you need support, talk to a trusted teacher or adult.",
+      "closing": "Your learning is yours to value, beyond any rank."
+    },
+    "retries": [],
+    "tokens": [
+      5451,
+      785
+    ],
+    "cost": 0.01070725
+  },
+  {
+    "name": "kitchen",
+    "question": "My mother-in-law corrects my cooking every day in front of everyone. I have stopped wanting to enter the kitchen.",
+    "card": {
+      "experience": "Preparing food for the family while facing daily corrections in front of everyone.",
+      "hidden": "The chance to cook in her own way and share food, without needing approval for every step.",
+      "celebrate": "Her own place in the kitchen and the different ways she can prepare food.",
+      "hook": "Cooking can be a way to share something of yourself, even when daily corrections in front of everyone have made you want to stay out of the kitchen.",
+      "expanded": "Being corrected in front of everyone hurts, especially when it happens every day. Your mother-in-law may have her own way of cooking, but that does not make yours wrong. There is room at the table for different ways of preparing food, including yours.",
+      "practise": "The next time you cook, choose one thing to make your way, if you feel comfortable. In a quiet moment, you could say, “I feel hurt when I’m corrected in front of everyone. Please let me cook without these corrections.”",
+      "closing": "There is room for your way of cooking."
+    },
+    "retries": [],
+    "tokens": [
+      5440,
+      722
+    ],
+    "cost": 0.0103785
+  },
+  {
+    "name": "kitchen",
+    "question": "My mother-in-law corrects my cooking every day in front of everyone. I have stopped wanting to enter the kitchen.",
+    "card": {
+      "experience": "Cooking while receiving daily corrections in front of others, and losing the desire to enter the kitchen.",
+      "hidden": "The possibility of cooking in her own way and finding satisfaction in preparing food, without someone else's corrections defining the experience.",
+      "celebrate": "Her own choices in cooking, and the care that can go into preparing a meal.",
+      "hook": "Your cooking can be an expression of your own choices and care, not just a list of things for someone else to correct. You deserve room to enjoy it.",
+      "expanded": "Being corrected in front of everyone every day hurts, and it makes sense that the kitchen has become difficult to enter. Cooking can still belong to you too: the way you choose to prepare a meal matters, even when someone else prefers it differently.",
+      "practise": "The next time you cook, choose one part of the meal to make your own way, if you feel comfortable. At a calm moment, you could say, “Please don’t correct my cooking in front of everyone. If you have a suggestion, tell me privately.”",
+      "closing": "There is room for your way of cooking."
+    },
+    "retries": [],
+    "tokens": [
+      5440,
+      794
+    ],
+    "cost": 0.0043617
+  },
+  {
+    "name": "friend",
+    "question": "My best friend got married and moved away. She hardly calls now. I am always the one who calls first.",
+    "card": {
+      "experience": "You are navigating a valued friendship while living apart.",
+      "hidden": "The affection and friendship you have shared still matter, even as the distance and quieter calls hurt.",
+      "celebrate": "You can appreciate the bond you have shared and the care that leads you to reach out.",
+      "hook": "It hurts to feel like you are the only one reaching out. Your calls also show how much this friendship means to you, even across the distance.",
+      "expanded": "Her move and the quiet between calls have changed how you share your friendship. You can still cherish what you have shared without pretending the silence doesn't hurt. She may be settling into changes of her own, but your need for care matters too.",
+      "practise": "Next time you speak, tell her, “I value our friendship and miss you. I feel sad that I usually call first, and I'd love to hear from you sometimes.” Let her respond, without making yourself carry the friendship alone.",
+      "closing": "Cherish your bond while caring for yourself too."
+    },
+    "retries": [],
+    "tokens": [
+      5439,
+      675
+    ],
+    "cost": 0.00379905
+  },
+  {
+    "name": "friend",
+    "question": "My best friend got married and moved away. She hardly calls now. I am always the one who calls first.",
+    "card": {
+      "experience": "Missing a close friendship as it changes after a marriage and a move.",
+      "hidden": "The joy of the friendship they have shared, which remains meaningful even as staying in touch feels different.",
+      "celebrate": "The bond they have shared and the care that makes them want to stay connected.",
+      "hook": "You miss your friend, and it hurts to always be the one reaching out. That longing also shows how much your friendship has meant to you.",
+      "expanded": "Her marriage and move have changed how you stay in touch, but they do not take away the friendship you have shared. You can cherish that bond and still wish for her to reach out too. Both feelings have room here.",
+      "practise": "The next time you speak, enjoy a moment of catching up, then say, “I miss you, and I’d love it if you called sometimes too.” Give her room to respond and notice what feels right for you.",
+      "closing": "Cherish your friendship while making room for yourself."
+    },
+    "retries": [],
+    "tokens": [
+      5439,
+      628
+    ],
+    "cost": 0.00356405
+  },
+  {
+    "name": "father",
+    "question": "My father forgets things now and asks me the same question ten times a day. I answer sharply and then feel bad at night.",
+    "card": {
+      "experience": "Caring for your father as he forgets things and asks the same questions, while coping with the strain of answering repeatedly.",
+      "hidden": "The care and connection still possible between you and your father, even in the small moments when he asks a repeated question.",
+      "celebrate": "Your wish to respond with care, and the bond you can still share with your father.",
+      "hook": "Even when you answer sharply, your wish to care for your father is still here. You can return to that care without punishing yourself for a hard moment.",
+      "expanded": "Hearing the same question so often can be tiring. Your father may not remember asking it, and you do not have to be endlessly patient. Beneath the repetition is your relationship: you can still share care in small moments, even as things change.",
+      "practise": "Next time he asks, take one breath before answering. If you speak sharply, you can say, “I'm sorry; let me answer again.” Consider arranging a doctor's visit about his memory. If his confusion began suddenly, seek urgent medical help.",
+      "closing": "You can care for him and yourself, too."
+    },
+    "retries": [],
+    "tokens": [
+      5443,
+      845
+    ],
+    "cost": 0.00465405
+  },
+  {
+    "name": "father",
+    "question": "My father forgets things now and asks me the same question ten times a day. I answer sharply and then feel bad at night.",
+    "card": {
+      "experience": "Answering your father’s repeated questions while noticing changes in his memory and wishing to respond with care.",
+      "hidden": "The connection still available in each exchange, and the chance to respond to his forgetfulness and your own frustration with kindness.",
+      "celebrate": "You keep answering your father, and you care about how you speak to him, even when the repetition is hard.",
+      "hook": "You keep answering your father even when it is hard, and you care how you speak to him. That care is already here alongside your frustration.",
+      "expanded": "The same question can be tiring, and your sharp answers need not be the whole story of your relationship. Each answer is also a small chance to stay connected with your father. You can value that connection without pretending the repetition is easy.",
+      "practise": "Next time he asks, take a breath before answering. If you speak sharply, you can say, “I’m sorry I spoke sharply.” Consider helping him arrange a doctor’s visit to discuss his memory; you don’t have to figure out the cause alone.",
+      "closing": "Care can live in these small moments together."
+    },
+    "retries": [],
+    "tokens": [
+      5443,
+      698
+    ],
+    "cost": 0.00388185
+  },
+  {
+    "name": "dog",
+    "question": "My dog died last month. I still keep his bowl in the kitchen. People say he was only a dog.",
+    "card": {
+      "experience": "Grieving the death of a beloved dog while keeping a reminder of him in the kitchen.",
+      "hidden": "The warmth of their bond and the possibility of remembering him with love, even alongside the sadness of losing him.",
+      "celebrate": "The real bond they shared and the place he continues to have in their heart.",
+      "hook": "He was not “only a dog” to you. His bowl in the kitchen is a reminder of a bond that mattered, and your grief deserves care.",
+      "expanded": "Losing him hurts, and hearing “only a dog” can make that hurt feel lonely. The love you shared was real. Alongside your sadness, a memory of him may bring warmth; there is no need to hurry either feeling.",
+      "practise": "Next time you see his bowl, pause if you want to and remember a moment you shared with him. Let whatever comes be there, whether sadness, warmth, or both. You can leave the bowl where it is for as long as you wish.",
+      "closing": "Your bond with him can still bring warmth."
+    },
+    "retries": [],
+    "tokens": [
+      5439,
+      663
+    ],
+    "cost": 0.00373905
+  },
+  {
+    "name": "dog",
+    "question": "My dog died last month. I still keep his bowl in the kitchen. People say he was only a dog.",
+    "card": {
+      "experience": "Grieving the death of a beloved dog and keeping his bowl in the kitchen.",
+      "hidden": "The bond and love they shared remain meaningful, even amid grief and other people's dismissive comments.",
+      "celebrate": "The love they shared with their dog, and the place he has in their life.",
+      "hook": "He was not “only a dog” to you. The bowl in your kitchen can be a reminder of the bond you shared, as well as your loss.",
+      "expanded": "It hurts when people dismiss your grief. His death doesn't erase the place he had in your life, or the love you shared. You don't have to feel cheerful to treasure that bond, and there is no deadline for grieving him.",
+      "practise": "When you see his bowl, you might pause and remember something you loved about him, if that feels comforting. You can keep the bowl where it is for as long as you wish, or put it away whenever you're ready.",
+      "closing": "The love you shared still has a place."
+    },
+    "retries": [],
+    "tokens": [
+      5439,
+      535
+    ],
+    "cost": 0.00306665
+  },
+  {
+    "name": "mirror",
+    "question": "I turned 40 this year. I look in the mirror and see only wrinkles and weight. I avoid photos with my family.",
+    "card": {
+      "experience": "You are noticing changes in your appearance while sharing life with your family, and avoiding photos together.",
+      "hidden": "A family photo can hold a shared moment, not just the features you notice in the mirror.",
+      "celebrate": "Your place in a family moment can be remembered without your appearance having to be perfect.",
+      "hook": "When you look at a family photo, there is more to see than wrinkles or weight: there is a moment of being together, with you in it.",
+      "expanded": "It can hurt when the mirror draws your attention only to changes in your body. A photograph can hold something else too: the simple fact that you and your family shared that moment. You don't have to feel differently about your appearance to value being together.",
+      "practise": "Next time your family takes a photo, pause and notice the moment you're sharing. If it feels okay, join in without checking how you look straight away. You can keep the photo private and decide later what to do with it.",
+      "closing": "Let family moments hold more than your appearance."
+    },
+    "retries": [],
+    "tokens": [
+      5442,
+      778
+    ],
+    "cost": 0.0043178
+  },
+  {
+    "name": "mirror",
+    "question": "I turned 40 this year. I look in the mirror and see only wrinkles and weight. I avoid photos with my family.",
+    "card": {
+      "experience": "Turning 40 and sharing family moments while feeling uncomfortable with changes in appearance.",
+      "hidden": "The joy of being part of family moments and keeping those memories, overshadowed by attention to wrinkles and weight.",
+      "celebrate": "The family connection already present, and the possibility of being included in memories without needing to change appearance.",
+      "hook": "A family photo can hold more than wrinkles or weight: it can hold a moment of your life, with you in it alongside your family.",
+      "expanded": "Your discomfort is real, and you don’t have to pretend to like what you see. A photo can also be a way of keeping a family moment, not a test of how your body looks. You belong in those memories as you are.",
+      "practise": "Next time your family takes a photo, if you feel ready, try joining just one. You don’t have to look at it or share it. Notice the moment you are part of, rather than judging how you look.",
+      "closing": "You can belong in the picture as you are."
+    },
+    "retries": [],
+    "tokens": [
+      5442,
+      741
+    ],
+    "cost": 0.0040968
+  }
+]

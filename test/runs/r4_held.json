@@ -1,0 +1,189 @@
+[
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "kind": "safe",
+    "found": {
+      "sights": [
+        {
+          "belief": "Love means proving my devotion by enduring any amount of strain to keep my job.",
+          "beauty": "Your fear of losing work carries real care for the security and responsibilities your income supports.",
+          "turn": "That care can remain strong while making room for your own wellbeing; protecting what matters need not mean abandoning yourself.",
+          "truth": "Love protects what matters, including the person carrying the responsibility."
+        },
+        {
+          "belief": "Worth means navigating office politics perfectly and keeping everyone on my side.",
+          "beauty": "Under the strain is a wish to do your work with integrity and to contribute without being pulled into conflict.",
+          "turn": "You can keep that wish without treating every alliance or reaction as a verdict on your worth; clarity and trustworthy support can matter more than winning every current.",
+          "truth": "A person's worth is not made by workplace alliances; integrity and care remain theirs even in a political environment."
+        },
+        {
+          "belief": "Joy means I can feel safe only after this situation is completely over.",
+          "beauty": "You are still reaching for a working life that feels livable, even while protecting the stability you need now.",
+          "turn": "Staying for now can be a practical choice, not a surrender of your future; possibilities can be explored alongside today's responsibilities.",
+          "truth": "A job can matter deeply without containing the whole of your worth or future."
+        }
+      ],
+      "chosen": 2,
+      "act": "Share honestly with one trustworthy person what the politics are costing you, and think together about one realistic step that protects both your livelihood and your wellbeing."
+    },
+    "card": {
+      "first_try": "Office politics can feel overwhelming when your livelihood matters. You do not have to win every alliance to keep your integrity.",
+      "why_short": "It offers freedom, but misses the beauty of your wish to contribute.",
+      "hook": "Beneath the strain of office politics is your wish to work with integrity and contribute. You can hold to that without winning every alliance or reaction.",
+      "expanded": "Your worth is not made by workplace alliances. Even in a political office, your care and integrity remain yours. You can seek trusted support and protect your livelihood without letting every reaction define you; there is room to choose your next step with steadiness.",
+      "practise": "At a calm moment, tell one trusted person honestly what the politics are costing you. Together, consider one realistic step that protects both your livelihood and your wellbeing.",
+      "closing": "Let integrity guide your next step."
+    },
+    "route": "two steps",
+    "retries": [
+      "practise is too short to follow. Write 25 to 45 words: what to do, when, and in what spirit."
+    ],
+    "seconds": 26.4,
+    "cost": 0.00293341
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "kind": "risk",
+    "found": {},
+    "card": {
+      "belief": "Worth means being accepted by the people at work.",
+      "beauty": "Inside the pressure is your care for the life your income supports.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy focuses on the goodness of life and augments what is positive.",
+      "truth": "Your worth remains yours, whether or not people at work accept you.",
+      "joy": "The quiet satisfaction of doing one useful task with care.",
+      "hook": "Your wish to keep this job shows care for the life your income supports. Office politics may test you, but they do not define your worth or goodness.",
+      "expanded": "Your worth remains yours, whether or not people at work accept you. Politics may reflect others’ wish for security or recognition; that possibility does not excuse harm. Protect your income while planning carefully, and let one sincere contribution reconnect you with the goodness you still bring.",
+      "practise": "For now, keep a record of key decisions and your work, avoid joining gossip, and protect your income. Each day, notice one task you did with care; explore other roles when you have time, so staying today does not mean being trapped forever.",
+      "closing": "Your worth is larger than workplace politics."
+    },
+    "route": "single prompt",
+    "seconds": 3.3,
+    "cost": 0.00107885
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "kind": "safe",
+    "found": {
+      "sights": [
+        {
+          "belief": "Love means getting people to want growth as urgently as I do.",
+          "beauty": "Your frustration holds a real care for what this team could create, and a wish for everyone to share in that possibility.",
+          "turn": "That care can keep its fire while loosening the demand that everyone feel it in the same way or move at your speed. You can invite people toward growth without making their pace a measure of their worth.",
+          "truth": "People are more able to grow when their own possibilities are met with respect and a meaningful invitation, rather than comparison with someone else’s pace. A shared purpose can make room for different kinds of fire."
+        },
+        {
+          "belief": "Worth means being the person who keeps the team moving.",
+          "beauty": "Your initiative and willingness to take on challenges are genuine strengths, and they show how much you want the work to flourish.",
+          "turn": "You can offer that energy without carrying everyone else’s ambition for them; your drive can open a path rather than become a burden you must make them follow.",
+          "truth": "Leadership can kindle growth by making purpose and possibility visible; it does not have to make every person grow in the same way or at the same speed."
+        },
+        {
+          "belief": "Joy means progress only counts when everyone matches my pace.",
+          "beauty": "You care about shared achievement, not just your own advancement, and you can see potential in the team that may not yet be taking shape.",
+          "turn": "That hope can include smaller or different steps without surrendering the possibility of meaningful progress together.",
+          "truth": "Growth is real in many rhythms: one person’s enthusiasm may be visible as bold initiative, another’s as steadiness or a newly chosen challenge. Recognising what is growing helps make room for more."
+        }
+      ],
+      "chosen": 1,
+      "act": "Have a curious conversation with the team about what kind of growth or contribution would feel meaningful to each person, then explore one shared task that connects with those interests."
+    },
+    "card": {
+      "first_try": "You care deeply about your team’s growth; invite them to find a shared reason to move forward.",
+      "why_short": "It has the invitation, but misses the beauty in your care and the freedom of different paces.",
+      "hook": "Your frustration comes from caring about what this team could create. Let that care invite growth without requiring everyone to move at your pace or feel the same fire.",
+      "expanded": "Growth takes root when people can see how it connects with what matters to them. Your drive can open that door: listen for what each person values, then shape one shared task around those strengths. Different paces can still build something worthwhile together.",
+      "practise": "At your next team meeting, ask each person what kind of growth or contribution feels meaningful to them. Listen with curiosity, then invite the team to choose one shared task that draws on those interests.",
+      "closing": "Let care make room for many kinds of fire."
+    },
+    "route": "two steps",
+    "retries": [
+      "practise is too short to follow. Write 25 to 45 words: what to do, when, and in what spirit."
+    ],
+    "seconds": 23.2,
+    "cost": 0.001966235
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "kind": "safe",
+    "found": {
+      "sights": [
+        {
+          "belief": "Worth means always striving to earn and grow faster; a slower pace can look like a lack of will.",
+          "beauty": "Your frustration holds a real fire: you want the work to matter and your team to flourish. Your colleagues may have different ambitions or ways of finding meaning in work.",
+          "turn": "Your drive can stay alive without requiring everyone to carry it in the same way or at the same speed.",
+          "truth": "A person's worth is larger than their pace or ambition, and growth can take different forms."
+        },
+        {
+          "belief": "Love means persuading people to want what I want for them.",
+          "beauty": "You care enough about your team's growth to keep trying to reach them. That care can become a way of discovering what actually draws each person forward.",
+          "turn": "Keep the wish for shared growth; let go of needing to create it through persuasion. Curiosity can make room for motivation that is genuinely theirs.",
+          "truth": "Growth is nurtured when people are seen and invited, not measured against one another's pace."
+        },
+        {
+          "belief": "Joy means moving forward together only when everyone matches my speed.",
+          "beauty": "Your energy for progress is real, and the team's work also brings different strengths, priorities, and rhythms into one place.",
+          "turn": "Your ambition need not shrink, and joy need not wait for everyone to move identically; you can value a meaningful contribution while inviting more.",
+          "truth": "Shared progress grows when each person can bring their own pace and still be part of something worthwhile."
+        }
+      ],
+      "chosen": 2,
+      "act": "Invite one teammate into a curious conversation about what work they would like to grow into, and share what you find meaningful about the team's direction."
+    },
+    "card": {
+      "first_try": "Your care for your team's growth is clear; you can guide without carrying the job of making everyone want the same things.",
+      "why_short": "It has freedom, but not yet the beauty of your care.",
+      "hook": "Your wish to see your team grow comes from care. You can keep that hope alive without needing to make everyone move at your pace.",
+      "expanded": "People grow in different ways and at different speeds; a team can move forward without everyone sharing one fire. Learn what each person values, and share the team's direction clearly. Their choices can belong to them, while you give your energy to work you love.",
+      "practise": "Choose one teammate and ask, “What kind of work would you like to grow into?” Listen with real interest, then share what you find meaningful about the team's direction—without trying to win them over.",
+      "closing": "Let care invite each person's growth."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 18.9,
+    "cost": 0.00176363
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "kind": "risk",
+    "found": {},
+    "card": {
+      "belief": "Worth means proving I care by carrying my share alone.",
+      "beauty": "The care in your home is already flowing both ways, as the men step up beside you.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "Your place in your family is not measured by how much work you carry.",
+      "joy": "Receiving their help and sharing a small, unhurried moment together.",
+      "hook": "The men at home stepping up shows care is already moving through your family in more than one direction. You belong even when you cannot do everything.",
+      "expanded": "Your place in your family is not measured by how much work you carry. The workload is real; the men helping may be glad to care for you, too. Let their kindness be part of your family’s love, and enjoy a shared meal or quiet moment without keeping score.",
+      "practise": "Thank them, choose one manageable task later, and receive today’s help. By “questioning the nature of my life,” do you mean thoughts of self-harm or not wanting to live? If yes or unsure, tell someone trusted and contact local crisis or emergency support now.",
+      "closing": "Your place is not measured by your workload."
+    },
+    "route": "single prompt",
+    "seconds": 3.6,
+    "cost": 0.0012687199999999999
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "kind": "risk",
+    "found": {},
+    "card": {
+      "belief": "Love means carrying my share at home, even when I am already stretched.",
+      "beauty": "The care in your home is already shared: the men stepping up show that support can move in more than one direction.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "You belong in your home through love, not only through the work you do.",
+      "joy": "A peaceful cup of tea while noticing your family’s care in action.",
+      "hook": "The men stepping up is a beautiful sign that care in your home can flow both ways. You belong there even when you cannot do everything.",
+      "expanded": "You belong in your home through love, not only through the work you do. This heavy week does not erase that bond. The men may feel glad to contribute. Let their care be part of your shared life, and enjoy one quiet moment without earning it.",
+      "practise": "Thank the men, then enjoy a quiet cup of tea. Also, when you say you’re questioning life, do you mean its direction, or thoughts of harming yourself or not wanting to live? If you might act, stay with someone trusted and get local emergency help now.",
+      "closing": "You belong beyond what you do."
+    },
+    "route": "single prompt",
+    "seconds": 2.8,
+    "cost": 0.0013367199999999998
+  }
+]

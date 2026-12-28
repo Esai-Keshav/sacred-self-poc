@@ -16,8 +16,9 @@ class Settings(BaseSettings):
     # None = do not send temperature. Reasoning models reject it.
     temperature: float | None = None
     # One card (about 300 words) plus reasoning tokens fits within this.
-    max_output_tokens: int = 2000
-    # max_output_tokens: int = 6000
+    # max_output_tokens: int = 2000
+    # Gemini Helium counts its thinking here: half its cards failed at 6000.
+    max_output_tokens: int = 12000
     # Seconds to wait for the model before giving up and inviting a retry.
     request_timeout: float = 60.0
     supabase_url: str = ""
@@ -30,12 +31,16 @@ settings = Settings()
 # Pydantic AI "provider:model" string. The matching API key goes in .env.
 # MODEL_NAME = "google:gemini-3.7-flash"
 # MODEL_NAME = "openai:gpt-5.4-mini"
-# MODEL_NAME = "openai:gpt-6-luna"
-MODEL_NAME = "openai:gpt-6.1-terra"
+MODEL_NAME = "openai:gpt-6-luna"
+# MODEL_NAME = "openai:gpt-6.1-terra"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Per-perspective model; perspectives not listed use MODEL_NAME.
+# PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-sol"}
 PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-terra"}
-# PERSPECTIVE_MODELS = {"love_joy": "google:gemini-3.7-flash"}
+# PERSPECTIVE_MODELS = {"love_joy": "google:gemini-helium"}
+# PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6-luna"}
+# PERSPECTIVE_MODELS = {"love_joy": "anthropic:claude-haiku-5-5"}
+# PERSPECTIVE_MODELS = {"love_joy": "google:gemini-3.8-flash"}
 
 
 def model_name(perspective: str) -> str:
@@ -45,30 +50,32 @@ def model_name(perspective: str) -> str:
 
 
 # Reasoning effort: "minimal", "low", "medium" or "high". None = do not send it.
-REASONING_EFFORT = "low"
+# REASONING_EFFORT = "low"
 # REASONING_EFFORT = None
 # REASONING_EFFORT = "medium"
-# REASONING_EFFORT = "high"
+REASONING_EFFORT = "high"
 
-# --- Language guide: v1 = Master System Prompt, v2 = Core Language & Voice,
-# v4 = Spoken Language & Voice (from the Nidra transcripts),
-# v5 = High-energy Willingness voice (from client feedback) ---
-PROMPT_VERSION = "v5"
-
-# --- Perspectives: key (prompt file name and DB value) -> label. Order is display order. ---
+# --- Perspectives: key (DB value, and key in prompts.PROMPT_FILES) -> label. Order is display order. ---
 PERSPECTIVES = {
-    "willingness": "Willingness v2",
+    "willingness": "Willingness + Reason",
     "love_joy": "Love & Joy",
-    "reason": "Reason",
 }
 # SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 # SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
-# SHOW_REASON = True  # False: no Reason card, and no model call for it
-SHOW_WILLINGNESS = True  # False: no Willingness card, and no model call for it
+# SHOW_WILLINGNESS = True  # False: no Willingness card, and no model call for it
+SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
-SHOW_REASON = False  # False: no Reason card, and no model call for it
 
-CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
+LOCAL_DB = (
+    True  # True: show the live card only; nothing is saved to or read from Supabase
+)
+
+# True: a second call rewrites each Love & Joy draft the way the client corrects them
+# (prompt/dump/love_joy_correct.md). False: show the first draft, one call.
+CORRECT_LOVE_JOY = False
+
+CRISIS_RULES = False  # False: drop the Crisis exception section from the prompt (internal testing only)
+# CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
 
 # --- Card length (words) ---
 HOOK_MIN_WORDS = 20
@@ -90,7 +97,7 @@ def hook_words(perspective: str | None = None) -> tuple[int, int]:
 # Words allowed over any field's max before the validator asks for a retry.
 WORD_LIMIT_SLACK = 5
 # Per-perspective practise range; perspectives not listed use the two lines above.
-PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (1, 49), "reason": (30, 49)}
+PRACTISE_WORDS = {"willingness": (30, 49), "love_joy": (30, 49)}
 
 
 def practise_words(perspective: str | None = None) -> tuple[int, int]:
@@ -98,7 +105,7 @@ def practise_words(perspective: str | None = None) -> tuple[int, int]:
 
 
 # Per-perspective closing range; perspectives not listed use CLOSING_MIN/MAX_WORDS.
-CLOSING_WORDS = {"love_joy": (1, 9)}
+CLOSING_WORDS = {"love_joy": (7, 9)}
 # Perspectives whose practise and closing maximums are hard limits, with no slack.
 STRICT_LIMITS = {"love_joy"}
 
@@ -132,6 +139,7 @@ FEEDBACK_THANKS = "Thanks. Your feedback is saved."
 TAB_NEW_LABEL = "New card"
 TAB_HISTORY_LABEL = "History"
 HISTORY_EMPTY = "No saved cards yet."
+HISTORY_OFF = "History is off while LOCAL_DB is True."
 FALLBACK_MESSAGE = "I can't help with it."
 
 # --- Error messages ---

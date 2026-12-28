@@ -5,7 +5,7 @@ from datetime import datetime
 from functools import lru_cache
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 from pydantic_ai import Agent, ModelRetry, RunContext, capture_run_messages
 from pydantic_ai.messages import (
     ModelRequest,
@@ -16,7 +16,7 @@ from pydantic_ai.messages import (
 
 import config
 import db
-from prompts import build_system_prompt, today_line
+from prompts import PROMPT_DIR, build_system_prompt, today_line
 
 logger = logging.getLogger(__name__)
 
@@ -24,63 +24,99 @@ logger = logging.getLogger(__name__)
 class Card(BaseModel):
     # Filled in this order: the model thinks first, writes the body, then the hook that teases it.
     reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 220 words, plain notes, filled BEFORE any other field. Follow 'How to understand the person', then 'Thinking for this lens'."
+        description="The plan for the card. Always write it in full, because the card is built from it. Six short labelled lines, at most 220 words, as in 'Think first': Reality, Beneath (a number or none), Teaching (a number or NEW), Shift (From ... to ...), Willingness, Action. The person does not see it."
     )
     teaching: str = Field(
-        description='Never shown. The chosen teaching as part and number with its name, e.g. "D-4 Hold plans gently". If none fits, "D-NEW: <one sentence>" inside the chosen part. "none" on a crisis card.'
+        description='Never shown. The number and name of the chosen teaching, e.g. "4 Hold plans gently". If none fits, "NEW: <one sentence>". "none" on a crisis card.'
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. Follow the expanded rules in Card fields and in your perspective."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. As 'expanded' in Write the card: the shift shown in their own story, then their willing part."
     )
     hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. Follow the hook rules in Card fields and in your perspective."
+        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words. As 'hook' in Write the card."
     )
     practise: str = Field(
-        description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. Follow the Practise rules of your perspective. It does not hold the closing line."
+        description=f"{config.PRACTISE_MIN_WORDS}-{config.PRACTISE_MAX_WORDS} words, ONE actionable step, the only place that names the task. As 'practise' in Write the card. It does not hold the closing line."
     )
     closing: str = Field(
-        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. Follow the closing rules in Card fields and in your perspective."
+        description=f"{config.CLOSING_MIN_WORDS}-{config.CLOSING_MAX_WORDS} words. As 'closing' in Write the card."
     )
+
+
+# class LoveJoyCard(BaseModel):
+#     """The Love & Joy card helps the person discover a more expansive way of experiencing the same situation. It recognises overlooked goodness, dissolves separation, reveals the possibilities of unconditional love and discovers what can genuinely be appreciated, nurtured or celebrated, even before the problem is resolved."""
+
+
+#     # Filled in this order: the hook makes the discovery, then expanded builds on it.
+#     hook: str = Field(
+#         description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. The Hook: turn the trouble around and show the love already present in it. Start with one short sentence in everyday words, as you would say it to a friend, such as 'Your child is longing for you.' Choose its direction: when someone is calling, demanding, complaining or reacting towards the person, say what that someone longs for from them, so the person discovers they are wanted, needed or loved. Do not tell the person that they care; they already know. When nobody is reaching for them, or in grief, find the love in what they have given, kept, returned to or shared. The test: say something true about their situation that they have not noticed. If they already know it, or it only answers their hurt, it is not the hook. Use only what they wrote, and say 'perhaps' for anything else. Then one or two sentences that make that love beautiful, using a detail from their own facts. Do not describe it from outside with phrases like 'reveals', 'speaks of', 'shows how much' or 'connection'. No limits, needs, advice, sympathy or summary of the problem. In grief, name the love in the bond, never beauty in the loss. In abuse or danger, say plainly that they deserve safety and it is not their fault."
+#     )
+#     expanded: str = Field(
+#         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: stay with the love the hook revealed and let the person feel it. Show it alive in this situation through one concrete picture from their own facts, then what there is to cherish or enjoy in it now, while nothing is solved. Every sentence deepens that love. Do not return to the hurt, explain feelings, reassure, advise, or balance it with the person's own needs. Never state another person's motive as fact, but say 'may' or 'perhaps' only once. In grief, stay tenderly with the bond and never force joy. Do not repeat the hook. In abuse or danger, give safety guidance instead, and end with 'Your safety comes first.'"
+#     )
+#     practise: str = Field(
+#         description=f"Under {config.practise_words('love_joy')[1] + 1} words. The Actionable Step: a way of living the discovered love at a natural moment, not a way of managing the difficulty."
+#     )
+#     closing: str = Field(
+#         description=f"Under {config.closing_words('love_joy')[1] + 1} words. The Finishing Line: one memorable sentence, a truth about love that grows from the discovery."
+#     )
+# Needs: from pydantic import BaseModel, Field, field_validator
+THINK_FIRST = "Always write this in full, because the card is built from it. As '{}' in section 4. In danger, as section 6 defines it, write only 'Safety first'."
+
 
 class LoveJoyCard(BaseModel):
-    """The Love & Joy card helps the person discover a more expansive way of experiencing the same situation. It recognises overlooked goodness, dissolves separation, reveals the possibilities of unconditional love and discovers what can genuinely be appreciated, nurtured or celebrated, even before the problem is resolved."""
+    """The Love & Joy card helps the person discover the joy that their trouble has overshadowed within the experience itself."""
 
-    expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. The Detailed Explanation: recontextualise the problem through Love & Joy. A crisis card ends with 'Your safety comes first.'"
-    )
+    # The writing rules live in sections 4 to 6 of the prompt. Here: field order, word limits and safety only.
+    # Written first; the card is built from them. exclude=True keeps them out of model_dump() and model_dump_json().
+    experience: str = Field(exclude=True, description=THINK_FIRST.format("experience"))
+    hidden: str = Field(exclude=True, description=THINK_FIRST.format("hidden"))
+    celebrate: str = Field(exclude=True, description=THINK_FIRST.format("celebrate"))
+
+    # The card the person sees.
     hook: str = Field(
-        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. The Hook: reveal an overlooked dimension and create an immediate perspective shift."
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'celebrate'."
+    )
+    expanded: str = Field(
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'hidden'. In danger, end with 'Your safety comes first.'"
     )
     practise: str = Field(
-        description=f"Under {config.practise_words('love_joy')[1] + 1} words. The Actionable Step: help the person experience or embody the wisdom offered."
+        description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. Do not ask the person a question unless their safety is unclear."
     )
     closing: str = Field(
-        description=f"Under {config.closing_words('love_joy')[1] + 1} words. The Finishing Line: one powerful, memorable sentence capturing the essence of the realisation."
-    )
-
-class ReasonCard(Card):
-    """Same fields and order as Card, with Reason thinking and lengths."""
-
-    teaching: str = ""  # Reason uses distinctions, not the teaching list.
-
-    reflection: str = Field(
-        description="Internal thinking, never shown to the person. At most 250 words, plain notes, filled BEFORE any other field. Follow 'How to think' in the Reason section, in order, one short note per quality check: facts versus interpretation, assumptions and bias (the ONE distinction), complexity, causation (the loop and the long view), discernment (what is in their control), intelligent action. Then split the idea: two short lines, the one thing the hook will say (the real variable) and a different thing expanded will say (why it happens, the loop, the long view); if line 2 could be used as the hook, change it. Then three draft finishing lines and the chosen one, and the swap test. Then note yes or no for each question in the Reason final standard, and fix any no before writing the card."
-    )
-    expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words (aim for about 40), 2 short paragraphs. Separate the behaviour from the interpretation, name the bias in their own word, show how their current response may keep the problem going, hold the other person's view as one possibility, add one long-view clause, and end with the sharpened choice they must examine. Commit to one reading: never add a counter-hypothesis that cancels it. No task or timing, except on a crisis card."
-    )
-    hook: str = Field(
-        description=f"{config.HOOK_MIN_WORDS}-{config.HOOK_MAX_WORDS} words, ONE continuous shift: recognise a strength they showed, reframe the surface problem into the real variable (tentative but precise), inspire movement. Use only what they wrote: no invented emotions, motives or causes, no belittling, no generic motivation. No task, no question mark."
+        description=f"{config.closing_words('love_joy')[0]}-{config.closing_words('love_joy')[1]} words, one sentence."
     )
 
 
 CARDS = (Card, LoveJoyCard)
 
 
+class CorrectedCard(BaseModel):
+    """The second Love & Joy call. The fields are explained in section 3 of love_joy_correct.md."""
+
+    missed: str
+    meaning: str
+    hook: str = Field(
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words."
+    )
+    expanded: str = Field(
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words."
+    )
+    practise: str = Field(
+        description=f"25 to {config.practise_words('love_joy')[1] - 4} words, full sentences."
+    )
+    closing: str = Field(
+        description=f"Under {config.closing_words('love_joy')[1] + 1} words, one sentence."
+    )
+
+
 def is_crisis(card) -> bool:
-    """Love & Joy has no teaching field, so its crisis card is known by the required last line."""
+    """Love & Joy has no teaching field, so its crisis card is known by the safety line, in any field."""
     if isinstance(card, LoveJoyCard):
-        return "Your safety comes first" in card.expanded
+        return any(
+            "your safety comes first" in text.lower()
+            for text in card.model_dump().values()
+        )
     return card.teaching == "none"
 
 
@@ -122,7 +158,7 @@ def check_practise(practise: str, perspective: str | None = None) -> None:
     n = word_count(practise)
     if not low <= n <= high + config.word_slack(perspective):
         raise ModelRetry(
-            f"practise has {n} words. Write it in {low}-{high} words, following the Practise rules of your perspective."
+            f"practise has {n} words. Write it in {low}-{high} words."
         )
 
 
@@ -144,7 +180,9 @@ def check_closing(closing: str, perspective: str | None = None) -> None:
 
 def check_stock_word(text: str) -> None:
     if re.search(r"\bsting(s|ing)?\b", text, re.IGNORECASE):
-        raise ModelRetry("Do not use the word 'sting'. Name this person's hurt in plain words.")
+        raise ModelRetry(
+            "Do not use the word 'sting'. Name this person's hurt in plain words."
+        )
 
 
 # Lines that resonate with the difficulty or reassure against it, instead of shifting perspective.
@@ -168,14 +206,48 @@ def check_reassurance(text: str) -> None:
 
 
 # Words that describe a state the person must have written themselves.
-UNWRITTEN = re.compile(r"\burgen\w*|\bimpatien\w*|\bpushy\b|\brush(ing|ed)?\b|\bpace\b", re.IGNORECASE)
+UNWRITTEN = re.compile(
+    r"\burgen\w*|\bimpatien\w*|\bpushy\b|\brush(ing|ed)?\b|\bpace\b", re.IGNORECASE
+)
 
 
 def check_unwritten(text: str, message: str) -> None:
     """Flag a loaded word in the card that the person never used."""
     for match in UNWRITTEN.finditer(text):
         if match.group(0).lower()[:5] not in message.lower():
-            raise ModelRetry(f'Remove "{match.group(0)}". The person did not write it. Use their own words.')
+            raise ModelRetry(
+                f'Remove "{match.group(0)}". The person did not write it. Use their own words.'
+            )
+
+
+PLAN_STEPS = ("Reality", "Beneath", "Teaching", "Shift", "Willingness", "Action")
+
+
+def check_plan(reflection: str) -> None:
+    """The card is built from the plan, and some models skip it ("Not provided.")."""
+    missing = [step for step in PLAN_STEPS if f"{step}:" not in reflection.replace("*", "")]
+    if missing:
+        raise ModelRetry(
+            f"The reflection is missing: {', '.join(missing)}. Write the whole plan as in 'Think first', "
+            "one labelled line per step, then build the card again from it."
+        )
+
+
+# A length of time in the practise, such as "ten-minute" or "2 days".
+TIMEFRAME = re.compile(
+    r"\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty|thirty)"
+    r"[- ](minute|hour|day|week|month)s?\b",
+    re.IGNORECASE,
+)
+
+
+def check_timeframe(practise: str, message: str) -> None:
+    """Flag a mechanical timeframe the person did not write (client ban 7)."""
+    for match in TIMEFRAME.finditer(practise):
+        if match.group(0).lower() not in message.lower():
+            raise ModelRetry(
+                f'Remove "{match.group(0)}". Use a natural moment from their life, not a timeframe they did not write.'
+            )
 
 
 def check_punctuation(card: Card | LoveJoyCard) -> None:
@@ -186,7 +258,9 @@ def check_punctuation(card: Card | LoveJoyCard) -> None:
         raise ModelRetry("The hook has a semicolon. Write two full sentences instead.")
     for name in ("hook", "expanded", "closing"):
         if any(mark in fields[name] for mark in ('"', "\u201c", "\u201d")):
-            raise ModelRetry(f"The {name} has a quotation. Do not quote; say it in your own sentence.")
+            raise ModelRetry(
+                f"The {name} has a quotation. Do not quote; say it in your own sentence."
+            )
     for name in ("hook", "practise", "closing"):
         if "?" in fields[name]:
             raise ModelRetry(
@@ -202,7 +276,10 @@ def check_punctuation(card: Card | LoveJoyCard) -> None:
 def get_agent(perspective: str) -> Agent[None, Card | LoveJoyCard | Fallback]:
     agent = Agent(
         config.model_name(perspective),
-        output_type=[{"love_joy": LoveJoyCard, "reason": ReasonCard}.get(perspective, Card), Fallback],
+        output_type=[
+            LoveJoyCard if perspective == "love_joy" else Card,
+            Fallback,
+        ],
         system_prompt=build_system_prompt(perspective),
         retries=8,
     )
@@ -226,15 +303,111 @@ def get_agent(perspective: str) -> Agent[None, Card | LoveJoyCard | Fallback]:
                 check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
                 check_punctuation(output)
             if perspective == "willingness":
-                check_reassurance(f"{output.hook} {output.expanded}")
-            if perspective == "willingness":
+                message = ctx.prompt if isinstance(ctx.prompt, str) else ""
+                check_reassurance(f"{output.hook} {output.expanded} {output.closing}")
                 check_unwritten(
                     f"{output.hook} {output.expanded} {output.practise} {output.closing}",
-                    ctx.prompt if isinstance(ctx.prompt, str) else "",
+                    message,
                 )
+                if not is_crisis(output):
+                    check_plan(output.reflection)
+                    check_timeframe(output.practise, message)
         return output
 
     return agent
+
+
+# A draft that speaks of danger or self-harm is shown as it is, never corrected.
+SAFETY = re.compile(
+    r"safety first|safety comes first|suicid|self-harm|(hurt|harm)(ing)? yourself"
+    r"|not want(ing)? to (live|be alive)|emergency|crisis",
+    re.IGNORECASE,
+)
+
+
+def is_safety_draft(draft: LoveJoyCard) -> bool:
+    fields = [str(getattr(draft, name)) for name in LoveJoyCard.model_fields]
+    return is_crisis(draft) or bool(SAFETY.search(" ".join(fields)))
+
+
+def check_corrected(card: CorrectedCard) -> CorrectedCard:
+    check_hook_length(card.hook, "love_joy")
+    check_expanded(card.expanded, "love_joy")
+    check_closing(card.closing, "love_joy")
+    if word_count(card.expanded) < 30:
+        raise ModelRetry("expanded is too short. Write 35 to 50 words.")
+    check_practise(card.practise, "love_joy")
+    if word_count(card.practise) < 20:
+        raise ModelRetry("practise is too short. Write 25 to 45 words in full sentences.")
+    return card
+
+
+def correct_love_joy(text: str, draft: LoveJoyCard, prompt: str | None = None, model=None):
+    """The second call: rewrite the draft the way the client does. Returns the run result."""
+    corrector = Agent(
+        model or config.model_name("love_joy"),
+        output_type=CorrectedCard,
+        system_prompt=prompt
+        or (PROMPT_DIR / "dump" / "love_joy_correct.md").read_text(encoding="utf-8"),
+        retries=8,
+    )
+    corrector.output_validator(check_corrected)
+    parts = "\n".join(
+        f"- {name}: {getattr(draft, name)}"
+        for name in ("hook", "expanded", "practise", "closing")
+    )
+    return corrector.run_sync(
+        f"The person's message:\n{text}\n\nThe draft:\n{parts}",
+        model_settings={
+            "max_tokens": config.settings.max_output_tokens,
+            **({"thinking": config.REASONING_EFFORT} if config.REASONING_EFFORT else {}),
+        },
+        timeout=config.settings.request_timeout,
+    )
+
+
+def run_cost(result) -> float | None:
+    """US dollars, or None when the model has no price data (e.g. "test")."""
+    try:
+        return float(
+            sum(
+                m.cost().total_price
+                for m in result.all_messages()
+                if isinstance(m, ModelResponse)
+            )
+        )
+    except Exception:
+        return None
+
+
+def _run_card(situation: str, perspective: str):
+    """_run, then the Love & Joy correction. Returns (text, output, input tokens, output tokens, cost)."""
+    text, result, cost = _run(situation, perspective)
+    output, usage = result.output, result.usage
+    tokens = [usage.input_tokens, usage.output_tokens]
+    if (
+        config.CORRECT_LOVE_JOY
+        and isinstance(output, LoveJoyCard)
+        and not is_safety_draft(output)
+    ):
+        try:
+            second = correct_love_joy(text, output)
+        except Exception:  # the person always gets a card: show the first draft
+            logger.exception("Love & Joy correction failed, showing the draft")
+        else:
+            new = second.output
+            output = output.model_copy(
+                update={f: getattr(new, f) for f in ("hook", "expanded", "practise", "closing")}
+            )
+            tokens = [
+                tokens[0] + second.usage.input_tokens,
+                tokens[1] + second.usage.output_tokens,
+            ]
+            extra = run_cost(second)
+            cost = None if cost is None or extra is None else cost + extra
+            print(f"[love_joy] [corrected] {output}")
+            print(f"[love_joy] [usage, both calls] in={tokens[0]} out={tokens[1]} est_cost={cost}")
+    return text, output, *tokens, cost
 
 
 def retry_reasons(messages) -> list[str]:
@@ -297,6 +470,7 @@ def _run(situation: str, perspective: str):
         print(f"[{perspective}] [teaching] {result.output.teaching}")
 
     usage = result.usage
+    print(result.output)
     print(f"[{perspective}] {usage}")
     try:
         cost = float(
@@ -316,21 +490,22 @@ def _run(situation: str, perspective: str):
     return text, result, cost
 
 
-def get_cards(situation: str) -> list[tuple[str, Card | LoveJoyCard | None, int | None, bool]]:
+def get_cards(
+    situation: str,
+) -> list[tuple[str, Card | LoveJoyCard | None, int | None, bool]]:
     """Run every perspective in parallel. One (perspective, card, saved card id, failed)
     per perspective, in config.PERSPECTIVES order. The card is None when the model returned
     FALLBACK (not a personal issue) or the call failed, and neither is saved. The id is None
-    when saving failed. Raises the first error only when every perspective failed."""
+    when saving failed or config.LOCAL_DB is True. Raises the first error only when every perspective failed."""
     shown = {
         "willingness": config.SHOW_WILLINGNESS,
         "love_joy": config.SHOW_LOVE,
-        "reason": config.SHOW_REASON,
     }
     perspectives = [p for p in config.PERSPECTIVES if shown.get(p, True)]
     if not perspectives:
         raise UserError(config.ERROR_NO_PERSPECTIVE)
     with ThreadPoolExecutor() as pool:
-        futures = {p: pool.submit(_run, situation, p) for p in perspectives}
+        futures = {p: pool.submit(_run_card, situation, p) for p in perspectives}
     errors = {p: f.exception() for p, f in futures.items() if f.exception()}
     if len(errors) == len(futures):
         raise next(iter(errors.values()))
@@ -342,20 +517,21 @@ def get_cards(situation: str) -> list[tuple[str, Card | LoveJoyCard | None, int 
         if perspective in errors:
             logger.error("%s card failed", perspective, exc_info=errors[perspective])
         else:
-            text, result, cost = future.result()
-            if isinstance(result.output, CARDS):
-                card = result.output
-                try:
-                    card_id = db.save_card(
-                        text,
-                        card.model_dump(),
-                        config.model_name(perspective),
-                        result.usage.input_tokens,
-                        result.usage.output_tokens,
-                        cost,
-                        perspective,
-                    )
-                except Exception:  # never hide the card because saving failed
-                    logger.exception("Could not save card")
+            text, output, tokens_in, tokens_out, cost = future.result()
+            if isinstance(output, CARDS):
+                card = output
+                if not config.LOCAL_DB:
+                    try:
+                        card_id = db.save_card(
+                            text,
+                            card.model_dump(),
+                            config.model_name(perspective),
+                            tokens_in,
+                            tokens_out,
+                            cost,
+                            perspective,
+                        )
+                    except Exception:  # never hide the card because saving failed
+                        logger.exception("Could not save card")
         results[perspective] = (perspective, card, card_id, perspective in errors)
     return [results[p] for p in perspectives]

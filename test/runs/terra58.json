@@ -1,0 +1,86 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means being available to my child every moment.",
+      "beauty": "Your child wants your company.",
+      "wisdom": "Love is unconditional. Love nurtures and supports connection.",
+      "truth": "Your love for your child can be steady even when your attention cannot be.",
+      "joy": "Enjoying a small, unrushed moment together.",
+      "hook": "Your child’s wish to be with you is something precious; it does not mean you must be available every moment, especially when you feel worn out.",
+      "expanded": "Your love for your child can be steady, even when your attention cannot be. Your child may find it easier to wait when they know when you will return, though learning takes time. A small, unrushed moment together can be something you both cherish.",
+      "practise": "Enjoy five minutes together, then say, “I need a short break; I’ll come back when the timer rings.” Choose a wait your child can manage safely, staying nearby if needed. If you shout, reconnect: “I’m sorry I shouted.”",
+      "closing": "Your love can stay, even during a break."
+    },
+    "retries": [],
+    "tokens": [
+      7175,
+      1120
+    ],
+    "cost": 0.00607845
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention until he is satisfied.",
+      "beauty": "Your child seeks your attention, and you already share time together.",
+      "wisdom": "Love is nurturing and includes your wellbeing too. Joy grows through meaningful connection.",
+      "truth": "You can love your child fully and still set a gentle, clear limit on your time.",
+      "joy": "Enjoying a few undistracted moments together without needing them to last all day.",
+      "hook": "Your child keeps reaching for your attention, and you already share time together. That connection is precious, even when you feel stretched and need a break.",
+      "expanded": "You can love your child fully and still set a gentle, clear limit on your time. He may be seeking connection, though it can be hard to know what he needs. Small, predictable moments together can become something you both look forward to, without promising an instant change.",
+      "practise": "Share a few undistracted minutes, then say, “I need to finish this; I’ll come back when the timer rings.” Keep the wait suited to his age, follow through, and stay nearby if needed. If you shout, apologize and reconnect.",
+      "closing": "Connection can grow alongside gentle limits."
+    },
+    "retries": [],
+    "tokens": [
+      7175,
+      1006
+    ],
+    "cost": 0.01396725
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means feeling close only when my husband puts his phone away.",
+      "beauty": "You have a wish to share more moments with your husband.",
+      "wisdom": "Love nurtures without depending on another person's response. Joy can be found in meaningful moments of connection.",
+      "truth": "Your care for your connection is yours, even when your husband is on his phone.",
+      "joy": "Enjoying a moment of shared attention with your husband, if he is willing.",
+      "hook": "Behind the anger at his phone is your wish to feel close to your husband. That wish is worth cherishing, even when you feel unheard.",
+      "expanded": "Your care for your connection is yours, even when your husband is on his phone. You have told him, and feeling unheard hurts. He may see phone time differently; that does not make your wish for closeness less important. A shared moment, if he is willing, could be lovely to nurture.",
+      "practise": "At a calm moment, try saying, “I miss spending time with you. Could we choose a little phone-free time together?” If he agrees, let that time be about enjoying each other, rather than watching for the phone.",
+      "closing": "Your wish for closeness is worth nurturing."
+    },
+    "retries": [],
+    "tokens": [
+      7163,
+      951
+    ],
+    "cost": 0.00527845
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband putting his phone away when he is home.",
+      "beauty": "Beneath your anger is your wish to share closeness with your husband.",
+      "wisdom": "Love is nurturing and supportive. Joy arises in meaningful relationships.",
+      "truth": "Your wish for closeness matters, and his phone does not have to become the measure of your bond.",
+      "joy": "Enjoying a moment of undivided time together.",
+      "hook": "Beneath the anger at his phone is a wish to be close to your husband. That wish is something tender to cherish, even when you feel unheard.",
+      "expanded": "Your wish for closeness matters, and his phone does not have to become the measure of your bond. He may not realise how much you miss his company. A little time chosen together could make room to enjoy each other’s company.",
+      "practise": "At a calm moment, say, “I miss spending time with you. I’d love for us to choose a little phone-free time together at home.” Listen to his response and see what feels possible for you both.",
+      "closing": "Let your longing for closeness speak with love."
+    },
+    "retries": [],
+    "tokens": [
+      7163,
+      837
+    ],
+    "cost": 0.00466285
+  }
+]

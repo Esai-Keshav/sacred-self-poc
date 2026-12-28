@@ -1,0 +1,119 @@
+[
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Wanting to contribute to projects that feel interesting and worthwhile.",
+      "hidden": "The joy of work that engages your interest and gives you room to contribute in ways you value.",
+      "celebrate": "Your desire for the good projects shows that you know there is work you would find more engaging, and that desire deserves attention.",
+      "hook": "Wanting the good projects shows that you have more you want to bring to your work. That ambition deserves room, even when assignments feel uneven.",
+      "expanded": "There is joy in having work that interests you and lets you contribute in ways you value. Your wish for better projects shows you know something about what would engage you. Your colleagues’ opportunities matter, and so does your chance to grow.",
+      "practise": "Choose a project you would like to join, then tell your manager what interests you about it and how you could contribute. Ask what would help you be considered for the next opportunity, and try to agree on a concrete next step.",
+      "closing": "Give your interest in meaningful work a voice."
+    },
+    "retries": [],
+    "tokens": [
+      5527,
+      619
+    ],
+    "cost": 0.00351745,
+    "sent_back": []
+  },
+  {
+    "name": "average",
+    "question": "I was first in my school, but in college I am just average. I feel like I was never smart.",
+    "card": {
+      "experience": "Learning and finding their place among other students in college, after coming first at school.",
+      "hidden": "The joy of learning alongside others and discovering things together, hidden by comparison with their earlier rank.",
+      "celebrate": "Being average in college means they are among others who are learning too; coming first at school showed what they could do there.",
+      "hook": "Coming first at school showed what you could do; being average in college means you are learning among others, with more to discover together right now.",
+      "expanded": "There is joy in learning alongside people who have things to teach you, and things they may learn from you too. Your place in the class is one measure of performance, not a measure of all you can understand or become.",
+      "practise": "Next time you study, choose one idea you find interesting and give yourself time to understand it, without checking where you rank. If it helps, talk it through with a classmate or ask a teacher for guidance.",
+      "closing": "Let learning be bigger than your place in class."
+    },
+    "retries": [],
+    "tokens": [
+      5532,
+      770
+    ],
+    "cost": 0.0042787,
+    "sent_back": []
+  },
+  {
+    "name": "forget",
+    "question": "I study for hours but forget everything in the exam hall. My sister reads once and remembers.",
+    "card": {
+      "experience": "Studying and learning, then trying to recall that learning during an exam.",
+      "hidden": "The satisfaction of understanding a subject in your own way, and the possibility of strengthening recall through practice, hidden by comparison and difficulty remembering in exams.",
+      "celebrate": "The hours you have already given to studying show your willingness to learn; your sister's way of remembering does not have to be yours.",
+      "hook": "The hours you give to studying show your willingness to learn. Your sister remembers differently, and you can discover a way of learning that works for you.",
+      "expanded": "There is satisfaction in understanding something for yourself, even when it takes more than one reading. Your sister’s quick recall is her way of learning; yours can be different. Giving yourself room to practise remembering may make studying feel more like discovery than comparison.",
+      "practise": "Next time you study, close the book after a short section and write down what you remember. Check what you missed, then try again later. Practise a few questions under exam conditions, and ask a teacher for help if forgetting continues.",
+      "closing": "Let your own way of learning take shape."
+    },
+    "retries": [],
+    "tokens": [
+      5528,
+      685
+    ],
+    "cost": 0.0038487,
+    "sent_back": []
+  },
+  {
+    "name": "bakery",
+    "question": "I quit my job to start a small bakery. It has been six months and there are still very few customers.",
+    "card": {
+      "experience": "Building a small bakery and offering what you make to others.",
+      "hidden": "The satisfaction of making something for people and seeing the first customers choose it, even as the business needs careful attention.",
+      "celebrate": "Even with few customers, there are already people who have chosen what the bakery offers.",
+      "hook": "Even with few customers, your bakery has already brought something you made to people who chose it. Those first connections are small, real beginnings worth noticing.",
+      "expanded": "There is joy in making something for others and seeing it find its way to them. The customers you have are people who chose your bakery. You can value those beginnings while giving the business the careful attention its future deserves.",
+      "practise": "The next time someone buys from you, take a moment to appreciate that they chose your bakery. If it feels comfortable, ask what they enjoyed. Then review your sales, costs and savings, and choose one affordable way to reach more local customers.",
+      "closing": "Let these small beginnings guide your next steps."
+    },
+    "retries": [],
+    "tokens": [
+      5532,
+      675
+    ],
+    "cost": 0.0038037,
+    "sent_back": []
+  },
+  {
+    "name": "masters",
+    "question": "My mother wants me married this year. I want to finish my master's degree first.",
+    "card": {
+      "experience": "Pursuing a master's degree while their mother wants them to marry this year.",
+      "hidden": "The satisfaction of learning and completing a degree they have chosen to pursue.",
+      "celebrate": "Their wish to finish their master's first shows that this education has meaning in the future they are choosing.",
+      "hook": "Wanting to finish your master’s before marriage means this time in your life has a purpose of its own: completing an education you have chosen to pursue.",
+      "expanded": "There can be joy in learning and reaching a milestone you have chosen for yourself. Your mother may be looking forward to your marriage, but you can give this time its own meaning: completing your degree on the path you have chosen.",
+      "practise": "The next time your mother brings up marriage, share what your degree means to you: “I want to finish my master’s first. Please give me the time to do that.” You can repeat your choice without agreeing to a deadline.",
+      "closing": "Give this time of learning the value it deserves."
+    },
+    "retries": [
+      "It balances two sides (\"Both of you matter\"). Give one new view. Do not swap in a similar phrase: look at the person's situation again and rewrite the whole card."
+    ],
+    "tokens": [
+      11673,
+      1057
+    ],
+    "cost": 0.00687845,
+    "sent_back": [
+      {
+        "card": {
+          "experience": "Pursuing a master's degree while discussing the timing of marriage with her mother.",
+          "hidden": "The joy of learning and completing a degree she values, and of shaping her own future while staying connected with her mother.",
+          "celebrate": "Her wish to finish her master's first shows that her education matters to her and that she is thinking about the future she wants.",
+          "hook": "Your wish to finish your master’s first shows how much your education means to you. You can honor that wish while caring about your mother, too.",
+          "expanded": "There is joy in completing something you have chosen to study and seeing where it can take you. Your mother may have hopes for your future, too. Both of you matter, and you get to decide if and when you marry.",
+          "practise": "When you speak with your mother, take a moment to share what finishing your degree means to you. You could say, “I know you want me to marry this year. I want to finish my master’s first, and I need you to respect my choice.”",
+          "closing": "Give your education and your choices room to grow."
+        },
+        "reasons": [
+          "It balances two sides (\"Both of you matter\"). Give one new view."
+        ]
+      }
+    ]
+  }
+]

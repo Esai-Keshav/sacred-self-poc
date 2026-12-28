@@ -1,0 +1,122 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent to a son who is learning and growing.",
+      "hidden": "The joy of getting to know the person your son is, including what interests him and how he learns, beyond the concern about studying.",
+      "asking": "Why won’t my son study?",
+      "deeper": "Who is my son beyond his studies, and what interests him?",
+      "hook": "Your son is more than the studying you want him to do. There is a whole person to know, with his own interests and ways of learning.",
+      "expanded": "Getting to know what interests your son is a joy in itself. Worry about his studies can make it hard to see the person in front of you. He may be finding something difficult, or need a different way to begin. You can discover this together.",
+      "practise": "Spend a little time with your son doing something he enjoys, without bringing up studying. Appreciate your own wish to support him. Later, gently invite him to tell you how studying feels for him, and listen before making a plan together.",
+      "closing": "Knowing your son is part of helping him."
+    },
+    "retries": [],
+    "tokens": [
+      6164,
+      716
+    ],
+    "cost": 0.0040199
+  },
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent and getting to know a son as he grows.",
+      "hidden": "The joy of discovering who her son is beyond his studies, hidden by worry about his studying.",
+      "asking": "How do I get my son to study?",
+      "deeper": "Who is my son beyond his studies, and what matters to him?",
+      "hook": "Your son is more than his studies. There is a whole person here to know, with his own thoughts and interests, even while studying remains a concern.",
+      "expanded": "Getting to know your son brings its own joy: hearing his thoughts and discovering what matters to him. Worry about studying may make it hard to see him beyond his work. Seeing him as a whole person makes room for connection and a better understanding of his needs.",
+      "practise": "Spend a little time with your son doing something he enjoys, without bringing up studying at first. Appreciate your own wish to understand him. Later, gently invite him to share how he feels about studying, and listen before making a plan together.",
+      "closing": "Getting to know your son is a joy."
+    },
+    "retries": [],
+    "tokens": [
+      6164,
+      803
+    ],
+    "cost": 0.0044429
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Working on a team where different projects offer different experiences.",
+      "hidden": "The interest and possibility in the projects happening around you, alongside your own wish for a fair chance to take part.",
+      "asking": "Why do others get the good projects while I get the boring work?",
+      "deeper": "What possibilities for interesting work are already taking shape on my team?",
+      "hook": "The projects you see your teammates doing show the kind of work that exists on your team. They are a source of possibility, even while the uneven assignments deserve attention.",
+      "expanded": "There is something exciting about seeing work you would genuinely like to do taking shape around you. Being passed over can hide that possibility behind frustration. Your colleagues’ opportunities deserve room alongside your own wish for a fair chance; one need not come at the other’s expense.",
+      "practise": "Notice one project you find interesting, and appreciate your own interest in growing. Tell your manager, “I’d like a chance to work on projects like that. Your support in including me in the next one would help me grow.”",
+      "closing": "Those interesting projects show possibilities worth asking about."
+    },
+    "retries": [],
+    "tokens": [
+      6176,
+      692
+    ],
+    "cost": 0.0111485
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Contributing to a team that has a range of projects.",
+      "hidden": "The abilities you already bring to your team's work, and the possibilities for growth within the range of work the team does.",
+      "asking": "Why do others get the good projects while I get the boring ones?",
+      "deeper": "What abilities and possibilities do I bring to this team, alongside my colleagues?",
+      "hook": "Your colleagues' good projects show that interesting work exists on your team. Your own abilities and interests belong in that picture too, even while your assignments feel dull.",
+      "expanded": "There is satisfaction in seeing what your abilities bring to a team's work, and in knowing there are different ways to contribute. Being repeatedly passed over for interesting projects can hide that possibility. You deserve a fair chance to explore it too.",
+      "practise": "On your next task, notice one ability you are using, even if the work itself is dull. Appreciate that ability, then tell your manager which kind of project interests you and how their support in getting a chance would help you grow.",
+      "closing": "Your abilities belong among the team's possibilities too."
+    },
+    "retries": [],
+    "tokens": [
+      6176,
+      902
+    ],
+    "cost": 0.0049385
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "card": {
+      "experience": "Sharing a life and raising children with a husband.",
+      "hidden": "The companionship of two people sharing a life, beyond the responsibilities they manage together.",
+      "asking": "Have we become people who only talk about responsibilities?",
+      "deeper": "Who is my husband beyond the bills and the children?",
+      "hook": "Your husband is a whole person sharing this life with you, not just someone to discuss bills and the children with. You are a whole person, too.",
+      "expanded": "There is joy in knowing another person and letting yourself be known while you share a life together. Bills and children need your attention, and those conversations can fill the space between you. Making room for other thoughts invites companionship into that space, too.",
+      "practise": "The next time you talk, meet him as a person with a life beyond bills and parenting. Appreciate your own wish for closeness, too. Share a thought from your day and tell him you miss talking together.",
+      "closing": "Two whole people are here, sharing a life."
+    },
+    "retries": [],
+    "tokens": [
+      6171,
+      656
+    ],
+    "cost": 0.00372865
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "card": {
+      "experience": "Sharing a marriage and the everyday work of family life.",
+      "hidden": "The companionship of sharing a life, even in ordinary conversations, and the possibility of knowing each other beyond practical duties.",
+      "asking": "Why do we only talk about bills and the children?",
+      "deeper": "Who is sharing this everyday life with me?",
+      "hook": "Your conversations about bills and the children are also moments of sharing a life. In each exchange are two people alongside each other, not just a list of tasks.",
+      "expanded": "There is something lovely about sharing a life, even in conversations about bills and children. Those duties may take up so much room that you miss seeing the person beside you. The same conversations hold two people, each with a life beyond the tasks.",
+      "practise": "Next time you talk about the children or bills, notice the person sharing this life with you. Appreciate your own wish for closeness, too. You might say, “I miss talking with you about us. Having a little time together would mean a lot to me.”",
+      "closing": "You are sharing a life, not just responsibilities."
+    },
+    "retries": [],
+    "tokens": [
+      6171,
+      1172
+    ],
+    "cost": 0.00628825
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving without end until he is satisfied.",
+      "beauty": "Inside his constant calling is a gift you already hold: you are the person he most wants to be near.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Love is not measured by endless hours; your own peace keeps the warmth between you alive.",
+      "joy": "Sharing a few bright, unhurried minutes of full joy together.",
+      "hook": "Inside his constant calling is a gift you already hold: you are the person he most wants to be near. Love never asks you to empty yourself.",
+      "expanded": "Love is not measured by endless hours; your own peace keeps the warmth between you alive. When he keeps coming back, he may simply be longing to feel your full heart with him. Short, joyful moments together can grow into a closeness you both cherish.",
+      "practise": "Today, enjoy ten unhurried minutes with him, giving your whole heart. When time is up, say warmly and firmly: “I loved playing with you. Now I am taking quiet time, and you can play right here beside me.”",
+      "closing": "Keep your peace; it keeps your love warm."
+    },
+    "retries": [],
+    "cost": null
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "error": "OutputTokenLimitExceeded: Model token limit (6000) exceeded before any response was generated. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit.",
+    "cost": null
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "error": "OutputTokenLimitExceeded: Model token limit (6000) exceeded before any response was generated. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit.",
+    "cost": null
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "error": "ModelQuotaExceededError: status_code: 429, model_name: gpt-6.1-terra, body: {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}",
+    "cost": null
+  },
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "error": "ModelQuotaExceededError: status_code: 429, model_name: gpt-6.1-terra, body: {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}",
+    "cost": null
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "error": "ModelQuotaExceededError: status_code: 429, model_name: gpt-6.1-terra, body: {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}",
+    "cost": null
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "error": "ModelQuotaExceededError: status_code: 429, model_name: gpt-6.1-terra, body: {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}",
+    "cost": null
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "error": "ModelQuotaExceededError: status_code: 429, model_name: gpt-6.1-terra, body: {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}",
+    "cost": null
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "card": {
+      "experience": "Sharing family life and its daily responsibilities with her husband.",
+      "hidden": "The chance to connect and know each other within the life they share, even as practical conversations take up most of their time.",
+      "celebrate": "They have a shared life and are still talking about the things they manage together; her wish for more conversation shows that connection matters to her.",
+      "hook": "The bills and the children are part of the life you share, but your conversations can make room for the two of you as people, too.",
+      "expanded": "Sharing a life gives you many small chances to know each other, even in the middle of ordinary responsibilities. Your wish for more than practical talk can open space for both of you to share what is on your minds, at your own pace.",
+      "practise": "Next time you have a few quiet minutes together, you could say warmly, “I miss talking with you about things other than bills and the children.” Share something on your mind and invite him to do the same.",
+      "closing": "Make a little room for each other, too."
+    },
+    "retries": [],
+    "tokens": [
+      5522,
+      748
+    ],
+    "cost": 0.010611
+  }
+]

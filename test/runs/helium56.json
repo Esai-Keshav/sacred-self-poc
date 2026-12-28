@@ -1,0 +1,65 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child every minute he asks for.",
+      "beauty": "Inside his constant calls for your attention is a gift you already hold: he may treasure your presence and see you as home.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Love does not demand endless minutes; one warm, full moment fills both hearts far better than tired hours.",
+      "joy": "Five unhurried minutes of full closeness with him, followed by a calm break you enjoy without guilt.",
+      "hook": "Inside his constant calls is a sweet gift: you may be his favourite place. Love never asks you to give away every single minute just to prove you care.",
+      "expanded": "One warm, full moment fills both hearts far better than tired hours. He may simply long to feel deeply seen, even briefly. Holding your own space with gentle firmness includes you in the love too, opening room for closeness you can truly cherish.",
+      "practise": "Today, give him five full minutes of play, simply enjoying his company. Then say warmly, “I loved our time. Now I need a quiet break, and I will check back soon.” Calmly guide him to another task and kindly stay steady.",
+      "closing": "Share full warmth, then rest inside that same love."
+    },
+    "retries": [],
+    "tokens": [
+      7634,
+      7096
+    ],
+    "cost": 0.064671
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means putting his phone down whenever I ask.",
+      "beauty": "Inside your anger is a heart that still longs to share life with him.",
+      "wisdom": "Love dissolves negativity by recontextualising it rather than by attacking it. Love focuses on the goodness of life and augments that which is positive.",
+      "truth": "Closeness grows from the love you share, not from fighting a screen.",
+      "joy": "Appreciating one quiet thing you love about having him home, and inviting him into one small shared moment.",
+      "hook": "Beneath your anger at his phone is something tender: you still long to be close to him. Love is more than making him put the screen down.",
+      "expanded": "Closeness grows from the love you share, not from fighting a screen. Behind his phone, he may simply be tired, distracted, or looking for a small rest. Seeing that does not erase your longing, yet it opens space to cherish what is still good between you.",
+      "practise": "Appreciate one thing you still love about having him home. In a calm moment, say warmly: \"I miss you. Let's put phones away for twenty minutes tonight.\" If he stays distracted, step back and enjoy something that makes you smile.",
+      "closing": "Feed the love you miss, not the fight."
+    },
+    "retries": [],
+    "tokens": [
+      7622,
+      5383
+    ],
+    "cost": 0.0518055
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed and useful.",
+      "beauty": "Inside these quiet, open days is a rare gift: time that finally belongs to you, free to be lived out of love rather than duty.",
+      "wisdom": "One's worth is independent of usefulness or achievement. Joy explores new possibilities and celebrates goodness in life.",
+      "truth": "Your worth did not retire with your job; you are deeply valuable simply as you are.",
+      "joy": "Reaching out to someone simply out of affection, without having to be useful.",
+      "hook": "These quiet, open days hold a rare gift: time that is finally yours. Your worth never depended on being needed; now you are free to live out of love.",
+      "expanded": "Your worth did not retire with your job; you matter simply as you are. People around you may still long for warm, unhurried company or a kind ear. With duty quieter now, a new chapter opens where you can love, discover and enjoy life freely.",
+      "practise": "Today, offer a kind hello to someone you appreciate, simply to share a moment. Let it be a gift of affection, not usefulness. When days feel long, follow one small curiosity just because it delights you.",
+      "closing": "Your worth never retired; enjoy being, not just doing."
+    },
+    "retries": [],
+    "tokens": [
+      7605,
+      5554
+    ],
+    "cost": 0.0530625
+  }
+]

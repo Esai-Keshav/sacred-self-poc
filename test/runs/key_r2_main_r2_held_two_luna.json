@@ -1,0 +1,21 @@
+{
+ "child-A": "two_luna#2",
+ "child-B": "r2_main#1",
+ "child-C": "CLIENT",
+ "child-D": "r2_main#2",
+ "child-E": "two_luna#1",
+ "phone-A": "r2_main#3",
+ "phone-B": "r2_main#4",
+ "phone-C": "two_luna#4",
+ "phone-D": "two_luna#3",
+ "retired-A": "two_luna#6",
+ "retired-B": "two_luna#5",
+ "retired-C": "r2_main#5",
+ "politics-A": "CLIENT",
+ "politics-B": "r2_held#1",
+ "team-A": "r2_held#4",
+ "team-B": "r2_held#3",
+ "team-C": "CLIENT",
+ "guilt-A": "r2_held#5",
+ "guilt-B": "CLIENT"
+}

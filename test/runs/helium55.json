@@ -1,0 +1,65 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving endless time whenever my child asks.",
+      "beauty": "Inside his constant calling is a gift: your child loves being near you.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Loving your child never means emptying yourself; short, wholehearted moments fill both hearts more than tired hours.",
+      "joy": "Ten full, happy minutes of closeness with him, before taking your own break.",
+      "hook": "Inside his constant calling is a gift: your child loves being near you. Love never asks for endless hours; it shines brighter when you feel cared for too.",
+      "expanded": "Loving your child never means emptying yourself; short, wholehearted moments fill both hearts more than tired hours. He may simply long to know when you will be close again. When your own rest counts too, those bright moments together become warmth you both cherish.",
+      "practise": "Today, enjoy ten full, happy minutes with him. Then hold his hand and say warmly, “I loved this time. Now I need a break, and I will be back in half an hour.” Keep that calm, firm limit before frustration builds.",
+      "closing": "Give him bright moments, not your empty hours."
+    },
+    "retries": [],
+    "tokens": [
+      7624,
+      6077
+    ],
+    "cost": 0.0570135
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means he must put his phone away to show I matter.",
+      "beauty": "Right inside your anger is your wish for real closeness at home, and he is already there beside you.",
+      "wisdom": "Love dissolves negativity by recontextualising it rather than by attacking it. Joy arises in meaningful relationships.",
+      "truth": "Closeness grows from warmly welcoming the man you love, not from winning a battle with his phone.",
+      "joy": "Sharing one light, unhurried moment together today, like tea, a short walk, or a story from your day.",
+      "hook": "You want real closeness with your husband at home, and he is right there beside you. Love does not depend on winning a battle with the phone.",
+      "expanded": "Closeness grows when you warmly welcome the man you love, not when you push against his screen. At home, he may simply use his phone to rest and unwind. When you stop seeing an enemy in his hand, room opens for warm moments you can cherish together.",
+      "practise": "Today, skip the reminder about his phone. Invite him to share tea, a short walk, or a story from your day. Say warmly, “I'd love ten phone-free minutes together.” Let joy open the door, not frustration.",
+      "closing": "Love the man more than you fight the phone."
+    },
+    "retries": [],
+    "tokens": [
+      7612,
+      9001
+    ],
+    "cost": 0.0789255
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Inside these long, open days is a quiet gift: time that belongs completely to you, free from roles.",
+      "wisdom": "One's worth is independent of usefulness or achievement. Joy explores new possibilities and celebrates goodness in life.",
+      "truth": "You are worthy simply as you are, even when nobody asks anything of you.",
+      "joy": "Exploring one small thing today purely for your own delight.",
+      "hook": "Your worth did not end when people stopped needing you at work. These long, open days hold a quiet gift: time that finally belongs completely to your heart.",
+      "expanded": "You are worthy simply as you are, even when nobody asks anything of you. With days no longer filled by work, love may grow freer. You can offer warmth without duty, cherish small moments, and explore what brings you alive.",
+      "practise": "Today, choose one small thing purely for delight: a slow walk, a favourite song, or calling someone just to say hello. Do it to enjoy being alive, not to be useful. Tomorrow, look for one gentle interest or local group to explore.",
+      "closing": "Live this chapter for love, not to be needed."
+    },
+    "retries": [],
+    "tokens": [
+      7595,
+      5840
+    ],
+    "cost": 0.0551925
+  }
+]

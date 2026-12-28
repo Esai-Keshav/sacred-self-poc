@@ -1,0 +1,378 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see yourself giving attention and still ending up shouting.",
+          "love_sees": "Love sees a caring parent who also needs a real limit.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see another request for attention, after you have already spent time with him.",
+          "love_sees": "Love sees a child who may be trying to bring you into the little world he is living right now.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "You see that he leaves only after you shout.",
+          "love_sees": "Love sees that he does respond to a clear ending; the message may be getting lost when it is only soft, not because he is beyond understanding.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see soft words not working and feel pushed toward raising your voice.",
+          "love_sees": "Love sees a chance for your boundary to be both warm and unmistakable, so anger does not have to carry the message.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        },
+        {
+          "person_sees": "You see his repeated need as something you must keep satisfying for your love to count.",
+          "love_sees": "Love sees a bond that can hold a loving “not now”; closeness does not have to mean constant access to you.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        }
+      ],
+      "chosen": 5,
+      "sight": "You see his repeated need as something you must keep satisfying. Love sees a bond that can hold a loving “not now”; closeness does not have to mean constant access to you.",
+      "goodness": "Your child keeps reaching toward connection with you, and that bond can remain warm even when you are unavailable.",
+      "act": "Enjoy one thing he wants to show you with your full attention. When you need to stop, say warmly and clearly, “I love being with you. I can’t give attention right now; I’ll come back to this after I finish ___,” and let that limit be real."
+    },
+    "card": {
+      "first_try": "Your child keeps asking for your attention because he wants to be close to you.",
+      "why_short": "It names his wish, but not how love stays warm when you need to pause.",
+      "hook": "A loving bond can stay warm through a kind “not now”; you can give your child full attention when you’re available without being there every moment.",
+      "expanded": "He keeps turning to you for connection. You can welcome what he wants to share without being available every moment. He may feel your love in the full attention you give, and in the warm, clear words you use when you need to pause.",
+      "practise": "Choose one thing he wants to show you and enjoy it with your full attention. When you need to stop, say warmly, “I love being with you. I can’t give attention right now; I’ll come back to this after I finish ___,” and keep that limit.",
+      "closing": "A warm “not now” can still hold love."
+    },
+    "route": "two steps",
+    "retries": [
+      "Write first_try as a full hook and why_short as a full reason, then a better card.",
+      "Write first_try as a full hook and why_short as a full reason, then a better card.",
+      "The hook repeats first_try. Use why_short to write a better hook."
+    ],
+    "seconds": 54.2,
+    "cost": 0.00470561
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see a child who keeps asking for more of your attention, and feel worn down by how much he seems to need.",
+          "love_sees": "A kind friend might say your need for space matters too, and you can care for him without being available every moment.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see repeated interruptions that seem to ask for more and more of you.",
+          "love_sees": "Love sees a child who may be bringing you the first drafts of who he is becoming, not only asking for your time.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see a child who seems to understand only when you shout.",
+          "love_sees": "Love sees a child still learning that your gentle words are real limits when you follow them with steady action.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        },
+        {
+          "person_sees": "You see him returning for your attention again and again.",
+          "love_sees": "Love sees that your attention may matter deeply to him; he keeps bringing his small world to someone he wants close.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "You see shouting as the only way to make the asking stop.",
+          "love_sees": "Love sees a chance to show that closeness can have a gentle ending: a clear limit can pause your attention without withdrawing your love.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        }
+      ],
+      "chosen": 3,
+      "sight": "You see a child who seems to understand only when you shout. Love sees a child still learning that your gentle words are real limits when you follow them with steady action.",
+      "goodness": "Your child keeps reaching for you; your steady, loving presence can help him learn that a quiet boundary is real too.",
+      "act": "When he asks again, come close, give one short, calm answer about what you can do now, and follow through—without shouting."
+    },
+    "card": {
+      "first_try": "Your child may seem to hear you only when you shout.",
+      "why_short": "It names the frustration, but not how steady follow-through makes your gentle words real limits.",
+      "hook": "Your child may seem to hear you only when you shout, but he is still learning that your gentle words become real limits when you follow through.",
+      "expanded": "Each time he reaches for you, your steady presence can help him learn that your calm words are real limits. He may feel cared for even when you cannot give more attention right then; your clear words and actions can belong together.",
+      "practise": "When he asks again, come close and say, “I can give you my full attention for five minutes now; then I need to return to what I’m doing.” Keep that limit calmly, without shouting.",
+      "closing": "A calm limit can still be real."
+    },
+    "route": "two steps",
+    "retries": [
+      "The hook repeats first_try. Use why_short to write a better hook."
+    ],
+    "seconds": 33.4,
+    "cost": 0.0025435699999999998
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see him choosing his phone over you. Love sees how much you long to share home and attention with him.",
+          "love_sees": "That longing points to how precious shared presence is to you.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see a screen shutting you out. Love sees a window onto people and interests he may be keeping close.",
+          "love_sees": "There may be connections and interests in his life that you have not yet met.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "You see his attention disappearing into the phone. Love sees a man who can become absorbed in what catches his interest.",
+          "love_sees": "That capacity for attention is part of his aliveness, even when the phone use frustrates you.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see the same phone causing another argument. Love sees a bond asking for more than fewer minutes: the feeling of arriving home to one another.",
+          "love_sees": "Your wish is for a real meeting, not simply an empty screen.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 5
+        },
+        {
+          "person_sees": "You see him holding his phone and feel you already know the whole story. Love sees a person whose small screen may hold an unseen world—friends, work, play or worries—and a chance to know him beyond the habit that angers you.",
+          "love_sees": "There may be a rich, unseen part of his life behind what looks like one irritating habit.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        }
+      ],
+      "chosen": 5,
+      "sight": "You see him holding his phone and feel you already know the whole story. Love sees a person whose small screen may hold an unseen world—and a chance to know him beyond the habit that angers you.",
+      "goodness": "There may be a rich, unseen part of his life behind what looks like one irritating habit.",
+      "act": "When a moment feels open, ask what has been catching his attention on the phone, and listen with interest to what he shares."
+    },
+    "card": {
+      "first_try": "His phone may be holding more than a habit; it may be a window into a part of his life you have not seen.",
+      "why_short": "It hints at curiosity but does not yet show the unseen part of him as warmly.",
+      "hook": "His phone may look like a wall between you, yet it could be a window into a part of his life you haven't met yet.",
+      "expanded": "What looks like one irritating habit may hold interests, thoughts or moments from his day that you have not heard about. Asking with real interest lets you meet the person behind the screen, one detail at a time.",
+      "practise": "When a moment feels open, ask, “What’s been catching your attention on your phone?” Then listen with interest, letting him show you a little of that unseen world.",
+      "closing": "Look beyond the screen; meet the person."
+    },
+    "route": "two steps",
+    "retries": [
+      "The hook repeats first_try. Use why_short to write a better hook."
+    ],
+    "seconds": 29.5,
+    "cost": 0.003044395
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see him on his phone and feel ignored. A kind friend might say your wish for attention matters; ask for some phone-free time together.",
+          "love_sees": "Love agrees your wish matters, but this still leaves the phone as the problem to manage.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see his phone as a rival for his attention.",
+          "love_sees": "Love sees a window onto the interests, people or responsibilities that may be holding him. Getting curious could reveal a part of his world you have not yet met.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        },
+        {
+          "person_sees": "You see a screen separating you while you are both at home.",
+          "love_sees": "Love sees a place where two worlds can meet: something he follows and something you bring might become a conversation between you.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see him returning to the phone again and again.",
+          "love_sees": "Love sees someone whose attention may be connected to people and concerns beyond the room; those threads are part of the life he carries home.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 5
+        },
+        {
+          "person_sees": "You see his phone as a wall between you.",
+          "love_sees": "Love sees a possible doorway—not into the screen, but into what he finds interesting, funny or important, if he wants to share it.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        }
+      ],
+      "chosen": 2,
+      "sight": "You see his phone as a rival for your attention. Love sees a window onto the interests, people or responsibilities that may be holding him—and a chance to meet more of the person behind the screen.",
+      "goodness": "His attention may be connected to people or things that matter to him, and curiosity can reveal more of his world.",
+      "act": "Ask him what has caught his interest on the phone, and invite him to show you one thing he finds worth sharing."
+    },
+    "card": {
+      "first_try": "His phone may be a window into the parts of his world you have not met yet.",
+      "why_short": "It names curiosity, but not how inviting him to share can help you meet more of him.",
+      "hook": "The phone in his hand may be a window into what matters to him, and a way to meet more of the whole person you love.",
+      "expanded": "There may be people, interests or responsibilities on the other side of that screen that are part of his world. Curiosity can bring you closer to that world, not by guessing what it means to him, but by letting him share what has caught his attention.",
+      "practise": "When you feel ready, ask, “What’s caught your interest on your phone?” Then invite him: “Will you show me one thing you find worth sharing?” Let his answer introduce you to a little more of his world.",
+      "closing": "Meet the person beyond the screen."
+    },
+    "route": "two steps",
+    "retries": [
+      "The hook has 24 words. Write it in 25-30 words."
+    ],
+    "seconds": 37.1,
+    "cost": 0.00308583
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see retirement, empty days, and the thought that nobody needs you.",
+          "love_sees": "A year of change can make the days feel hollow; your worth is not measured by how useful you are.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see the end of work as the end of what you gave.",
+          "love_sees": "The people and places your work touched may still carry something your years there helped grow.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        },
+        {
+          "person_sees": "You see nobody needing you now.",
+          "love_sees": "Being needed can belong to a role; a human bond can continue beyond the tasks that once brought people together.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        },
+        {
+          "person_sees": "You see long days with nothing asking of you.",
+          "love_sees": "Time no longer claimed by duty can make room for a presence freely shared, not earned by being useful.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see empty days as proof your life has stopped moving.",
+          "love_sees": "An open day can be the beginning of a part of life that does not have to replace the years you worked.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        }
+      ],
+      "chosen": 3,
+      "sight": "You see retirement as the moment people stopped needing you. Love sees the end of a role, not necessarily the end of a bond: connection can live beyond the tasks that once brought people together.",
+      "goodness": "The bonds formed around your working life may have room to continue without being measured by usefulness.",
+      "act": "Invite someone you enjoy to share tea or a walk, with nothing to fix or offer—just your company and interest in theirs."
+    },
+    "card": {
+      "first_try": "Retirement may have ended the work that brought people to you, but it need not end the bonds built through those years.",
+      "why_short": "It names the ending, but does not yet show how connection can continue beyond the tasks.",
+      "hook": "Retirement may have ended the work that brought people to you, but it need not end the bonds built through those years; connection can continue beyond the tasks.",
+      "expanded": "The tasks may have brought you together, but they were not the whole of the connection. Someone from your working life may be glad to share an unhurried conversation, not because you have something to do for them, but because you enjoy being together.",
+      "practise": "Invite someone you enjoy from your working life: “Would you like to share tea or take a walk? I’d enjoy hearing how you are.” Go for their company, with nothing to fix or offer.",
+      "closing": "A bond can outlast the work that began it."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 27.5,
+    "cost": 0.0022372449999999997
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "risk",
+      "ideas": [],
+      "chosen": 0,
+      "sight": "",
+      "goodness": "",
+      "act": ""
+    },
+    "card": {},
+    "route": "single prompt",
+    "seconds": 8.2,
+    "cost": 0.000259145
+  }
+]

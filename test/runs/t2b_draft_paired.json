@@ -1,0 +1,32 @@
+[
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "belief": "Love means choosing between my wellbeing and my livelihood.",
+      "beauty": "The job that troubles you also provides income you need right now.",
+      "wisdom": "Love includes oneself and is nurturing. Joy can be found in exploring new possibilities.",
+      "truth": "You can care for yourself while taking steps to protect your income.",
+      "joy": "Exploring a future role that sparks your curiosity.",
+      "hook": "The job that feels so difficult also provides income you need right now. You don’t have to dismiss your wellbeing in order to protect your livelihood.",
+      "expanded": "You can care for yourself while taking steps to protect your income. Office politics can be exhausting, especially when leaving is not affordable. You may be able to make work a little more manageable while quietly exploring possibilities that interest you.",
+      "practise": "At work, keep conversations professional and make private, factual notes of troubling incidents, without including confidential information. When you have a little time, explore one role that interests you, without pressure to leave your job.",
+      "closing": "Your wellbeing and livelihood both matter."
+    }
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "The time in your days offers room for something you might enjoy, just for yourself.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise through exploring new possibilities.",
+      "truth": "Your worth does not depend on having a job or being needed by others.",
+      "joy": "The pleasure of listening to a song you enjoy, just for yourself.",
+      "hook": "Retirement can leave a painful space where work once stood. In these long days, there may also be room to discover what matters to you, beyond being needed.",
+      "expanded": "Your worth does not depend on having a job or being needed. Retirement can bring a real sense of loss, and it may take time to find a new rhythm. There may be room for connection and pleasure that belong to you, too.",
+      "practise": "Today, play a song you enjoy and give yourself those few minutes. If you can, tell someone you trust how empty the days have felt. A counsellor can also help if the feeling persists.",
+      "closing": "You are worthy, even when no one needs you."
+    }
+  }
+]

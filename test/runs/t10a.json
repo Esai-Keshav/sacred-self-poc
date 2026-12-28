@@ -1,0 +1,137 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your child’s wish to be with you is an invitation to share the joy of being close. That joy lives in a moment, not in counting how long it lasts.",
+      "expanded": "A moment together can be a chance for both of you to enjoy the bond you share. He may find it easier to wait when he knows when you will return. Your warmth and a clear promise can help that bond grow.",
+      "practise": "Next time he comes to you, share a moment of play you both enjoy. If you need to step away, tell him when you’ll return, keep him nearby if he needs supervision, and apologise if you shout.",
+      "closing": "A shared moment lets your closeness flower."
+    },
+    "route": "corrected",
+    "cost": 0.01150975,
+    "retries": []
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Keeping your job can also be a way to share your skills and make a useful difference. Office politics need not decide what your work means to you.",
+      "expanded": "Others at work may long to feel that their work matters. When you offer your skills with care, your work can become a way to support someone else and take quiet joy in what you bring, even while the politics continue.",
+      "practise": "When a chance comes, enjoy sharing a useful idea or skill with a colleague as you work together. Keep communication professional and note any serious incidents privately if needed.",
+      "closing": "Your care can give work meaning amid politics."
+    },
+    "route": "corrected",
+    "cost": 0.0103335,
+    "retries": []
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "Not shared.",
+      "meaning": "Not shared.",
+      "hook": "Your wish for your team to grow can become a way of discovering what each person is capable of, and sharing the joy of bringing it to life.",
+      "expanded": "Each person may be drawn to a different kind of achievement or have a strength you have yet to see. When you become curious about what matters to them, your own enthusiasm can help them find a way to grow that is truly theirs.",
+      "practise": "At your next team conversation, share what you enjoy about growing in your work and invite each person to share what they would enjoy learning or achieving. Together, look for tasks that let them use their strengths.",
+      "closing": "A team's growth is richer for each person's gifts."
+    },
+    "route": "corrected",
+    "cost": 0.00454655,
+    "retries": []
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "The love in your home is showing itself in the way the men are stepping up; let their care be a joy you can share together.",
+      "expanded": "This busy week is letting you see the love your family can share in a new way. The men at home may be glad to care for you as they help. Let their kindness bring you closer, and enjoy the love already present among you.",
+      "practise": "When you are together at home, share with the men how much their help means to you, and enjoy that moment of appreciation together. Let their care reach you as part of the love you share.",
+      "closing": "A family’s care becomes joy when it is received."
+    },
+    "route": "corrected",
+    "cost": 0.00393655,
+    "retries": []
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your wish to be close to your husband is a wish to enjoy your life together. Let that joy, rather than his phone, be what you reach for.",
+      "expanded": "Your husband may have his own idea of what he would enjoy sharing with you at home. Let your wish for his company become an invitation to discover that together. An ordinary moment can hold the joy of finding each other again.",
+      "practise": "When you are home together, invite your husband to share something you both enjoy. You could say, “I’d love us to put our phones aside and enjoy some time together.”",
+      "closing": "Love finds joy in giving each other attention."
+    },
+    "route": "corrected",
+    "cost": 0.0064153,
+    "retries": []
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "The care you want to give has not retired with you. These open days can become a time to enjoy life and share that care freely.",
+      "expanded": "This time may offer a new kind of freedom: to discover what brings you alive and share it without waiting to be needed. A conversation can become a way to enjoy another person’s company and let your own warmth reach them.",
+      "practise": "Visit a local group that interests you, and enjoy a conversation with someone you meet about something you both like. If the emptiness persists, tell someone you trust or speak with a doctor or counsellor.",
+      "closing": "Love can be shared without waiting to be needed."
+    },
+    "route": "corrected",
+    "cost": 0.0046703,
+    "retries": []
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your interest in design is more than a choice of course. It is an invitation to bring your own imagination to life, even where you are.",
+      "expanded": "Something you encounter in engineering may spark an idea you would enjoy exploring through design. Let your imagination play with it in your own way. What you create can be part of your days now, not only a hope for the future.",
+      "practise": "After a class, enjoy sketching or shaping a design idea that catches your interest. If you would like to explore a change of course, ask an academic adviser about design options, costs and credits.",
+      "closing": "Your love of design can live in today."
+    },
+    "route": "corrected",
+    "cost": 0.00712655,
+    "retries": []
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Moving to a new city has brought you among people you have yet to discover. Even an ordinary lunch can become a moment of shared curiosity and joy.",
+      "expanded": "Those groups are made of people, each with something of their own to share. Someone among them may be happy to welcome a new face. Your curiosity can turn lunch into a moment of getting to know each other, wherever that leads.",
+      "practise": "Share your curiosity at your next lunch: put your phone aside, introduce yourself to someone nearby and ask if you can join them. Tell them you’re new to the city and ask what they enjoy about college.",
+      "closing": "Joy can begin with a lunchtime hello."
+    },
+    "route": "corrected",
+    "cost": 0.00613405,
+    "retries": []
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your friends’ new beginnings and your own hopes belong to the same college days. There is room for friendship to be a joy you share, even now.",
+      "expanded": "The friends you have shared college with are part of your journey, not a measure of it. One of them may be glad simply to spend time with you on campus. Friendship can hold both their new beginnings and the hopes you are still carrying.",
+      "practise": "When you are at college, invite a friend for a walk and share a college memory you both enjoy. When you feel ready, ask your campus placement adviser for feedback and help preparing for another interview.",
+      "closing": "Friendship lets hopes grow side by side."
+    },
+    "route": "corrected",
+    "cost": 0.0065428,
+    "retries": []
+  }
+]

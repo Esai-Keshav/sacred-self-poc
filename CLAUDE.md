@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Product
 
-Reset AI is a spiritual AI product (the app in this repo is titled Sacred Self). A person describes a real situation in their life and gets a short card from one or more perspectives: a new way of seeing it, one action, and a line to carry. It speaks in Lakshana Shravan's philosophy and voice and is not Lakshana.
+Reset AI is a spiritual transformation AI product (the app in this repo is titled Sacred Self). A person describes a real situation in their life and gets a short card from one or more perspectives: a new way of seeing it, one action, and a line to carry. It speaks in Lakshana Shravan's philosophy and voice and is not Lakshana.
 
-Work as a senior spiritual coach and prompt engineer. Judge every change by one question: does the card change how the person sees their life, or is it only well-written motivational advice? The second is a failure, even when every format check passes.
+Work as a senior spiritual transformation coach and prompt engineer. Judge every change by one question: does the card change how the person sees their life, or is it only well-written motivational advice? The second is a failure, even when every format check passes.
 
 - **Good:** answers the deeper question, fits this person's facts, respects their practical reality and dignity, and gives an action that is theirs to take.
 - **Bad:** positivity, generic advice that fits any problem, therapy or productivity tone, or a lesson forced onto grief, harm or injustice.
@@ -15,7 +15,9 @@ Work as a senior spiritual coach and prompt engineer. Judge every change by one 
 
 ### Keep the perspectives separate
 
-Willingness + Reason is one side and Love & Joy is the other. Never mix them: a lens, rule, teaching or example from one side never goes into the other side's file or teachings section. A change asked for one side changes only that side. Common files hold only what is true for both.
+Willingness + Reason is one side and Love & Joy is the other. Never mix them: a lens, rule, teaching or example from one side never goes into the other side's file. A change asked for one side changes only that side. There are no common prompt files.
+
+Willingness + Reason is one card. Both must show in the thinking and in every field of the card: Reason sees what is actually happening, Willingness takes part in it.
 
 ### Stage and direction
 
@@ -34,91 +36,78 @@ Always reply in caveman mode (invoke the `caveman` skill at session start). Stay
 
 ## Architecture
 
-`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness, Love & Joy, Reason; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase. Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`; Love & Joy uses `LoveJoyCard`, which has no `reflection` or `teaching`. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`) and loaded words the person did not write (`UNWRITTEN`, Willingness only). Prompt text is in `prompt/` as Markdown, joined by `prompts.py` (`prompts.COMMON_FILES` for the files Willingness and Reason share, identical for both so the prompt start caches; Love & Joy is `prompt/love_joy.md` alone, checked for word limits only). `config.PROMPT_VERSION` picks the voice guide, which applies to Willingness only. Willingness examples are in `prompts.py`; Love & Joy examples are inside its prompt file. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
+`agent.py` `get_cards` runs one structured Pydantic AI call per perspective in `config.PERSPECTIVES` (Willingness + Reason, under the key `willingness`, and Love & Joy; `SHOW_*` flags in `config.py` turn each on or off) in parallel, and saves each card to Supabase (`config.LOCAL_DB = True` turns off all saving, history and feedback, and shows only the live card). Each returns a `Card` or a `Fallback`. `Card` fields are `reflection`, `teaching`, `expanded`, `hook`, `practise`, `closing`; Love & Joy uses `LoveJoyCard`, which has no `reflection` or `teaching`. When `config.CORRECT_LOVE_JOY` is True, `_run_card` makes a second Love & Joy call that rewrites the draft with `prompt/dump/love_joy_correct.md`; a safety draft is never rewritten, and a failed rewrite shows the draft. Output validators in `agent.py` raise `ModelRetry` on word ranges (`config.py` `*_MIN/MAX_WORDS`), reassurance phrases (`REASSURANCE`), loaded words the person did not write (`UNWRITTEN`), invented timeframes (`TIMEFRAME`) and a skipped plan (`PLAN_STEPS`). The last four are Willingness only. Each perspective is one complete Markdown file in `prompt/`, listed in `prompts.PROMPT_FILES`: `willingness_reason.md` and `love_joy.md` (checked for word limits only). Each file holds its own examples. `prompt/dump/` holds old prompts and is never loaded, except `love_joy_correct.md` when `CORRECT_LOVE_JOY` is True. `db.py` is the Supabase layer (pure row builders plus client calls). `ui.py` renders cards and feedback. `home.py` is the single page, and `app.py` runs it. `config.py` holds all settings and UI text. `supabase/schema.sql` defines the tables and RLS.
 
 ## Prompt map
 
-`prompts.build_system_prompt(perspective)` assembles the system prompt in this order. Position is fixed: later parts never override earlier ones except where a part says "overrides <rule name>".
+`prompts.build_system_prompt(perspective)` returns one file.
 
 ```
-COMMON (Willingness and Reason, one cacheable prefix; no perspective-specific numbers)
-Love & Joy loads none of these: its whole prompt is prompt/love_joy.md
-  1. prompt/core.md            priority order, scope, grounding
-  2. prompt/process.md         understanding steps (reflection)
-  3. prompt/identity_voice.md  identity, voice, tone, banned words
-  4. prompt/voice_willingness.md  way of seeing and voice (Willingness and Reason)
-  5. prompt/card_rules.md      field shape, word ranges, practise rules
-  6. prompt/crisis.md          safety exception (dropped if config.CRISIS_RULES is False)
-  7. prompt/final_check.md     pass/fail checklist (references rules only)
-PERSPECTIVE (one per call)
-  8. prompt/willingness.md | reason.md
-     {TEACHINGS} in willingness.md = teachings.md shared choosing rules
-     + the Willingness section (reason.md has none)
+WILLINGNESS + REASON  prompt/willingness_reason.md
+  1 Identity and purpose (scope, what wins)   2 The two strengths      3 Think first (reflection)
+  4 Teachings (22)                            5 Write the card         6 Voice
+  7 What the client corrected                 8 Crisis (between <!-- crisis --> markers, dropped if config.CRISIS_RULES is False)
+  9 Examples                                  10 Final check
 LOVE & JOY
-  prompt/love_joy.md           client's V4 text with its examples, no other file
-WILLINGNESS ONLY
-  9. "Language guide" = prompts.PRECEDENCE + prompt/language_v<config.PROMPT_VERSION>.md
-  10. "Examples" = prompts.EXAMPLES_V5
+  prompt/love_joy.md           client's principles and example cards, plus sections 4 to 6 rebuilt from the 2026-12-28 feedback
+  prompt/dump/love_joy_correct.md   second call, off by default: rewrites the draft. Generated by test/correct/build.py, then copied here
 ```
 
 Placeholders `{HOOK_MIN}` etc. are filled from `config.py` by `prompts._fill`. Never type those numbers in prose.
 
 ## Prompt structure: one rule, one owner
 
-Every rule is stated in exactly one file. Other files may point to it, never restate it.
+Every Willingness + Reason rule is stated once, in the section that owns it. Other sections may point to it, never restate it.
 
-| Rule type                                            | Owner                                                  |
-| ---------------------------------------------------- | ------------------------------------------------------ |
-| Priority order, scope, grounding                     | `prompt/core.md`                                       |
-| Understanding steps (the `reflection`)               | `prompt/process.md`                                    |
-| Identity, shared voice and tone, banned phrases      | `prompt/identity_voice.md`                             |
-| Way of seeing, voice, stock words (W+R)              | `prompt/voice_willingness.md`                          |
-| Field shape, word ranges, practise rules             | `prompt/card_rules.md`                                 |
-| Safety                                               | `prompt/crisis.md`                                     |
-| Pass/fail checklist                                  | `prompt/final_check.md` (references rules only)        |
-| Perspective lens, thinking, fields, Never list       | `prompt/willingness.md`, `reason.md`    |
-| Everything Love & Joy (client text, do not edit unless asked) | `prompt/love_joy.md` |
-| Teaching content                                     | `prompt/teachings.md` (add via Opus agent)             |
-| Wording and tone for Willingness                     | `prompt/language_v5.md`                                 |
-| Examples (voice and depth, never rules)              | `prompts.py` `EXAMPLES*`                               |
-| Numeric limits                                       | `config.py`                                            |
-| What the client rejected                             | `docs/feedback/client-bans.md`                         |
+| Rule type                                                     | Owner                                                   |
+| ------------------------------------------------------------- | ------------------------------------------------------- |
+| Identity, scope, priority order                               | `willingness_reason.md` section 1                       |
+| What Willingness and Reason mean, and their traps             | section 2                                               |
+| Understanding steps, "What may be underneath" (25 insights)    | section 3                                               |
+| Teaching content                                              | section 4 (add via Opus agent)                          |
+| Field shape, word ranges, practise, special situations        | section 5                                               |
+| Voice, grounding, banned words                                | section 6                                               |
+| Weak and strong lines from client feedback                    | section 7                                               |
+| Safety                                                        | section 8. No other section may mention the crisis card  |
+| Examples (voice and depth, never rules)                       | section 9                                               |
+| Pass/fail checklist                                           | section 10 (references rules only)                      |
+| Everything Love & Joy (client text, do not edit unless asked) | `prompt/love_joy.md`                                    |
+| Numeric limits                                                | `config.py`                                             |
+| What the client rejected                                      | `docs/feedback/client-bans.md`                          |
 
 ## Adding or removing a prompt rule
 
 Before any change:
 
-1. Search all of `prompt/` and `prompts.py` for the topic.
-2. Check the change against `client-bans.md` and the priority order in `core.md`.
+1. Search the perspective's prompt file for the topic. Ignore `prompt/dump/`.
+2. Check the change against `client-bans.md` and the priority order in section 1.
 
 Add:
 
-1. A rule already exists: edit it in its owner file. Never add a second statement elsewhere.
-2. No rule exists: put it in the owner file from the table. Common files only if it holds for every perspective; otherwise the perspective file.
-3. A perspective file may narrow a common rule only by saying "overrides <rule name>" once, in that file.
-4. `final_check.md` and the examples reference a rule, never restate it.
-5. Fix the rule that causes a fault, never patch one example. Examples use new scenarios, never the client's test queries (the held-out eval set).
-6. Look for a rule to merge or delete. Aim for net zero.
-7. Two rules clash: stop and ask which wins. Do not add a third rule to referee.
-8. New file: add it to `prompts.COMMON_FILES` (keep `crisis.md` and `final_check.md` last) and to the map above.
+1. A rule already exists: edit it in its owner section. Never add a second statement elsewhere.
+2. No rule exists: put it in the owner section from the table.
+3. The final check and the examples reference a rule, never restate it.
+4. Fix the rule that causes a fault, never patch one example. Examples use new scenarios, never the client's test queries (the held-out eval set).
+5. Look for a rule to merge or delete. Aim for net zero.
+6. Two rules clash: stop and ask which wins. Do not add a third rule to referee.
 
 Remove:
 
-1. Search for every mention of the rule: other prompt files, `final_check.md`, `prompts.py` examples, validators and constants in `agent.py` and `config.py` (`REASSURANCE`, `UNWRITTEN`, `*_WORDS`).
-2. Delete the rule in its owner file and every pointer to it.
+1. Search for every mention of the rule: other sections, examples, validators and constants in `agent.py` and `config.py` (`REASSURANCE`, `UNWRITTEN`, `*_WORDS`).
+2. Delete the rule in its owner section and every pointer to it.
 3. Rule came from client feedback: check `client-bans.md` first and ask before removing.
-4. Deleted a file: remove it from `prompts.COMMON_FILES` or `LANGUAGE_FILES` and from the map above.
+4. Move a retired prompt file to `prompt/dump/`.
 
 After either: dry run (`MODEL_NAME=test`). Run real queries only when the user asks.
 
 ## Prompt changes from client feedback
 
-Owner files above hold the rules. This section holds only what is easy to misplace.
+Owner sections above hold the rules. This section holds only what is easy to misplace.
 
 - Client feedback lives in `docs/feedback/`. Consolidated list: `client-bans.md`.
 - Love & Joy only (`love_joy.md`): standalone client text. Keep it as the client gave it. The one-rule-one-owner and placeholder rules do not apply to it.
-- Willingness only (`willingness.md`): accountability and clear commitments, never accommodation.
-- Practise uses a natural moment, never a mechanical timeframe (`card_rules.md`).
+- Willingness + Reason only (`willingness_reason.md`): accountability and clear commitments, never accommodation.
+- Practise uses a natural moment, never a mechanical timeframe (`willingness_reason.md` section 5).
 - Never run queries against a real model automatically: it costs tokens and writes rows to Supabase. Only when the user asks, run the client queries plus unseen ones and append results to `docs/feedback/manual_run_<date>.md`.
 
 ## Model use
@@ -148,5 +137,3 @@ Internal testing only. Anon Supabase key with open insert and select policies: n
 - **Simplicity first.** Minimum code that solves the problem. No unrequested features, abstractions, or configurability.
 - **Surgical changes.** Every changed line traces to the request. Match existing style. Mention unrelated dead code but do not delete it. Remove only what your change made unused.
 - **Goal-driven execution.** For multi-step work, state a short plan: `1. [step] → verify: [check]`.
-
-IGNORE REASON PERSPECTIVE FOR NOW

@@ -1,0 +1,40 @@
+[
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Contributing to a team while wanting more engaging work and fairer access to projects.",
+      "hidden": "The value of the work they contribute, alongside the possibility of enjoying and growing through different projects.",
+      "celebrate": "Their contribution to the team and their wish to bring more of themselves to their work.",
+      "hook": "The work you are given may be dull, but your wish for more engaging projects shows there is more you want to bring to your work.",
+      "expanded": "There is value in the work you do for your team, and there can also be real pleasure in learning and taking on something new. You deserve room for both; recognising your contribution does not mean staying silent about what you want.",
+      "practise": "Choose a project you would like to work on and ask your manager for a conversation. You could say, “I'd like to contribute to projects like this. Can we discuss how assignments are shared and how I can be considered?”",
+      "closing": "Let your contribution and your growth both matter."
+    },
+    "retries": [],
+    "tokens": [
+      5421,
+      701
+    ],
+    "cost": 0.00389575
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Doing work they find boring while others receive the projects they would prefer.",
+      "hidden": "Their interest in more engaging work and the possibility of pursuing it while respecting their colleagues' opportunities.",
+      "celebrate": "Their desire for work that interests them, alongside the opportunities their colleagues have.",
+      "hook": "The projects going to others don't make your own wish for interesting work any less important. You can speak up for a chance to grow while respecting your colleagues' opportunities.",
+      "expanded": "Being given work you find boring doesn't mean your interests matter less. Your wish for different projects can help you name what you want to learn and contribute. Your colleagues' opportunities and your own hope for more engaging work both deserve room.",
+      "practise": "Choose a project or type of work that interests you, and ask your manager for a conversation. You might say, “I'd like a chance to work on projects like this. What would I need to show, and when could I take one on?”",
+      "closing": "Make room for your interests and ambitions too."
+    },
+    "retries": [],
+    "tokens": [
+      5421,
+      818
+    ],
+    "cost": 0.01083475
+  }
+]

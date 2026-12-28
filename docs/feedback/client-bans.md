@@ -43,3 +43,6 @@ The user asked for one list of everything the client said to avoid. Sources are 
 28. **Context detail dropped.** E.g. a partner away who leaves the load on the user.
 29. **Generic reasoning.** "Every child is different" with no plausible cause named.
 30. **Instruction instead of discovery, and closing reusing the hook's image.**
+
+## Love & Joy (client, 2026-12-28)
+31. **Joy found outside the experience.** Example: "Make a little time for something you enjoy" to a student pressed about marks. Discover the joy that pressure has overshadowed within the experience itself, here learning. Reassurance ("You matter, whether or not you come first") does not replace this. (2026-12-28-client.md)

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving attention until my child is fully satisfied.",
+      "beauty": "Your child keeps turning toward you; that reaching is a living thread of closeness between you.",
+      "wisdom": "Love is nurturing and supportive. Joy arises through meaningful relationships.",
+      "truth": "Your child can learn the rhythm of closeness through repeated, dependable moments with you.",
+      "joy": "A small, fully present ritual you both enjoy, such as a story or a game.",
+      "hook": "Your child keeps turning toward you; that reaching is a living thread of closeness. Love need not mean being available every moment to be real.",
+      "expanded": "Your child can learn the rhythm of closeness through repeated, dependable moments with you. He may be looking for the reassurance of knowing when your shared time will come. A small ritual can make ordinary minutes feel warm and memorable for both of you.",
+      "practise": "Set a daily “just us” time for a story or play; then say when you’ll return to your task and when you’ll be available again. Use a timer if helpful. After shouting, repair simply: “I’m sorry I shouted. I love being with you.”",
+      "closing": "Closeness grows through steady moments."
+    },
+    "retries": [],
+    "tokens": [
+      6657,
+      1815
+    ],
+    "cost": 0.001736475
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means his attention should come without my having to ask.",
+      "beauty": "Your wish to share ordinary moments with your husband is already a tender part of your love.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your wish for closeness is love already; it can reach him as an invitation to share ordinary moments, not only as anger at the phone.",
+      "joy": "Sharing a cup of tea together with your phones set aside.",
+      "hook": "Your wish to share ordinary moments with your husband is a tender part of your love; his phone need not become the measure of that love.",
+      "expanded": "The phone has become tied to the closeness you hope to share, but your wish for togetherness is already an expression of love. He may not realise how much this affects you; a warm, specific invitation may help him see the kind of moment you miss and would cherish together.",
+      "practise": "At a calm moment, tell him you miss feeling connected and invite him to share tea for fifteen minutes with both phones aside. If he brushes it aside again, calmly say that shared time matters to you and suggest agreeing on a time together.",
+      "closing": "Let your love invite a moment of closeness."
+    },
+    "retries": [],
+    "tokens": [
+      6645,
+      1922
+    ],
+    "cost": 0.00104316
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed through work.",
+      "beauty": "Retirement has opened unclaimed hours that can become yours to shape.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in discovering potential and meaningful relationships.",
+      "truth": "1. Retirement can leave a painful gap when work once gave your days structure and purpose.\n2. Your worth was never created by being needed at work; it is already yours.\n3. These open hours can become a place where new interests and chosen bonds take root.\nChosen: Work may have ended, but your capacity for connection, care, and discovery can keep unfolding in freely chosen ways.",
+      "joy": "A warm conversation and the pleasure of discovering one activity you might enjoy.",
+      "hook": "Retirement has opened hours that belong to you. Your worth was never made by being needed at work; these hours can hold new connections and discoveries.",
+      "expanded": "A work role can end while your capacity for connection, care, and discovery keeps unfolding. Perhaps someone in your life would welcome your company, or a new interest may draw you toward people. Try letting one small, chosen connection bring warmth to the week.",
+      "practise": "This week, choose one small recurring point of connection—a class, local group, visit, or call—and give it a try. Notice what feels enlivening, without needing it to become a new job.",
+      "closing": "Your capacity to connect is still unfolding."
+    },
+    "retries": [],
+    "tokens": [
+      6628,
+      1994
+    ],
+    "cost": 0.00182235
+  }
+]

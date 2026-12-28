@@ -1,0 +1,8 @@
+[
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "error": "UnexpectedModelBehavior: Exceeded maximum output retries (8)",
+    "cost": null
+  }
+]

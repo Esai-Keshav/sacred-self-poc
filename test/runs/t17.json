@@ -1,0 +1,118 @@
+[
+  {
+    "name": "promoted",
+    "question": "I have worked in the same company for five years. My junior got promoted before me. I don't feel like giving my best anymore.",
+    "card": {
+      "experience": "Working at the same company for five years and seeing a junior colleague promoted first.",
+      "hidden": "The satisfaction that can be found in their own work, and the possibility of recognising another person's progress without setting aside their own hopes.",
+      "celebrate": "The five years they have spent working, and their wish to grow in their career.",
+      "hook": "Seeing your junior promoted first can make your own work feel unseen. Their step forward need not take away the value of the five years you have given.",
+      "expanded": "There can be a quiet satisfaction in remembering a piece of work you felt good about, even when a promotion has gone to someone else. Your junior may be happy about this step; your own wish to grow matters just as much.",
+      "practise": "When you next work on a task, notice one part you can take satisfaction in, without forcing yourself to feel motivated. When ready, ask your manager what criteria apply for promotion, and what specific steps and timeline could support your growth.",
+      "closing": "Their step forward need not erase your journey."
+    },
+    "retries": [],
+    "tokens": [
+      5552,
+      720
+    ],
+    "cost": 0.0040345
+  },
+  {
+    "name": "exam",
+    "question": "I am preparing for a government exam for the third time. My friends all have jobs now. I sit with my books but my mind is not there.",
+    "card": {
+      "experience": "Preparing for a government exam for the third time while friends have jobs and concentration is difficult.",
+      "hidden": "The satisfaction of learning and understanding something, which comparison and difficulty concentrating may have overshadowed.",
+      "celebrate": "The chance to learn and pursue an exam that matters to them, without their path having to look like their friends' paths.",
+      "hook": "While your friends have jobs, your third attempt gives you another chance to learn and pursue an exam that matters to you, on your own path.",
+      "expanded": "There can be a quiet pleasure in understanding something that felt difficult before. Your friends’ jobs don’t take that moment away from you. You can care about where they are and still give yourself room to learn at your own pace.",
+      "practise": "The next time you open your books, choose one small topic and give it ten minutes. Notice anything that becomes clearer, without judging yourself if your mind wanders. Then take a short break and decide what feels possible next.",
+      "closing": "Let learning be yours, not a race with friends."
+    },
+    "retries": [],
+    "tokens": [
+      5556,
+      864
+    ],
+    "cost": 0.0047595
+  },
+  {
+    "name": "failed",
+    "question": "I failed two subjects this semester. I have not told my parents. They are paying my fees with a loan.",
+    "card": {
+      "experience": "Studying with the support of parents who are paying the fees through a loan, while facing two failed subjects.",
+      "hidden": "The chance to learn and the support that makes studying possible may be hard to see amid the results and concern about the loan.",
+      "celebrate": "The opportunity to study and the support the parents have already given, without overlooking the financial responsibility.",
+      "hook": "Failing two subjects does not erase the chance to learn that your parents are helping you pursue. Their support can be part of finding your next step.",
+      "expanded": "There can be comfort in knowing your parents have made it possible for you to study. That support has value beyond this semester’s results. The loan is a real responsibility, and you do not have to pretend these results are easy to share.",
+      "practise": "Check with your college about retakes, deadlines and any fees. Then choose a calm time to tell your parents the results and what you have learned about your options. You could ask a teacher or counselor to help you prepare.",
+      "closing": "Let their support help you find your way."
+    },
+    "retries": [],
+    "tokens": [
+      5548,
+      899
+    ],
+    "cost": 0.0049245
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "experience": "Finding a direction of their own while studying engineering and wanting to study design.",
+      "hidden": "The pleasure of exploring design and discovering what draws them to it, hidden by disappointment and comparison.",
+      "celebrate": "Their wish to study design and their willingness to notice that their current course does not interest them.",
+      "hook": "Being in engineering hasn't erased your wish to study design. That wish is worth listening to, even if your next step isn't clear right now.",
+      "expanded": "There can be joy in imagining something you would like to design and noticing what draws you to it. Your friends may seem happy in their courses, but their paths don't have to determine what is right for you.",
+      "practise": "This week, spend a little time on a design idea that interests you. If you can, ask a college adviser about switching courses or other routes, including fees, time and transfer credits. If you feel ready, tell your parents what studying design means to you.",
+      "closing": "Your interest deserves room to find its way."
+    },
+    "retries": [
+      "The hook has 24 words. Write it in 25-30 words."
+    ],
+    "tokens": [
+      12105,
+      1182
+    ],
+    "cost": 0.00798105
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "experience": "Seeking a first job while sharing college life with friends whose placements have come sooner.",
+      "hidden": "The chance to recognize their own effort and stay connected to friends without hiding their disappointment.",
+      "celebrate": "The effort they have put into attending five interviews, while honoring how difficult the rejections feel.",
+      "hook": "Five rejections can make your friends’ celebrations hard to join, yet those five interviews also show the effort you have already put into your own future.",
+      "expanded": "There can be a quiet satisfaction in recognizing the effort you put into those five interviews, even though the results hurt. You can care about your friends and feel disappointed for yourself at the same time. You don’t have to pretend to celebrate.",
+      "practise": "When you return to college, give yourself permission to take a break from celebrations. Consider telling a trusted friend, “I care about you, and I’m finding the placement news hard.” You could also ask your placement office for interview practice or application feedback.",
+      "closing": "Your friends’ success does not erase your own efforts."
+    },
+    "retries": [],
+    "tokens": [
+      5557,
+      746
+    ],
+    "cost": 0.00417075
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "experience": "Starting college in a new city and wanting to find a sense of belonging among other students.",
+      "hidden": "The possibility of enjoying small moments of connection as they gradually get to know people, even though lunch feels lonely now.",
+      "celebrate": "Their wish for connection, and the openness to friendship that is still there beneath the effort to look busy.",
+      "hook": "The lunch you spend hiding behind your phone may also hold a wish to belong. That wish is something to welcome, not something you need to hide.",
+      "expanded": "There can be a quiet warmth in sharing even a few minutes with someone new: a simple hello, a seat offered, a little conversation. Those connections can take time, especially in a new city. You don't need to pretend you aren't hoping for one.",
+      "practise": "At your next lunch, if it feels comfortable, put your phone down for a few minutes and say hello to someone nearby. You could invite a classmate to sit with you another day. There's no need to rush a friendship.",
+      "closing": "Your wish for connection can be gently welcomed."
+    },
+    "retries": [],
+    "tokens": [
+      5555,
+      805
+    ],
+    "cost": 0.00446325
+  }
+]

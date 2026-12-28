@@ -1,0 +1,56 @@
+[
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "hook": "Your interest in design is a beautiful way of seeing possibilities. It is yours to enjoy now, without measuring it against the happiness you see in your friends.",
+      "expanded": "Even in engineering, you can bring that eye to an idea and play with how you might express it. Your friends’ happiness can live alongside your own delight in design. There is room for each of you to be drawn to something different.",
+      "practise": "When you talk with an academic adviser, share what draws you to design and ask how you might explore it in your studies or through a transfer, including costs and credits. Let your curiosity lead the conversation.",
+      "closing": "Joy in design can grow wherever you learn."
+    },
+    "draft": {
+      "hook": "Your wish to study design is still yours, even while your engineering classes leave you uninterested. Your friends’ happiness does not mean you have missed your own path.",
+      "expanded": "Your interest in design deserves care, even while you are studying engineering. Seeing your friends enjoy their courses can make this feel harder. There may be ways to explore design within or beyond your current course, without deciding your whole future today.",
+      "practise": "This week, spend a little time on a design activity that interests you, simply to explore it. If you can, ask an academic adviser about design options, including transfers, costs and credits, before making any decisions.",
+      "closing": "Your path can make room for what interests you."
+    },
+    "cost": 0.011960849999999999,
+    "wait": 39
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "hook": "Your new college is full of people whose lives you have yet to discover. You can enjoy meeting them without having to find a whole group at once.",
+      "expanded": "The people around you each have a world you have yet to discover, and you have a new chapter to share too. A lunch conversation can be a chance to enjoy learning about one another, just as you are, right there at college.",
+      "practise": "At your next lunch, if you wish, put your phone aside and greet someone nearby. You could say, “I’m new here. May I join you?” Ask something you would like to know about them, and share a little about yourself too.",
+      "closing": "Joy can begin at a table of new faces."
+    },
+    "draft": {
+      "hook": "Eating lunch alone can feel painfully visible, but it says nothing about your worth. The possibility of friendship is still here, even if you haven't found your people yet.",
+      "expanded": "You belong at college just as you are, whether or not you've found a group. It makes sense to reach for your phone when you feel exposed. Someone may welcome a conversation, and a small moment of connection can be enjoyable without having to become anything more.",
+      "practise": "At your next lunch, if it feels comfortable, put your phone aside for a few minutes and say hello to someone nearby. You could mention that you're new and ask to join them, without putting pressure on yourself to make a friend immediately.",
+      "closing": "You belong, even before you find your people."
+    },
+    "cost": 0.0101846,
+    "wait": 34
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "hook": "The friendship you share at college can hold both your friends’ new beginnings and your own hopes for work, without either having to set the pace for the other.",
+      "expanded": "Their celebrations are one part of college life; the friendship you share can also make room for your own hopes. You can let a friend know what you are reaching for and perhaps find joy in taking a next step together.",
+      "practise": "When you next see a friend at college, share what you hope for and invite them to explore your next step with you. You might also ask a placement adviser, if available, for interview feedback.",
+      "closing": "Friendship lets each dream have its own time."
+    },
+    "draft": {
+      "hook": "Five rejections can hurt deeply, especially while your friends celebrate. Your college friendships can still hold room for you, and your worth is not decided by an offer.",
+      "expanded": "Your worth is not measured by when a company says yes. You don’t have to feel happy about the placements or pretend the rejections don’t hurt. A friend may welcome an honest conversation, leaving room for your friendship beyond this moment.",
+      "practise": "Tell a friend you trust, “I’m finding these rejections hard. Could we spend some time together without talking about placements?” When you’re ready, ask your campus placement adviser for feedback and help preparing for your next interview.",
+      "closing": "Your worth isn’t waiting for an offer."
+    },
+    "cost": 0.013215850000000001,
+    "wait": 42
+  }
+]

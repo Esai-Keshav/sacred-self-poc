@@ -1,0 +1,62 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent alongside a son as he learns.",
+      "hidden": "The chance to know your son and share in his discoveries, hidden by worry about studying.",
+      "asking": "How do I get my son to study?",
+      "deeper": "Who is my son beyond how much he studies?",
+      "hook": "Your son is a person to know and enjoy, not just a student to keep on track. His learning is also a chance to discover things together.",
+      "expanded": "Worry about his studies may make it hard to see the person behind the schoolwork. Getting to know what interests him and how he experiences learning is a way of sharing his world. His studies matter, and so does your relationship.",
+      "practise": "At a calm time, tell your son you want to understand how studying feels for him, and listen without rushing to fix it. Appreciate your wish to support him. Together, choose one small next step; his teacher may also help if needed.",
+      "closing": "Your son is someone to discover and cherish."
+    },
+    "retries": [],
+    "tokens": [
+      6083,
+      843
+    ],
+    "cost": 0.00465085
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Doing work while wanting projects that are more engaging.",
+      "hidden": "The desire to be engaged in work and contribute to projects that interest them, hidden by the disappointment of their current assignments.",
+      "asking": "Why do others get the good projects while I get the boring work?",
+      "deeper": "What does my wish for better projects tell me about the work I want to do?",
+      "hook": "Your wish for the good projects tells you something worth noticing: you care about finding work that interests you, and that interest is worth taking seriously.",
+      "expanded": "There is joy in recognising what draws you to your work: you want to be engaged, not just get through the tasks. Watching others receive the projects you want can hide that interest. It deserves a fair hearing, too.",
+      "practise": "Before your next conversation with your manager, appreciate your interest in more engaging work. Name a project you would like to work on and say, “I’d love a chance to contribute to something like this. Your support in finding an opportunity would help.”",
+      "closing": "Your interest in engaging work deserves your attention."
+    },
+    "retries": [],
+    "tokens": [
+      6095,
+      868
+    ],
+    "cost": 0.01192725
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "card": {
+      "experience": "Sharing a life with her husband, including caring for their children and managing bills.",
+      "hidden": "The chance to know and share each other's thoughts and feelings within their life together, hidden by the focus on practical matters.",
+      "asking": "Why do we only talk about bills and the children?",
+      "deeper": "Who are we to each other beyond our responsibilities?",
+      "hook": "When your conversations turn to bills and the children, you are still two people sharing a life, each with your own thoughts and feelings worth knowing and sharing.",
+      "expanded": "Talking about bills and the children is part of sharing a life, and it takes attention. Those conversations may leave little room to hear about each other as people. Your own thoughts and feelings matter alongside his; both deserve space.",
+      "practise": "The next time you talk, notice and value your wish for conversation beyond practical matters. You might tell him, “I'd love a few minutes to talk about how we're each feeling. That time with you would mean a lot to me.”",
+      "closing": "You are two people worth knowing and understanding."
+    },
+    "retries": [],
+    "tokens": [
+      6090,
+      884
+    ],
+    "cost": 0.0048646
+  }
+]

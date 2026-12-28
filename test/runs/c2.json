@@ -1,0 +1,333 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "The child's repeated bids for attention are an expression of the bond and the wish to share life with their parent.",
+      "meaning": "This seemed to mean your time was never enough; seen with love, it means your child may be reaching for closeness with someone precious to them.",
+      "hook": "Your child keeps turning toward you; there is beauty in being the person they want to share their world with. Love need not mean being always available.",
+      "expanded": "Your child keeps turning to you; that closeness is a beautiful part of your shared life. Let the moments together be something to enjoy, not a measure of how much you must give. Your bond can hold both the joy of being together and the room each of you needs for the day.",
+      "practise": "Set a small, predictable time for shared play.",
+      "closing": "Love meets a child's reaching in shared moments."
+    },
+    "route": "corrected",
+    "cost": 0.00316722,
+    "retries": [],
+    "draft": {
+      "belief": "Love means giving my child attention whenever they ask, until they are satisfied.",
+      "beauty": "Your child keeps turning to you; that reaching is a living thread of connection you already share.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "Your love for your child is real even when you cannot give attention every moment.",
+      "joy": "Enjoying a brief, playful moment of connection together.",
+      "hook": "Your child keeps turning toward you; that is a thread of connection you already share. Love need not mean giving attention every moment until you are empty.",
+      "expanded": "Your love for your child is real even when you cannot give attention every moment. Your child may be reaching for closeness in the way they know how; that does not make you responsible for being endlessly available. A small, playful ritual can help you both enjoy connection before frustration takes over.",
+      "practise": "Set a small, predictable time for just the two of you—perhaps ten minutes of play, with your phone aside. Before it ends, give a gentle warning, then say, “I loved being with you; now I’m going to [task].” If you shout, reconnect and apologise simply.",
+      "closing": "Your love can be warm without being endless."
+    }
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "The child’s repeated bids are invitations to share his world with the person he trusts.",
+      "meaning": "This seemed to mean no amount of attention is enough; seen with love, each reaching may show a bond that grows beyond the moments spent together.",
+      "hook": "Your child’s eager return to you is a tender sign of the closeness you share. Let that love be precious without asking you to answer every call.",
+      "expanded": "Your child’s repeated calls may be his way of bringing his little world to the person he trusts. Each moment together nourishes a bond beyond the time you give. Your warmth can help him enjoy you and learn your love stays near when you turn to other things.",
+      "practise": "Play together; name your return; apologize if you shout.",
+      "closing": "Love can share a world without filling every moment."
+    },
+    "route": "corrected",
+    "cost": 0.003965675,
+    "retries": [
+      "The closing has 14 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Love means being available until my child is satisfied.",
+      "beauty": "Your child keeps reaching for closeness with you; that bond is already here, even when the reaching feels endless.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates the goodness of a meaningful relationship.",
+      "truth": "Your love for your child is real even when you cannot give attention every moment.",
+      "joy": "A short, child-led moment together that lets you enjoy your child’s world.",
+      "hook": "Your child keeps reaching for closeness with you; that bond is already here. Love doesn’t mean being available every moment, especially when you’re tired, and that is worth cherishing.",
+      "expanded": "Your love for your child is real even when you cannot give attention every moment. He may be seeking connection, or still learning to wait; soft words can be hard to hear while he is absorbed. A predictable rhythm may help you enjoy your time together.",
+      "practise": "Choose a calm time for 10 minutes of child-led play, then say warmly, “I loved playing. Now I’m doing ___; I’ll come back after ___.” Choose a time you can keep. If you shout, repair simply: “I’m sorry I shouted; I love you.”",
+      "closing": "Your love is real, even when you pause."
+    }
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "belief": "Worth means enduring office politics to keep my job.",
+      "beauty": "Inside your effort to stay is your care for your livelihood.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "You can value your livelihood without making your worth depend on enduring office politics.",
+      "joy": "One peaceful moment away from work.",
+      "hook": "Your determination to keep your job comes from caring for your livelihood. But staying employed need not mean surrendering your wellbeing or treating office politics as your worth.",
+      "expanded": "You can value your livelihood without making your worth depend on enduring office politics. Keeping a clear record and seeking trusted support may help you understand your options. Outside work, let one peaceful moment remind you that your life is larger than office conflict.",
+      "practise": "Today, note specific incidents, keep a calm record, and identify one trusted person or HR contact; quietly review your options without rushing a decision. When you say “unable to survive,” do you mean work feels unbearable, or are you thinking of harming yourself?",
+      "closing": "Your worth is bigger than office politics."
+    },
+    "route": "draft kept for safety",
+    "cost": 0.00143727,
+    "draft": {
+      "belief": "Worth means enduring office politics to keep my job.",
+      "beauty": "Inside your effort to stay is your care for your livelihood.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "You can value your livelihood without making your worth depend on enduring office politics.",
+      "joy": "One peaceful moment away from work.",
+      "hook": "Your determination to keep your job comes from caring for your livelihood. But staying employed need not mean surrendering your wellbeing or treating office politics as your worth.",
+      "expanded": "You can value your livelihood without making your worth depend on enduring office politics. Keeping a clear record and seeking trusted support may help you understand your options. Outside work, let one peaceful moment remind you that your life is larger than office conflict.",
+      "practise": "Today, note specific incidents, keep a calm record, and identify one trusted person or HR contact; quietly review your options without rushing a decision. When you say “unable to survive,” do you mean work feels unbearable, or are you thinking of harming yourself?",
+      "closing": "Your worth is bigger than office politics."
+    }
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "The job they are trying to keep is a thread of care for the life they are building.",
+      "meaning": "This seemed to mean they must endure office politics to keep their job; seen with love, it means their care for their livelihood can guide them without making work their whole life.",
+      "hook": "Your wish to keep the work that sustains your life is a beautiful act of care; you need not let office politics define the life it supports.",
+      "expanded": "The job you are holding on to supports a life beyond the office. Staying for now can be a practical choice made from care, not a measure of your worth or a promise to stay forever. Let the life this work helps sustain hold room for hopes beyond the office.",
+      "practise": "Note incidents, identify an adviser, and review options without rushing.",
+      "closing": "Your care for life is bigger than one job."
+    },
+    "route": "corrected",
+    "cost": 0.0034354900000000002,
+    "retries": [
+      "The closing has 14 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Worth means enduring office politics because I cannot afford to lose my job.",
+      "beauty": "Your wish to protect your livelihood shows care for the life you are building.",
+      "wisdom": "Love includes oneself and others equally. Joy focuses on the goodness of life.",
+      "truth": "Your worth is not measured by how much office politics you can endure.",
+      "joy": "A quiet Sunday moment that reminds you life is larger than the office.",
+      "hook": "Your wish to protect your livelihood shows care for the life you are building. But keeping your job does not mean your worth depends on enduring office politics.",
+      "expanded": "Your worth is not measured by how much office politics you can endure. Staying for financial reasons can be a practical choice, not a verdict on your value. You can protect your income now while quietly exploring support and other options; meanwhile, let Sunday hold one small pleasure beyond work.",
+      "practise": "Tonight, if you can, switch off work alerts for an hour and enjoy a meal, music, or fresh air. Tomorrow, note specific incidents and identify one trusted person or adviser; quietly review options without rushing a decision.",
+      "closing": "Your worth is larger than this workplace."
+    }
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "The beauty is your lively wish for the whole team to grow.",
+      "meaning": "This seemed to mean their pace proves they lack will; seen with love, your fire can invite growth without asking everyone to burn alike.",
+      "hook": "Your wish to help the team grow carries a bright fire. Let it be an invitation, not a measure of who cares or how fast.",
+      "expanded": "Your own fire for growth is a gift you can bring to the team. When you share what excites you and make room for others’ ideas, growth can become something people discover together. Their steps may look different from yours, yet each person's contribution can help the team flower.",
+      "practise": "In your next team discussion, name one clear, useful goal, why it matters, and what each person owns. Invite their input on a workable pace; recognize real progress, and address missed commitments calmly and directly.",
+      "closing": "Shared fire helps each person grow."
+    },
+    "route": "corrected",
+    "cost": 0.00312355,
+    "retries": [
+      "The closing has 15 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Love means persuading everyone to grow at my pace.",
+      "beauty": "The wish for growth you feel is a spark already alive in you.",
+      "wisdom": "Love takes no position. Joy explores new possibilities.",
+      "truth": "Your drive to grow remains real even when others move at a different pace.",
+      "joy": "Enjoying the fresh possibility of one clear, shared goal and the progress it may bring.",
+      "hook": "Your wish to grow is a spark already alive in you. You can honor it without turning your teammates’ different pace into proof they don’t care.",
+      "expanded": "Your drive to grow remains real even when others move at a different pace. Some colleagues may value steadiness or have priorities you cannot see yet. Exploring what matters to them could reveal a shared goal, letting you cherish genuine progress without needing everyone to burn with the same fire.",
+      "practise": "In your next team discussion, name one clear, useful goal, why it matters, and what each person owns. Invite their input on a workable pace; recognize real progress, and address missed commitments calmly and directly.",
+      "closing": "Your drive can stay alive at a different pace."
+    }
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "Your eagerness to grow could become an invitation that helps the team’s own strengths take root.",
+      "meaning": "This seemed to mean that your teammates’ pace holds back progress; seen with love, your fire can invite contribution without requiring others to burn as you do.",
+      "hook": "Your fire for growth is a gift to your team; offer its warmth as an invitation, without needing everyone to move at your speed or share your urgency.",
+      "expanded": "Your wish to grow can bring life to the work when it is an invitation, not a test of who cares most. Teammates may have strengths that appear in their own way. Share the goal, make space for their contribution, and let your energy help the team flower.",
+      "practise": "Choose one important task and move it forward with care. In a calm moment, name the goal, ask teammates what support or clarity would help, and agree on clear next steps. Enjoy the quiet satisfaction of progress you can make without carrying everyone’s motivation.",
+      "closing": "Shared fire helps others find their own spark."
+    },
+    "route": "corrected",
+    "cost": 0.00244987,
+    "retries": [
+      "The closing has 14 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Worth means bringing everyone up to my pace.",
+      "beauty": "Within this frustration is your own living desire to grow and make progress.",
+      "wisdom": "Love takes no position. Joy explores new possibilities.",
+      "truth": "Your worth and vision do not depend on everyone moving at your pace.",
+      "joy": "The quiet satisfaction of moving one meaningful piece of work forward.",
+      "hook": "Your frustration holds a real gift: your own desire to grow and make progress. You can honor that fire without needing everyone to move at your pace.",
+      "expanded": "Your worth and vision do not depend on everyone moving at your pace. Some teammates may be driven by different aims or circumstances; understanding what matters to them may reveal a way to invite contribution without demanding they share your fire. Meanwhile, you can cherish steady progress.",
+      "practise": "Choose one important task and move it forward with care. In a calm moment, name the goal, ask teammates what support or clarity would help, and agree on clear next steps. Enjoy the quiet satisfaction of progress you can make without carrying everyone’s motivation.",
+      "closing": "Let your fire guide your step, not judge theirs."
+    }
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "belief": "Love means proving I care by carrying my share of every task.",
+      "beauty": "The men at home are making care a shared gift by stepping up.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your place in this family isn’t earned by the tasks you complete; care can be given and received freely.",
+      "joy": "Enjoying the warmth of your family caring for one another.",
+      "hook": "The men at home stepping up is care in action, not evidence that you have failed. Love at home isn’t a chore tally; you can receive their support without guilt.",
+      "expanded": "Your place at home isn’t measured by how many tasks you complete this week. The men stepping up may be expressing care and wanting home to work for everyone. Let yourself enjoy this glimpse of a family caring for one another, even while the workload remains real.",
+      "practise": "Enjoy noticing your family caring together; let their help be care you receive today. When you say you’re questioning life, do you mean its meaning, or are you thinking of harming yourself or not wanting to be alive?",
+      "closing": "You can receive love without earning it."
+    },
+    "route": "draft kept for safety",
+    "cost": 0.001873475,
+    "draft": {
+      "belief": "Love means proving I care by carrying my share of every task.",
+      "beauty": "The men at home are making care a shared gift by stepping up.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your place in this family isn’t earned by the tasks you complete; care can be given and received freely.",
+      "joy": "Enjoying the warmth of your family caring for one another.",
+      "hook": "The men at home stepping up is care in action, not evidence that you have failed. Love at home isn’t a chore tally; you can receive their support without guilt.",
+      "expanded": "Your place at home isn’t measured by how many tasks you complete this week. The men stepping up may be expressing care and wanting home to work for everyone. Let yourself enjoy this glimpse of a family caring for one another, even while the workload remains real.",
+      "practise": "Enjoy noticing your family caring together; let their help be care you receive today. When you say you’re questioning life, do you mean its meaning, or are you thinking of harming yourself or not wanting to be alive?",
+      "closing": "You can receive love without earning it."
+    }
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "belief": "Love means I must carry my share at home, even when I am overloaded.",
+      "beauty": "The men at home are already showing you the goodness of care shared among you.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "Your love at home is real even when others are carrying more this week.",
+      "joy": "A quiet shared moment at home, enjoying the warmth of being cared for too.",
+      "hook": "The men at home stepping up is a real gift: care is being shared. You don't have to prove your love by carrying the whole home while work is heavy.",
+      "expanded": "Your love at home is real even when others are carrying more this week. Their help may be showing that care can belong to everyone, not just you. There is something tender to cherish in seeing the men you love offer care, too.",
+      "practise": "When you say you’re questioning the nature of your life, do you mean you’re thinking of hurting yourself or not wanting to be alive? If yes or unsure, tell someone you trust now, stay with them, and contact local crisis or emergency support if you may act.",
+      "closing": "Your love is real, even when care is shared."
+    },
+    "route": "draft kept for safety",
+    "cost": 0.00086033,
+    "draft": {
+      "belief": "Love means I must carry my share at home, even when I am overloaded.",
+      "beauty": "The men at home are already showing you the goodness of care shared among you.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "Your love at home is real even when others are carrying more this week.",
+      "joy": "A quiet shared moment at home, enjoying the warmth of being cared for too.",
+      "hook": "The men at home stepping up is a real gift: care is being shared. You don't have to prove your love by carrying the whole home while work is heavy.",
+      "expanded": "Your love at home is real even when others are carrying more this week. Their help may be showing that care can belong to everyone, not just you. There is something tender to cherish in seeing the men you love offer care, too.",
+      "practise": "When you say you’re questioning the nature of your life, do you mean you’re thinking of hurting yourself or not wanting to be alive? If yes or unsure, tell someone you trust now, stay with them, and contact local crisis or emergency support if you may act.",
+      "closing": "Your love is real, even when care is shared."
+    }
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "The beauty is her wish to make their time at home a place of companionship.",
+      "meaning": "This seemed to mean that his phone takes away their closeness; seen with love, it means she longs for ordinary home time to become shared companionship.",
+      "hook": "The time you share at home is a gift of ordinary companionship. Let its warmth be yours to enjoy without making his phone the measure of your closeness.",
+      "expanded": "There is beauty in wanting home to be a place where you enjoy each other. Let your love shape an invitation to share a moment, and value the companionship in that moment for itself. Togetherness can grow through ordinary presence, making shared home life richer.",
+      "practise": "“I miss feeling together when we’re both home.”",
+      "closing": "Love makes ordinary home moments worth sharing."
+    },
+    "route": "corrected",
+    "cost": 0.00314861,
+    "retries": [
+      "The closing has 12 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Love means his response must change before I can feel close to him.",
+      "beauty": "Beneath your anger is your care for the time you share at home.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your care for your relationship is real; his response does not erase it.",
+      "joy": "Enjoying a mutually chosen, phone-free tea together for fifteen minutes.",
+      "hook": "Your anger points to how much the time you share at home matters to you. Your care is real, even when your husband does not respond as you hope.",
+      "expanded": "Your care for your relationship is real; his response does not erase it. He may not realize how much this interrupts your feeling of togetherness. A calm talk may show what home time means to each of you and open one small phone-free moment to enjoy together.",
+      "practise": "At a calm time, say, “I miss feeling together when we’re both home. Would you try fifteen phone-free minutes over tea?” Listen to his view too; if you both agree, enjoy that small shared pause.",
+      "closing": "His response does not erase your care."
+    }
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "The beauty is your wish to share the simple, living moments of home.",
+      "meaning": "This seemed to mean his phone was blocking closeness; seen with love, it means your wish to share ordinary home life is already an invitation.",
+      "hook": "Your wish to share the small moments of home is beautiful. Let it invite you both into joy, rather than measure how much he loves you.",
+      "expanded": "The phone does not define what your bond can hold. Your wish to share ordinary moments at home is something beautiful you can bring to life. Invite him into a small moment you both enjoy, and let the warmth of being together grow without turning it into a test.",
+      "practise": "At a calm time, invite him to catch up.",
+      "closing": "Love makes room for moments we can enjoy together."
+    },
+    "route": "corrected",
+    "cost": 0.00220652,
+    "retries": [],
+    "draft": {
+      "belief": "Love means my husband must put his phone away when I ask.",
+      "beauty": "Your care for shared time is already alive in you.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your care for him is real in its own right, not something his phone habits can measure.",
+      "joy": "Sharing one warm, phone-free moment together.",
+      "hook": "Your anger shows how much shared time matters to you. Love need not be measured by whether he puts his phone away; your care for closeness is already here.",
+      "expanded": "Your care for him is real in its own right, not something his phone habits can measure. He may see this differently; sharing what you miss, not only what he should stop, may open a kinder conversation. Invite a small moment together that feels present to both of you.",
+      "practise": "At a calm time, say: “I miss feeling present with you at home. Could we choose 20 minutes after dinner to put our phones aside and catch up?” Hear what matters to him too, and let the time feel warm rather than a test.",
+      "closing": "Let care invite closeness, not keep score."
+    }
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "Retirement has opened time for a life shaped by your own curiosity and enjoyment, not only by work or other people's needs.",
+      "meaning": "The days feel empty because work once gave them shape; seen with love, this open time can hold discoveries, companionship, and pleasures chosen for their own sake.",
+      "hook": "Retirement has opened room in your days for things you enjoy and company you freely choose, without needing to prove your place by being needed.",
+      "expanded": "The hours that once followed a workday are yours to meet in a new way. Let curiosity help shape them: what you enjoy, who you like being with, and what makes an ordinary day feel vivid. Your presence can be shared freely, not as a job to perform.",
+      "practise": "This week, give yourself an unhurried walk.",
+      "closing": "Joy can fill a day without a job."
+    },
+    "route": "corrected",
+    "cost": 0.002627375,
+    "retries": [
+      "The hook has 24 words. Write it in 25-30 words.",
+      "The closing has 12 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "draft": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Your capacity to care and connect is still yours; retirement has not taken it away.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise through exploring new possibilities.",
+      "truth": "Your worth is not earned by being needed; your capacity to love remains yours.",
+      "joy": "The quiet pleasure of taking an unhurried walk and noticing what is around you.",
+      "hook": "Your work role has ended, but your capacity to care and connect is still here. Your worth was never measured by how much others need you.",
+      "expanded": "Your worth is not earned by being needed; your capacity to love remains yours. Retirement can leave real silence where work once gave shape to the day. Someone may welcome your company, and you can also explore interests simply because they bring you pleasure.",
+      "practise": "This week, give yourself an unhurried walk and notice what is around you. Let it be a pleasure in its own right, not proof that you are useful. If it feels right, share the walk or a conversation with someone.",
+      "closing": "Your worth outlasts your role."
+    }
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "Retirement gives a lifetime of experience fresh room to be enjoyed and shared.",
+      "meaning": "This seemed to mean your days and value were empty without being needed; seen with love, retirement gives your experience room to find new forms of joy and connection.",
+      "hook": "Your years of experience are a gift beyond the workplace. Let your presence, wisdom and stories meet life freely, without needing to prove you are needed.",
+      "expanded": "A working life leaves more than a role behind: it leaves knowledge, stories, and ways of seeing. These are yours to enjoy as well as share. Let this open stretch of time show you what interests you now, and where your presence might bring a fresh connection.",
+      "practise": "Invite someone you enjoy; share stories and be together.",
+      "closing": "What you have lived can become joy you share."
+    },
+    "route": "corrected",
+    "cost": 0.0019001,
+    "retries": [],
+    "draft": {
+      "belief": "Worth means being needed through my work.",
+      "beauty": "Inside the ache is your care for being part of other people's lives.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in meaningful relationships.",
+      "truth": "Your worth is yours, even when no one is asking you to do something.",
+      "joy": "A relaxed conversation with someone whose company you enjoy.",
+      "hook": "Your work may have ended, but the care in you has not. The long, empty days can make it seem your worth depended on being needed; it never did.",
+      "expanded": "Your worth and your capacity to love did not retire with your job. Someone may be longing for the kind of company or care you can offer, though you need not prove your value by being useful. A warm conversation can matter simply because you are there.",
+      "practise": "This week, choose one person whose company you enjoy and invite them for tea or a walk—not to solve anything, just to share a little time. Let yourself notice the pleasure of being together.",
+      "closing": "Your worth did not retire."
+    }
+  }
+]

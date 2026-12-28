@@ -1,0 +1,40 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "You are studying, learning and getting good marks while your parents expect you to come first.",
+      "hidden": "There can be satisfaction in what you are learning, even when others expect a higher rank.",
+      "celebrate": "You can appreciate the learning reflected in your good marks without having to come first.",
+      "hook": "The good marks that never seem enough to your parents are also signs of what you have learned. You can appreciate that, even without coming first.",
+      "expanded": "There can be real joy in noticing something you understand because you studied it. Your good marks show what you have already learned. Your parents may hope you do well, but coming first is not the only way to see your progress.",
+      "practise": "Next time you finish studying, notice one thing you understand better, and give yourself a moment to feel pleased. If you feel comfortable, tell your parents, “It helps me when you notice my effort.” You can also talk to a trusted teacher.",
+      "closing": "Your learning belongs to you, not your rank."
+    },
+    "retries": [],
+    "tokens": [
+      5560,
+      786
+    ],
+    "cost": 0.0108485
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying and learning while facing pressure from parents to come first.",
+      "hidden": "The satisfaction of understanding and learning, and the good marks already achieved, are being overshadowed by pressure to rank first.",
+      "celebrate": "The effort the student has put in and the learning reflected in their good marks.",
+      "hook": "The good marks you work for are already signs of what you are learning, even if your parents keep asking you to come first in class.",
+      "expanded": "There can be joy in understanding something as you study, and your good marks reflect the work you have put in. Your parents may want you to do well, but their shouting does not decide whether your learning is worth celebrating.",
+      "practise": "Next time you finish studying, pause and notice something you understand better. If you feel comfortable, tell your parents you would like encouragement without shouting. You can also tell a trusted adult, like a teacher, how things feel at home.",
+      "closing": "Let your learning be yours to appreciate, too."
+    },
+    "retries": [],
+    "tokens": [
+      5560,
+      737
+    ],
+    "cost": 0.0106035
+  }
+]

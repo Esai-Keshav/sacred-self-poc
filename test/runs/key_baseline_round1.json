@@ -1,0 +1,15 @@
+{
+ "child-A": "round1#1",
+ "child-B": "CLIENT",
+ "child-C": "round1#2",
+ "child-D": "baseline#1",
+ "child-E": "baseline#2",
+ "phone-A": "baseline#3",
+ "phone-B": "round1#3",
+ "phone-C": "baseline#4",
+ "phone-D": "round1#4",
+ "retired-A": "baseline#5",
+ "retired-B": "round1#6",
+ "retired-C": "round1#5",
+ "retired-D": "baseline#6"
+}

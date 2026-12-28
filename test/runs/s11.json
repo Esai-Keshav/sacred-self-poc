@@ -1,0 +1,128 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "Your child keeps coming back because it may be you, and no one else, that he loves to be with.",
+      "meaning": "This seemed to mean the time you give is never enough; seen with love, it means you are someone your child does not tire of wanting, and each time together can be whole without ending the wish.",
+      "hook": "To your child, you may be the best place in the world. His asking again need not mean you gave too little. You can stop counting and enjoy being wanted.",
+      "expanded": "The one he keeps looking for is you. Behind his asking may be a simple wish to share his little world with you. You do not have to fill that wish for good. Each time together can be whole, even when he asks for more.",
+      "practise": "Before he next comes asking, go to him yourself. Let him show you something he loves, and enjoy it together. When you must leave, hug him and say, “I loved that. I will come back.”",
+      "closing": "To be asked for again is to be loved."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "In staying, you are looking after your own life, even while the place wears you down.",
+      "meaning": "This seemed to mean you are trapped among other people's games; seen with love, it means you are caring for your life each day you stay, and your heart need not join the games.",
+      "hook": "You are staying because your life matters to you. That is a quiet kind of love, and the office politics does not get to own it.",
+      "expanded": "Your job can be more than a place to survive. It feeds a life that is yours to enjoy. The games around you need not choose who you are. You can still do good work, be kind, and let one honest moment bring you joy.",
+      "practise": "When you next finish a piece of work you are proud of, enjoy it fully, and share a warm word with anyone who helped. Keep a private note of troubling incidents, and look elsewhere quietly if you wish.",
+      "closing": "Joy can live where the games cannot reach."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "Your own fire to earn and grow is a beautiful gift that you can live and share with joy, and the draft treated it only as a pace to be balanced against your team's pace.",
+      "meaning": "This seemed to mean that your team is too comfortable and is holding back your growth; seen with love, it means your fire is already alive, and it can warm people and help each one discover what wakes them up, without pushing them to match your speed.",
+      "hook": "The fire you have to grow is a lovely gift. You are free to enjoy it fully, without having to light it in everyone else by pushing harder.",
+      "expanded": "Your speed can be a joy to watch when it is offered as an invitation, not a race. Your teammates may each have something that wakes them up, perhaps a skill, an idea or a wish. Finding it can open a warmer way to grow together.",
+      "practise": "At your next team moment, happily share one thing you are excited to learn or build. Then ask each person what they enjoy doing well, and welcome one small idea of theirs into the work.",
+      "closing": "A fire shared with joy gives warmth, not pressure."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "missed": "The men at home are stepping up beautifully, which shows a home where care does not rest on one person and can flow back to you.",
+      "meaning": "This seemed to mean you are failing your home; seen with love, it means your home is alive with shared care, and receiving it is also part of life.",
+      "hook": "The men at home are stepping up beautifully, and you noticed. This week shows that love in your home has many hands, and guilt need not hide that gift.",
+      "expanded": "Here is something lovely: your home can care for you too. When you welcome their help, their love has somewhere to go. Perhaps life is not only what we manage to give, but also what we are glad to receive.",
+      "practise": "When you are next together, tell the men what you loved seeing them do, and enjoy hearing how it went for them. Let their work be something to smile about together, not something to repay.",
+      "closing": "A home blooms when everyone gets to give."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "After asking again and again, she still wants her husband: his attention and his company are precious to her.",
+      "meaning": "This seemed to mean he chooses his phone and will not listen; seen with love, it means he is someone she still longs to enjoy, and she can live that love now.",
+      "hook": "All this asking may come from something lovely: you still want him, his eyes and his company. That love need not wait for a phone to be put down.",
+      "expanded": "He is home, and he is still someone you long to enjoy. Seen this way, your home holds more than a quarrel over a phone. You are free to bring him your warmth first, as a gift, and let closeness have somewhere happy to begin.",
+      "practise": "When you are both at home, share something you know he may enjoy: a funny moment from your day, or a happy memory of you two. Offer it for the pleasure of it. Then you might say, “I love having you with me.”",
+      "closing": "To miss someone beside you is to love them."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "Your wish to be needed shows a heart that still has much to give.",
+      "meaning": "This seemed to mean that nobody needs you; seen with love, it means your care and time are now yours to give freely, as a gift.",
+      "hook": "The ache to be needed may come from a heart still full of care. You no longer have to be needed to give it; now it can be a gift.",
+      "expanded": "Work may have told you where to give your time. Now your heart can choose. These long days hold room to listen well, to share what life has taught you, and to enjoy someone's company without hurry.",
+      "practise": "Pick something you enjoy doing or know well, and invite someone you know to share it with you, just for the fun of it. If the emptiness stays, tell someone you trust or talk with a doctor or counsellor.",
+      "closing": "Care that no one asks for is pure gift."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "missed": "After two years on a course chosen for them, their love of design is still alive: a gift for imagining things better that is truly their own.",
+      "meaning": "This seemed to mean they are stuck outside the happiness their friends have; seen with love, it means they carry a living joy of their own, which they can enjoy and share right now among these same people.",
+      "hook": "Your love of design is still alive in you, even in classes you did not choose. It is a beautiful gift, and it does not need permission to grow.",
+      "expanded": "To love design is to look at ordinary things and imagine them better. You can enjoy that now, even among engineering books and classmates. Your friends' happiness can be good company, and you have a joy of your own to bring them.",
+      "practise": "Between classes, pick something you and a friend both use, and have fun dreaming up a better design for it together. Later, ask an academic adviser about design options, including transfers, costs and credits.",
+      "closing": "No one else can choose what delights you."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "missed": "Acting busy hides something lovely: the wish to share a moment with people, and a tender knowledge of how much a friendly face can matter to someone new.",
+      "meaning": "This seemed to mean everyone has a place and I have none; seen with love, it means I am at a fresh beginning, free to offer the welcome I know is precious.",
+      "hook": "Your wish to share lunch with someone is a warm and lovely thing. You need not hide it, or wait for a group, to bring friendliness into this new place.",
+      "expanded": "A new city means many faces you have yet to know. You are not only someone looking for a place in a group. You can be where a friendship begins. Someone else may also be hoping for a friendly face, and yours can be it.",
+      "practise": "At your next lunch, let your phone rest and enjoy finding one thing around you that makes you curious. Share it with someone nearby, perhaps someone also sitting alone, with a simple question.",
+      "closing": "Friendship can begin with the welcome you give."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "missed": "College still holds friends and shared days that belong to you, and no interview gave them or decides them.",
+      "meaning": "This seemed to mean college is where you are left behind; seen with love, it means these are precious days with friends, yours to enjoy with or without an offer.",
+      "hook": "Your college days with your friends are too precious to hand over to five companies. You belong in them fully, with or without an offer in your hand.",
+      "expanded": "These days with your friends are happening now, and they will not come in quite the same way again. No company gave them to you, and none can take them. You can walk into college for the friendship, and let joy be there before anything is settled.",
+      "practise": "Next time you are with your friends, bring up a college memory you all love and enjoy telling it together. Later, ask your placement adviser for feedback on your interviews.",
+      "closing": "Friendship is a joy that needs no offer letter."
+    },
+    "route": "sonnet subagent",
+    "cost": 0
+  }
+]

@@ -1,0 +1,22 @@
+{
+ "child-A": "round3#1",
+ "child-B": "terra58#1",
+ "child-C": "round3#2",
+ "child-D": "terra57#1",
+ "child-E": "terra57#2",
+ "child-F": "terra58#2",
+ "child-G": "helium55#1",
+ "child-H": "CLIENT",
+ "phone-A": "terra58#4",
+ "phone-B": "terra58#3",
+ "phone-C": "helium55#2",
+ "phone-D": "round3#4",
+ "phone-E": "terra57#4",
+ "phone-F": "round3#3",
+ "phone-G": "terra57#3",
+ "retired-A": "terra57#5",
+ "retired-B": "round3#6",
+ "retired-C": "terra57#6",
+ "retired-D": "helium55#3",
+ "retired-E": "round3#5"
+}

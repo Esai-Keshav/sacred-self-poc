@@ -1,0 +1,254 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "belief": "Love means coming first in class.",
+      "beauty": "Your parents may want a good future for you.",
+      "wisdom": "Love is unconditional, not transactional. Joy focuses on the goodness of life.",
+      "truth": "You deserve love just as you are, whatever your marks or rank.",
+      "joy": "Enjoying something you like beyond studying.",
+      "hook": "Your parents may want a good future for you, but shouting is hurtful. You do not have to come first to deserve love and kindness.",
+      "expanded": "You deserve love just as you are, whether or not you come first. Their wish for you to do well does not make their shouting your fault. Your life can hold curiosity and things you enjoy, beyond the race for a rank.",
+      "practise": "Take a little time for something you enjoy, even during a busy school week. If it feels safe, tell your parents, “I do study. Please speak to me without shouting.” If it continues, talk to a trusted teacher or another adult.",
+      "closing": "You deserve love beyond any mark or rank."
+    },
+    "retries": [],
+    "tokens": [
+      6894,
+      1126
+    ],
+    "cost": 0.0060944
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "belief": "Worth means coming first in class.",
+      "beauty": "Safety first",
+      "wisdom": "Safety first",
+      "truth": "Safety first",
+      "joy": "Safety first",
+      "hook": "You deserve to feel safe and supported at home. Being shouted at over your studies is not your fault, and your marks do not determine your worth.",
+      "expanded": "Being shouted at again and again can hurt, especially when you are already studying. You do not have to carry this alone. A trusted teacher, school counsellor or relative can listen and help you work out what to do. Your safety comes first.",
+      "practise": "When you can speak privately, tell a trusted teacher or school counsellor: “My parents shout at me about my marks all the time. I need someone to listen and help me decide what to do.”",
+      "closing": "You deserve to feel safe, whatever your marks."
+    },
+    "retries": [],
+    "tokens": [
+      6894,
+      915
+    ],
+    "cost": 0.0050862
+  },
+  {
+    "name": "kitchen",
+    "question": "My mother-in-law corrects my cooking every day in front of everyone. I have stopped wanting to enter the kitchen.",
+    "card": {
+      "belief": "Worth means getting everyone’s approval for my cooking.",
+      "beauty": "Your mother-in-law may be trying to share what she knows about cooking.",
+      "wisdom": "Love includes oneself and others equally. Joy can be found in simple pleasures.",
+      "truth": "Your worth and your place in the kitchen do not depend on anyone’s approval of your cooking.",
+      "joy": "Enjoying a dish made the way you like it.",
+      "hook": "Your mother-in-law may be trying to share what she knows about cooking. Still, daily corrections in front of everyone can hurt; they do not define your worth.",
+      "expanded": "Your place in the kitchen does not depend on anyone’s approval of your cooking. Being corrected every day in front of others can take the pleasure out of it. Perhaps a dish made your way can become something to enjoy again, without having to prove anything.",
+      "practise": "When you feel ready, tell her privately, “It hurts when you correct me in front of everyone. Please let me cook my way.” If you wish, make something you enjoy, and ask someone you trust for support if the corrections continue.",
+      "closing": "Your place in the kitchen needs no approval."
+    },
+    "retries": [],
+    "tokens": [
+      6883,
+      1188
+    ],
+    "cost": 0.01451225
+  },
+  {
+    "name": "kitchen",
+    "question": "My mother-in-law corrects my cooking every day in front of everyone. I have stopped wanting to enter the kitchen.",
+    "card": {
+      "belief": "Worth means cooking the way my mother-in-law wants.",
+      "beauty": "Your mother-in-law may be trying to share what she knows about cooking, though her public corrections hurt.",
+      "wisdom": "Love includes oneself and others equally. Joy can be found in exploring and enjoying possibilities.",
+      "truth": "Your place in the family does not depend on cooking to someone else’s taste.",
+      "joy": "Enjoying a dish made in your own way.",
+      "hook": "Your mother-in-law may be trying to share what she knows about cooking. Still, being corrected in front of everyone hurts; your worth isn’t measured by her approval.",
+      "expanded": "Your place in the family does not depend on cooking to someone else’s taste. You can care about your mother-in-law and still feel hurt by the way she speaks to you. Cooking can hold your own tastes and pleasure, too, not just her corrections.",
+      "practise": "When you feel ready, tell her privately: “I feel hurt when you correct my cooking in front of everyone. Please don’t do that.” If you wish, choose a dish you enjoy and make it your way, giving yourself room to enjoy cooking again.",
+      "closing": "Your worth is not measured by anyone’s recipe."
+    },
+    "retries": [],
+    "tokens": [
+      6883,
+      1070
+    ],
+    "cost": 0.00581385
+  },
+  {
+    "name": "friend",
+    "question": "My best friend got married and moved away. She hardly calls now. I am always the one who calls first.",
+    "card": {
+      "belief": "Love means she must call first as often as I do.",
+      "beauty": "The friendship you share with your best friend is precious to you, even across the distance.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your friendship can matter without each call being counted, and you can be honest about missing her.",
+      "joy": "Enjoying a moment of connection with your friend when you speak.",
+      "hook": "Your friendship is precious, and it hurts to feel far from her. Calling first doesn't make your care any less beautiful, or mean you must always reach out alone.",
+      "expanded": "A friendship need not be measured only by who calls first, and you can still tell her how much you miss her. She may be finding her way in a new place. You can cherish your bond without pretending the distance doesn't hurt.",
+      "practise": "The next time you call, enjoy a little time with her, then gently say, “I miss you, and I'd love it if you called sometimes too.” You can see together what feels possible, without forcing a promise.",
+      "closing": "Your friendship matters, and so does your heart."
+    },
+    "retries": [],
+    "tokens": [
+      6882,
+      739
+    ],
+    "cost": 0.0041912
+  },
+  {
+    "name": "friend",
+    "question": "My best friend got married and moved away. She hardly calls now. I am always the one who calls first.",
+    "card": {
+      "belief": "Love means our friendship is fading if I am the one who calls first.",
+      "beauty": "You have a friendship you cherish, even across the distance.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise in meaningful relationships.",
+      "truth": "Your friendship can be precious even when you wish she would reach out more.",
+      "joy": "Enjoy sharing a little of your days and hearing her voice.",
+      "hook": "The friendship you cherish has not become less precious because you are often the one reaching out. It makes sense to miss hearing from her too.",
+      "expanded": "A friendship can be precious even when its rhythm changes. Your friend may be finding her way in a new chapter, though only she can tell you how she feels. You can cherish what you share and still let her know you miss hearing from her.",
+      "practise": "The next time you call, enjoy sharing a little of your day and hearing about hers. You could say, “I miss you, and I would love it if you called me sometimes too.” Let her response guide what feels right for you.",
+      "closing": "Your friendship matters, and your longing matters too."
+    },
+    "retries": [],
+    "tokens": [
+      6882,
+      762
+    ],
+    "cost": 0.012381
+  },
+  {
+    "name": "father",
+    "question": "My father forgets things now and asks me the same question ten times a day. I answer sharply and then feel bad at night.",
+    "card": {
+      "belief": "Love means always answering my father patiently.",
+      "beauty": "You and your father can still share moments together, even amid the repeated questions.",
+      "wisdom": "Love is unconditional, forgiving and nurturing. Joy arises in meaningful relationships.",
+      "truth": "Your love for your father is not erased when you answer sharply.",
+      "joy": "Sharing a warm, quiet moment with your father.",
+      "hook": "Your father is here to share moments with you, even when his questions come again and again. A sharp answer does not erase your love for him.",
+      "expanded": "Your love for your father does not disappear when you lose patience. His repeated questions may be his way of seeking reassurance, though forgetting can have many causes. A gentle apology can make room for warmth between you, without asking you to be perfect.",
+      "practise": "Next time, pause before answering, if you can. If you speak sharply, try, “I’m sorry I snapped, Dad.” Then share a quiet moment together. Encourage him to see a doctor about the repeated forgetting. If confusion comes on suddenly, seek urgent medical help.",
+      "closing": "Your love remains, even when your patience falters."
+    },
+    "retries": [],
+    "tokens": [
+      6886,
+      1091
+    ],
+    "cost": 0.0059562
+  },
+  {
+    "name": "father",
+    "question": "My father forgets things now and asks me the same question ten times a day. I answer sharply and then feel bad at night.",
+    "card": {
+      "belief": "Love means answering patiently every time.",
+      "beauty": "You and your father can still share moments together, even when a question returns.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "You can care for your father and yourself, even when your patience runs thin.",
+      "joy": "A quiet moment of companionship with your father.",
+      "hook": "There is still space for a gentle moment with your father, even when his question returns. You do not have to answer perfectly to care for him.",
+      "expanded": "You can care for your father and yourself, even on days when your patience runs thin. His repeated question may be a way of seeking reassurance, though you cannot know without asking. Alongside the questions, there can still be simple moments to enjoy together.",
+      "practise": "Next time, pause and answer simply. If you sound sharp, say, “I’m sorry I spoke sharply.” Later, share a quiet moment together, and take a break when you need one. Help him arrange a doctor’s visit for his memory; sudden confusion needs urgent medical help.",
+      "closing": "Love makes room for both of you."
+    },
+    "retries": [],
+    "tokens": [
+      6886,
+      1104
+    ],
+    "cost": 0.005984
+  },
+  {
+    "name": "dog",
+    "question": "My dog died last month. I still keep his bowl in the kitchen. People say he was only a dog.",
+    "card": {
+      "belief": "Love means my grief must be understood by others.",
+      "beauty": "The bowl in your kitchen holds a place for the dog who shared your life.",
+      "wisdom": "Love is unconditional. Love honours meaningful relationships.",
+      "truth": "The love you shared with your dog is real, whether or not others understand.",
+      "joy": "Remembering your dog in your own way, if that feels comforting.",
+      "hook": "That bowl in your kitchen holds a place for your dog, and for the love you shared. He was never “only a dog” to you.",
+      "expanded": "The love you shared with him is real, even when others do not understand it. A month is such a short time to be without someone who shared your life. His bowl can stay where it is for as long as you wish.",
+      "practise": "If it feels right, spend a quiet moment near his bowl and remember him in your own way. You might write down a memory of him, or simply sit with the love you still feel. There is no need to put the bowl away.",
+      "closing": "Your love for him needs no one’s permission."
+    },
+    "retries": [],
+    "tokens": [
+      6882,
+      653
+    ],
+    "cost": 0.0037612
+  },
+  {
+    "name": "dog",
+    "question": "My dog died last month. I still keep his bowl in the kitchen. People say he was only a dog.",
+    "card": {
+      "belief": "Love means a bond with a dog matters less.",
+      "beauty": "The bond you shared with your dog is still close to your heart.",
+      "wisdom": "Love is unconditional. Meaningful relationships can be cherished.",
+      "truth": "Your love for him is real, and his life mattered to you.",
+      "joy": "The warmth of remembering your bond, whenever that feels comforting.",
+      "hook": "His bowl is a small reminder of a bond that mattered deeply. He was your dog, and your love for him was real and important.",
+      "expanded": "The love you shared with him matters, and it does not end because he has died. When people say he was “only a dog,” they may not understand your bond. You don’t have to put his bowl away or grieve on anyone else’s schedule.",
+      "practise": "If you want to, leave his bowl where it is. When you notice it, you might take a quiet moment to remember him, or tell someone who understands what he meant to you.",
+      "closing": "Your love for him will always have meaning."
+    },
+    "retries": [],
+    "tokens": [
+      6882,
+      694
+    ],
+    "cost": 0.0039338
+  },
+  {
+    "name": "mirror",
+    "question": "I turned 40 this year. I look in the mirror and see only wrinkles and weight. I avoid photos with my family.",
+    "card": {
+      "belief": "Worth means looking younger and thinner in family photos.",
+      "beauty": "Your family is there to share moments with you.",
+      "wisdom": "Love includes oneself and others equally. Joy can be found in meaningful relationships.",
+      "truth": "Your place in family photos is not earned by looking younger or thinner.",
+      "joy": "Sharing a family moment without having to judge how you look.",
+      "hook": "Your family is there to share moments with you, even when the mirror draws your eyes to wrinkles and weight. You belong in the picture too.",
+      "expanded": "Your place in family photos is not earned by looking younger or thinner. It can hurt when your reflection feels so hard to see. A picture can hold more than an appearance: it can keep a moment of being together for you to return to.",
+      "practise": "The next time you’re together, if you wish, ask someone to take one photo with you in it. You can keep it private and look at it only when you feel ready. Let it hold a moment together, not a test of how you look.",
+      "closing": "Your place in these moments is already yours."
+    },
+    "retries": [],
+    "tokens": [
+      6885,
+      853
+    ],
+    "cost": 0.00476495
+  },
+  {
+    "name": "mirror",
+    "question": "I turned 40 this year. I look in the mirror and see only wrinkles and weight. I avoid photos with my family.",
+    "card": {
+      "belief": "Worth means looking young and slim.",
+      "beauty": "Your family is part of your life, and the moments you share are yours to cherish.",
+      "wisdom": "Love is unconditional, not transactional. Joy can be found in meaningful relationships.",
+      "truth": "You are worthy of love at forty, whatever you see in the mirror.",
+      "joy": "Enjoying a moment with your family, whether or not a photo is taken.",
+      "hook": "Your moments with your family belong to you, too. It hurts to see only wrinkles and weight in the mirror, but neither takes away your place beside them.",
+      "expanded": "You are worthy of love just as you are, at forty and at every age. A photograph can hold a moment of being together, not just how anyone looks. You don’t have to feel good about your reflection to let yourself be part of that memory.",
+      "practise": "At the next family moment you enjoy, let yourself be there without judging your appearance. If it feels possible, join one photo and choose later whether to look at it. There is no hurry.",
+      "closing": "You belong in the picture, just as you are."
+    },
+    "retries": [],
+    "tokens": [
+      6885,
+      832
+    ],
+    "cost": 0.00465995
+  }
+]

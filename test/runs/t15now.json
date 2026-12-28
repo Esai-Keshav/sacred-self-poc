@@ -1,0 +1,230 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying and learning while facing constant pressure from parents to come first in class.",
+      "hidden": "The satisfaction of learning and recognising their own progress, hidden by pressure to be first.",
+      "celebrate": "The work they have already put into studying and the good marks they have earned.",
+      "hook": "You have been studying and earning good marks. Those are things you can appreciate in yourself, even when your parents keep asking you to come first.",
+      "expanded": "Your parents may hope for a good future for you, but being shouted at hurts. Studying is also a chance to learn and see how much you have grown, not just a race to be first. Their expectations do not erase what you have achieved.",
+      "practise": "After your next study session, notice one thing you understand better and give yourself credit for your work. If it feels comfortable, tell your parents, “I’m studying and getting good marks. It hurts when you shout.” You can also talk to a trusted adult.",
+      "closing": "Your learning is yours, beyond anyone else's expectations."
+    },
+    "retries": [],
+    "tokens": [
+      5451,
+      611
+    ],
+    "cost": 0.00344725
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Learning and doing well at school while facing pressure from parents to come first.",
+      "hidden": "The satisfaction of understanding and learning, which belongs to the person regardless of their rank.",
+      "celebrate": "The effort they are already putting into studying and the good marks they have achieved.",
+      "hook": "You are already learning and earning good marks. Your efforts deserve to be noticed, even when your parents are focused on you coming first in class.",
+      "expanded": "Being shouted at hurts, and your good marks are not made smaller by someone asking for more. Your parents may hope for a good future for you, but shouting is not okay. What you learn belongs to you, whatever your place in class.",
+      "practise": "Next time you study, pause to notice one thing you understand better than before. When things are calm, you might tell your parents, “Please notice my effort and speak to me without shouting.” If it continues, talk to a trusted adult.",
+      "closing": "Your learning is yours, beyond any class rank."
+    },
+    "retries": [],
+    "tokens": [
+      5451,
+      691
+    ],
+    "cost": 0.00384725
+  },
+  {
+    "name": "son",
+    "question": "My son left for college last week. I keep cooking for three people.",
+    "card": {
+      "experience": "Adjusting to cooking at home after a son has left for college.",
+      "hidden": "The familiar habit of cooking for three may hold the love and everyday connection shared with her son.",
+      "celebrate": "The care that has been part of cooking for her son, and the bond that continues as he begins college.",
+      "hook": "You keep cooking for three, even though your son left for college last week. That familiar extra portion may carry the care you have been giving him.",
+      "expanded": "A week is a short time to get used to a change like this. Cooking for three may be a small reminder of how your son has been part of your everyday life. Your care for him can still have a place, even as your routine changes.",
+      "practise": "The next time you begin cooking, pause and let yourself remember that the extra portion may be a sign of your care. Then make the amount that suits you, or save the extra for another meal.",
+      "closing": "Your care can stay as your routine changes."
+    },
+    "retries": [],
+    "tokens": [
+      5431,
+      564
+    ],
+    "cost": 0.00321125
+  },
+  {
+    "name": "son",
+    "question": "My son left for college last week. I keep cooking for three people.",
+    "card": {
+      "experience": "Adjusting to cooking at home after your son left for college.",
+      "hidden": "The familiar act of cooking can hold a sense of the care you have shared with your son, even while his absence takes getting used to.",
+      "celebrate": "The care you have expressed through meals, and the bond that can continue while your son is away.",
+      "hook": "The extra portion you keep cooking can be a gentle reminder of the care you have given your son. It is okay to take time to adjust.",
+      "expanded": "Cooking for three may feel strange now, or bring up how much you miss him. The familiar act of making a meal can also remind you of the care you have shown him. Your connection can continue while he is away at college.",
+      "practise": "Next time you cook, pause when you reach for the extra ingredients. If it feels comforting, remember a meal you shared with your son. You can make less, or save the extra portion for another day.",
+      "closing": "Your care for him can take new forms."
+    },
+    "retries": [],
+    "tokens": [
+      5431,
+      963
+    ],
+    "cost": 0.00522905
+  },
+  {
+    "name": "guitar",
+    "question": "I have been learning guitar for a year. My friend started two months ago and already plays better than me.",
+    "card": {
+      "experience": "Learning to play guitar while a friend learns too.",
+      "hidden": "The pleasure of making music and discovering what they can play, hidden by comparison.",
+      "celebrate": "The year they have spent learning and the skill their friend has developed.",
+      "hook": "Your friend’s playing does not take away the year you have spent learning guitar. There is room to appreciate their skill and your own journey, too.",
+      "expanded": "Learning an instrument is not a race, even when someone else seems to move faster. The music you are learning to make can be worth enjoying at your own pace. Your friend’s progress can be something you appreciate without making it a measure of yours.",
+      "practise": "Next time you pick up your guitar, play something you enjoy, slowly if you like, and notice a sound you like making. If it feels good, ask your friend to play together or share a tip.",
+      "closing": "Your music has room to grow and delight."
+    },
+    "retries": [],
+    "tokens": [
+      5438,
+      505
+    ],
+    "cost": 0.0029166
+  },
+  {
+    "name": "guitar",
+    "question": "I have been learning guitar for a year. My friend started two months ago and already plays better than me.",
+    "card": {
+      "experience": "Learning to play guitar while a friend is learning too.",
+      "hidden": "The enjoyment of making music and sharing an interest, which comparison can overshadow.",
+      "celebrate": "A year of learning guitar and a friend's progress, without treating either as a measure of the other.",
+      "hook": "You have spent a year getting to know the guitar, and your friend is discovering it too. Their progress does not take away the music you are learning to make.",
+      "expanded": "It can be discouraging when someone seems to move faster. Yet learning guitar can also offer the pleasure of hearing yourself make music, one note at a time. Your friend's progress can be something to enjoy, without becoming a measure of your own.",
+      "practise": "Next time you pick up your guitar, play something you have learned this year and notice a sound you enjoy. If you like, ask your friend to share something they have learned, and enjoy discovering it together.",
+      "closing": "Let your own music be worth enjoying, too."
+    },
+    "retries": [],
+    "tokens": [
+      5438,
+      551
+    ],
+    "cost": 0.0031778
+  },
+  {
+    "name": "chores",
+    "question": "My wife says I never help, but I clean and shop every weekend. We argue about it every Sunday.",
+    "card": {
+      "experience": "Sharing a home and working out how to care for it together.",
+      "hidden": "The chance to feel seen and appreciate each other's contributions, hidden by the recurring arguments.",
+      "celebrate": "The cleaning and shopping you already do, and the possibility of making room for both your experiences.",
+      "hook": "Your weekend cleaning and shopping are real contributions. Beneath the Sunday arguments is a chance for both of you to feel seen in the home you share.",
+      "expanded": "Hearing that you never help can hurt when you clean and shop each weekend. Your wife may be thinking of needs you haven't discussed. Making room for both experiences can help you appreciate what each of you brings, without deciding whose feelings count more.",
+      "practise": "At a calm time before Sunday, tell her, “I feel hurt when my weekend work goes unnoticed. I want to understand what help you need.” Listen, then agree on specific tasks together, including what is manageable for each of you.",
+      "closing": "Let your shared home make room for both."
+    },
+    "retries": [],
+    "tokens": [
+      5438,
+      528
+    ],
+    "cost": 0.0030628
+  },
+  {
+    "name": "chores",
+    "question": "My wife says I never help, but I clean and shop every weekend. We argue about it every Sunday.",
+    "card": {
+      "experience": "Caring for a shared home while trying to agree with your wife on the work it takes.",
+      "hidden": "The possibility of feeling like partners in caring for your home, hidden by arguments about who helps.",
+      "celebrate": "Your weekend cleaning and shopping are real contributions that deserve recognition.",
+      "hook": "Your weekend cleaning and shopping are real ways of caring for your home. They are worth recognising, even while you and your wife work out what else is needed.",
+      "expanded": "Hearing that you never help may hurt when you know what you do. Your wife may be asking for support that looks different from your weekend work. There is room to appreciate your contribution and listen to her needs as you care for your home together.",
+      "practise": "Before Sunday, choose a calm moment and say, “I clean and shop on weekends, and I’d like that to be recognised. I also want to understand what support feels missing.” Then agree on a fair, manageable way to share tasks.",
+      "closing": "Let shared care make room for both voices."
+    },
+    "retries": [],
+    "tokens": [
+      5438,
+      953
+    ],
+    "cost": 0.0051566
+  },
+  {
+    "name": "driving",
+    "question": "I failed my driving test for the third time. My whole family knows.",
+    "card": {
+      "experience": "You are learning to drive, and this third test result is known to your family.",
+      "hidden": "The disappointment and the feeling of others knowing may make it harder to see the skills you are developing as you learn to drive.",
+      "celebrate": "You can appreciate the learning that has gone into your attempts, even though you have not yet passed.",
+      "hook": "Three attempts are part of learning to drive, even if this result feels disappointing. Your family knowing does not take away what you have learned along the way.",
+      "expanded": "It can feel hard to have others know about a result you hoped would be different. Learning to drive is more than passing one test: it is also a chance to notice skills growing with practice. You can appreciate that learning without pretending this does not hurt.",
+      "practise": "When you feel ready, look at your test feedback and pick one skill to work on. As you practise safely, notice something you can already do. You can tell your family, “I’m not ready to talk about it yet.”",
+      "closing": "Your learning is bigger than any one result."
+    },
+    "retries": [],
+    "tokens": [
+      5431,
+      845
+    ],
+    "cost": 0.00463905
+  },
+  {
+    "name": "driving",
+    "question": "I failed my driving test for the third time. My whole family knows.",
+    "card": {
+      "experience": "Learning to drive and taking the test three times, with the family aware of the results.",
+      "hidden": "The satisfaction that can come from learning a skill, which disappointment and knowing the family is aware may have overshadowed.",
+      "celebrate": "The effort of showing up to take the test three times.",
+      "hook": "Having your family know may make this third result feel even harder. Yet you have shown up to try three times, and that effort is worth noticing.",
+      "expanded": "There can be satisfaction in learning a skill, even when the test has not gone as you hoped. The practice you have put in belongs to you, whatever anyone knows. You can feel disappointed and still appreciate the effort you made.",
+      "practise": "When you feel ready, look at any feedback from the test and choose one skill to practise with a qualified instructor or supervising driver. If your family asks, you can say, “I’m disappointed, and I’ll decide on my next step when I’m ready.”",
+      "closing": "Your learning is yours, whatever your family knows."
+    },
+    "retries": [],
+    "tokens": [
+      5431,
+      695
+    ],
+    "cost": 0.00386625
+  },
+  {
+    "name": "neighbour",
+    "question": "My old neighbour comes over every evening and talks for an hour. I have no time for myself.",
+    "card": {
+      "experience": "Sharing time with a neighbour while needing space for yourself.",
+      "hidden": "The possibility of enjoying connection without giving up the time and freedom you need.",
+      "celebrate": "The possibility of a neighbourly connection and your own need for time to yourself.",
+      "hook": "Your neighbour’s visits may offer a chance for connection, and your need for time alone matters just as much. You can make room for both.",
+      "expanded": "An hour every evening leaves little time for yourself. Your neighbour may enjoy your company, and you can appreciate a moment of connection if it feels good to you. That doesn’t mean you must give an hour, or welcome a visit every day.",
+      "practise": "Before the next visit, decide how much time you genuinely want to offer, including whether you want a visit at all. You could say, “I can chat for ten minutes today, but I need my evenings to myself on other days.”",
+      "closing": "You can welcome connection without giving up yourself."
+    },
+    "retries": [],
+    "tokens": [
+      5436,
+      643
+    ],
+    "cost": 0.0036353
+  },
+  {
+    "name": "neighbour",
+    "question": "My old neighbour comes over every evening and talks for an hour. I have no time for myself.",
+    "card": {
+      "experience": "Sharing time with a neighbour while needing time to oneself.",
+      "hidden": "The possibility of neighbourly connection that leaves room for the person's own time and needs.",
+      "celebrate": "The chance to share neighbourly company on terms that respect the person's need for time alone.",
+      "hook": "Your neighbour’s visits bring a chance for connection, but your time alone matters too. You can make room for both without giving up an hour every evening.",
+      "expanded": "Being visited can be a way of staying connected with someone nearby, and your neighbour may value your company. You don’t have to give more time than you have to offer. Shorter or fewer visits can leave space for both connection and time to yourself.",
+      "practise": "Before the next visit, decide how much time you can comfortably give. You could say, “I have ten minutes to talk today, and I need some evenings to myself.” When the time is up, kindly end the visit.",
+      "closing": "Let neighbourly connection leave room for your life."
+    },
+    "retries": [],
+    "tokens": [
+      5436,
+      604
+    ],
+    "cost": 0.0034115
+  }
+]

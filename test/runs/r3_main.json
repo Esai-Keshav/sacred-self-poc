@@ -1,0 +1,235 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "sights": [
+        {
+          "belief": "Love means I must give my child attention whenever he asks, or I am letting him down.",
+          "beauty": "Your frustration sits alongside a real wish to be close to him, and his repeated bids show that being with you matters to him.",
+          "turn": "That love can stay wholehearted without requiring you to be available every moment; a clear return to connection can make room for both closeness and your other needs.",
+          "truth": "Love is not measured by endless availability. Warm presence and a loving limit can belong together."
+        },
+        {
+          "belief": "If I speak softly and he does not stop, I have to shout to be heard.",
+          "beauty": "You are trying to guide him without hurting him, and you want your words to reach him.",
+          "turn": "The wish to guide him can remain while the shouting falls away; a brief, clear statement and follow-through may help more than repeating a soft request.",
+          "truth": "Gentleness does not mean vagueness, and firmness does not have to mean anger."
+        },
+        {
+          "belief": "A good parent should always be patient, so my frustration means I am failing him.",
+          "beauty": "The fact that you are asking for guidance shows care for how your child experiences you, even when you are stretched.",
+          "turn": "You do not have to be perfect to give him love; you can repair after a hard moment and keep learning together.",
+          "truth": "A loving relationship is not made of flawless moments, but of care, honesty and returning to one another."
+        }
+      ],
+      "chosen": 1,
+      "act": "When things are calm, tell him simply, “I’m sorry I shouted. I love spending time with you. I can’t give you my attention right now, but I’ll come back to you when I’m done with this.” Then, when you can, follow through with a little undivided time together."
+    },
+    "card": {
+      "first_try": "Your child wants your attention, but you cannot be available every moment.",
+      "why_short": "This names the freedom, but misses the love in your wish to be close.",
+      "hook": "Your child's repeated bids show how much being with you matters, and your wish to be close is real. Love can stay warm without being available every moment.",
+      "expanded": "Love is not measured by how long we are available; warm presence and a kind limit can belong together. You can care for your child and finish what you are doing. A promise to return lets love stay close while you meet your needs.",
+      "practise": "When things are calm, say, “I’m sorry I shouted. I love our time together. I can’t give you my attention right now, but I’ll come back when I’m done.” Then keep that promise and share a little time with him, giving him your full attention.",
+      "closing": "A loving limit keeps connection open."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 17.4,
+    "cost": 0.001834665
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "sights": [
+        {
+          "belief": "Love means being available whenever my child asks, and a good parent should be able to make him feel satisfied with my attention.",
+          "beauty": "Your frustration sits beside real devotion: you want your child to feel loved, and his repeated bids show how strongly he wants to be close to you.",
+          "turn": "That closeness can stay precious without requiring you to stop everything each time. A warm, dependable connection can include moments when you are busy.",
+          "truth": "Love is not measured by constant availability; it can be felt in genuine presence and in kind, dependable limits too."
+        },
+        {
+          "belief": "A child will understand only when I raise my voice, so speaking softly is pointless.",
+          "beauty": "You are trying to guide him without shouting, and you notice the pattern because you care about how your words affect him.",
+          "turn": "The shouting may interrupt the moment, but it need not be the way your message becomes clear. Simple words, a clear next step, and steady follow-through can carry your care more fully.",
+          "truth": "Being heard does not require greater force; calm clarity repeated with care can teach more than a raised voice."
+        },
+        {
+          "belief": "My needs for quiet or time to myself matter less than my child's need for attention.",
+          "beauty": "There is love in wanting to respond to him, and there is also a real person in you who needs room to rest and complete ordinary responsibilities.",
+          "turn": "Your needs do not take love away from your child. Making room for both of you can help closeness feel less strained.",
+          "truth": "Care is not self-erasure; a loving family can make space for a child's need for connection and a parent's need for limits."
+        }
+      ],
+      "chosen": 1,
+      "act": "Offer him a moment of undivided attention, then warmly tell him what you need to finish and when you can reconnect; if you shout, return with a simple sorry and an invitation to come close when he is ready."
+    },
+    "card": {
+      "first_try": "Your child’s wish for your attention shows how much he longs to be close to you.",
+      "why_short": "It sees the beauty, but not yet the freedom to set a warm limit.",
+      "hook": "Your frustration sits beside devotion: you want your child to feel loved. His bids show your closeness matters; the bond can stay strong when you cannot stop each time.",
+      "expanded": "Love is not measured by constant availability; children feel it in real presence and kind, steady limits. Give him a moment that is fully his, then say warmly when you’ll return to him. A boundary can protect your patience and closeness.",
+      "practise": "When he asks for you, pause for a few minutes of full attention. Then kindly say what you need to finish and when you’ll return; if you shout, say sorry and invite him close when he is ready.",
+      "closing": "Love can be present and still have limits."
+    },
+    "route": "two steps",
+    "retries": [
+      "practise is too short to follow. Write 25 to 45 words: what to do, when, and in what spirit."
+    ],
+    "seconds": 26.1,
+    "cost": 0.00238871
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "sights": [
+        {
+          "belief": "Love means he must put his phone away when I ask, or I am not important to him.",
+          "beauty": "Your anger points to a real longing: to feel close and share his attention when you are together at home.",
+          "turn": "That longing can stay, while the phone stops being the measure of your importance or the only path to closeness.",
+          "truth": "Love is not proved by obedience; shared attention can be invited and nurtured without making either person wrong for wanting something different. (This does not mean your need for connection is unimportant.)"
+        },
+        {
+          "belief": "Joy means home should feel connected whenever we are both there.",
+          "beauty": "You want home to hold warmth, companionship and moments you can enjoy together.",
+          "turn": "That wish need not depend on every moment being phone-free; noticing and creating genuine moments of connection can let joy breathe.",
+          "truth": "Joy grows through freely shared presence, not through controlling how another person spends every moment."
+        },
+        {
+          "belief": "Love means I have to keep reminding him until he understands how much this matters.",
+          "beauty": "You have kept reaching because your relationship and the closeness you hope for matter to you.",
+          "turn": "You can keep the honesty and care, while letting go of repeated correction as the way to reach him.",
+          "truth": "A clear, loving invitation can express a need without turning it into a contest of who will give in."
+        }
+      ],
+      "chosen": 1,
+      "act": "At a calm moment, tell him what you miss about being together and invite him to choose a small phone-free activity with you that you would both enjoy."
+    },
+    "card": {
+      "first_try": "You want to feel close to your husband and share his attention at home.",
+      "why_short": "It names the beauty, but not yet the freedom from making his phone a measure of your importance.",
+      "hook": "Your anger points to how much you long to feel close and share his attention. You can honor that longing without making his phone a measure of your importance.",
+      "expanded": "Love isn't proved by obedience; closeness grows through freely shared attention. Your need for connection matters. Tell him what you miss, then invite a phone-free moment you would both enjoy. His phone need not define your worth or all your time together.",
+      "practise": "At a calm moment, tell him what you miss about being together at home. Invite him to choose a small phone-free activity you would both enjoy, sharing your wish for closeness without turning it into a test of his love.",
+      "closing": "Closeness grows by invitation, not obedience."
+    },
+    "route": "two steps",
+    "retries": [
+      "practise is too short to follow. Write 25 to 45 words: what to do, when, and in what spirit."
+    ],
+    "seconds": 20.6,
+    "cost": 0.0015207850000000002
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "sights": [
+        {
+          "belief": "Love means I am truly chosen only when my husband gives me his attention instead of his phone.",
+          "beauty": "Your anger holds a real longing to share home life with him and feel close in ordinary moments together.",
+          "turn": "That longing can stay tender and honest, while the phone no longer has to become the measure of whether you matter.",
+          "truth": "Closeness grows through freely offered presence and honest invitations, not by counting every moment of attention; your need for connection still matters when spoken clearly."
+        },
+        {
+          "belief": "Worth means my need for connection matters only if he changes when I ask.",
+          "beauty": "You can recognize that something important is missing for you, and you care enough about the relationship to name it.",
+          "turn": "Your need does not disappear, but your dignity need not depend on whether he responds exactly as you hope.",
+          "truth": "Your feelings deserve to be heard, and care between two people is built through mutual attention—not one person having to prove their need is valid."
+        },
+        {
+          "belief": "Love means I have to keep correcting him to make closeness happen.",
+          "beauty": "Under your repeated reminders is a wish for home to feel shared, warm, and companionable.",
+          "turn": "The wish for closeness can remain, while the exhausting role of monitoring his phone can loosen; making room for connection is something both of you shape.",
+          "truth": "Love can invite and nurture closeness, but it cannot control another person's choices; a clear, caring request makes space for both people's voices."
+        }
+      ],
+      "chosen": 3,
+      "act": "Tell him what you miss beneath the anger, then invite him to choose a shared at-home activity with you and talk about what helps each of you feel connected."
+    },
+    "card": {
+      "first_try": "You want home to feel warm and shared, and his phone seems to stand between you. Tell him what you miss and invite him to make room for time together.",
+      "why_short": "It names the longing, but not yet the freedom to invite closeness without monitoring his choices.",
+      "hook": "Beneath your reminders is a longing for a warm, shared home. You can honor that longing without having to police his phone or carry closeness alone.",
+      "expanded": "Love can invite closeness, but it cannot choose for another person. Your anger points to how much you miss sharing home together. You can name that longing, hear what matters to him, and shape moments of connection together—without making his phone the measure of your love.",
+      "practise": "At a calm moment, tell him, “I miss feeling close to you at home.” Ask what helps each of you feel connected, then choose one phone-free activity together. Let it be an invitation, not a test.",
+      "closing": "Closeness grows by invitation, not control."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 56.5,
+    "cost": 0.00974194
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "risk",
+      "sights": [],
+      "chosen": 0,
+      "act": "Ask directly and compassionately whether they are thinking about harming themselves or not wanting to be alive; if yes or uncertain, check immediate safety and connect them with trusted support."
+    },
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "The love you have for being part of life with others remains yours.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your worth and place in life are not earned by being useful to someone.",
+      "joy": "A simple tea or walk shared with someone, enjoyed for companionship rather than usefulness.",
+      "hook": "Retirement may have taken away the daily role that made you feel needed, but it has not taken away the love you carry for being part of others’ lives.",
+      "expanded": "Your worth and your place in life are not earned by being useful to someone. Retirement changes your days, not your capacity for connection. Someone may welcome your company simply because they enjoy you, not because they need a task done. There can be real warmth in sharing ordinary time.",
+      "practise": "Today, tell one trusted person that the days have been feeling empty, and invite them for tea or a walk. Let it be company, not a test of your usefulness. Are you having thoughts of hurting yourself or not wanting to be alive?",
+      "closing": "Your worth is not measured by being needed."
+    },
+    "route": "single prompt",
+    "seconds": 5.4,
+    "cost": 0.00225793
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "sights": [
+        {
+          "belief": "Worth means being needed for tasks or responsibilities.",
+          "beauty": "Your ache at feeling unneeded reveals how much you have wanted to contribute and care; that capacity is still alive after retirement.",
+          "turn": "Your care does not disappear when a job ends, and your worth need not depend on someone requiring your help.",
+          "truth": "A person’s worth is not measured by how indispensable they are; love and connection matter beyond usefulness."
+        },
+        {
+          "belief": "Joy means keeping every day full and productive.",
+          "beauty": "These long, open days hold space to notice what interests or delights you, perhaps in ways work left little room for.",
+          "turn": "The emptiness need not be filled with duties; it can become room for curiosity and new rhythms.",
+          "truth": "A day can hold meaning through discovery, presence, and small pleasures, not only through work accomplished."
+        },
+        {
+          "belief": "Love means giving something others need.",
+          "beauty": "Your wish to matter points toward a real longing for closeness, and retirement may make room to know people beyond your former role.",
+          "turn": "Connection can grow through sharing time and receiving companionship, not only through providing help.",
+          "truth": "People can cherish one another for who they are, not only for what they do."
+        }
+      ],
+      "chosen": 1,
+      "act": "Invite someone you care about to share a walk or a cup of tea, simply because you value being together."
+    },
+    "card": {
+      "first_try": "Your ache at feeling unneeded shows how much you have wanted to care for others. That care is still alive, even though your job has ended.",
+      "why_short": "It names the beauty, but not yet the freedom from measuring your worth by being needed.",
+      "hook": "The ache of feeling unneeded shows how deeply you have wanted to care and contribute. Retirement ended a job, not your worth or capacity for connection.",
+      "expanded": "A life is worth more than the work it does for others; love belongs in shared moments, not only in tasks. Your years of caring still live in you, even when no one needs a job done. Let a quiet day hold companionship, warmth and new ways to belong.",
+      "practise": "Invite someone you care about for a walk or tea, and enjoy the time together without needing to make it useful.",
+      "closing": "You are more than what you do for others."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 13.9,
+    "cost": 0.0020267
+  }
+]

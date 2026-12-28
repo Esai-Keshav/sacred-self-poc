@@ -34,7 +34,7 @@ with tab_new:
                 st.warning(config.ERROR_PARTIAL)
             elif not cards:
                 st.info(config.FALLBACK_MESSAGE)
-            if any(c["id"] is None for c in cards):
+            if not config.LOCAL_DB and any(c["id"] is None for c in cards):
                 st.warning(config.ERROR_SAVE)
             if cards:
                 st.session_state["last"] = {"thought": thought, "cards": cards}
@@ -54,6 +54,9 @@ with tab_new:
                 render_feedback(card["id"], [], key_prefix="home_")
 
 with tab_history:
+    if config.LOCAL_DB:
+        st.caption(config.HISTORY_OFF)
+        st.stop()  # History is the last thing on the page.
     try:
         cards = db.list_cards()
         feedback = db.list_feedback([c["id"] for c in cards])

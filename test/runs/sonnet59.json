@@ -1,0 +1,50 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving him enough time that he never needs to ask again.",
+      "beauty": "The child who keeps seeking you wants to be near you.",
+      "wisdom": "From the part to the whole, because love includes you and him equally.",
+      "truth": "His calling can be love reaching for you, not proof that you have given too little.",
+      "joy": "Enjoying small, whole moments with him while also letting yourself rest.",
+      "hook": "The child who keeps calling you may be showing how much you matter to him. You may be his favourite place in the whole world.",
+      "expanded": "His calling does not have to mean your love is too little. He may simply love being near you. You also deserve rest, and one small moment given with your whole heart can be a gift to you both.",
+      "practise": "At a calm time, before he asks, sit close and say, \"I love being with you.\" When you need rest, tell him kindly, \"I am resting now, and I will come after.\"",
+      "closing": "You are already someone he loves to find."
+    },
+    "cost": 0
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means he puts the phone down when I ask.",
+      "beauty": "His company still matters to you.",
+      "wisdom": "From fighting to uncovering, because love takes no position.",
+      "truth": "Your wish for his attention can be an invitation to closeness rather than a battle with a phone.",
+      "joy": "Inviting him warmly and enjoying what is still good in him.",
+      "hook": "The sight that angers you also shows that his company still matters. Beneath it may be a warm wish to share your evening with the man beside you.",
+      "expanded": "He is more than the man holding a phone. Your wish for his attention is fair, and it can speak as an invitation rather than a complaint. There may still be things in him to enjoy, even before anything changes.",
+      "practise": "At a quiet moment, say warmly, \"I miss you. Can we have some time together without phones?\" Then notice one thing about him that you still enjoy.",
+      "closing": "Behind your complaint, let him hear your invitation."
+    },
+    "cost": 0
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed.",
+      "beauty": "The long, empty days are open space where something can be given freely.",
+      "wisdom": "From doing to being, because love shares from fullness.",
+      "truth": "Your presence can be a gift even when no duty asks for it.",
+      "joy": "Offering company by choice and discovering what you love.",
+      "hook": "These open days can hold a new kind of giving: not because someone needs you, but because you are free to offer yourself with love.",
+      "expanded": "Your job has ended, but you have not. Your worth does not wait for someone to ask for help. An unhurried greeting or a listening ear can carry real warmth. Long days may also leave room to discover joys you never had time for.",
+      "practise": "Today, reach out to someone you care about, with nothing to fix. Ask about their day and enjoy listening. Then notice what you would love to try.",
+      "closing": "You can be a gift without being needed."
+    },
+    "cost": 0
+  }
+]

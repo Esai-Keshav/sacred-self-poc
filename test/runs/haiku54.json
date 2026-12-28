@@ -1,0 +1,104 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means my attention must always be enough.",
+      "beauty": "Inside his constant seeking is his longing to feel close to you.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your love does not need to be measured in hours, because it is already present in every moment you give him.",
+      "joy": "Laughing together over one small playful moment that belongs only to the two of you.",
+      "hook": "His constant seeking is a beautiful sign: his heart longs to feel close to you. Love need not be measured in hours; it lives in small moments you share.",
+      "expanded": "Your love is already present in every hug, glance and patient word you give him. A child may not measure closeness in minutes; he may simply long to be noticed and included. Each time you turn toward him, even briefly, he feels a little more secure.",
+      "practise": "Choose one small moment each day, such as a story, a hug or a game of his choice, and give it fully without your phone. When patience runs low, pause, breathe, kneel to his eye level and say, 'I am here.'",
+      "closing": "Your presence, not the clock, is his home."
+    },
+    "retries": [],
+    "cost": 0.002517
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means never falling short of my child's need for me.",
+      "beauty": "Your child's constant reaching for you shows that your presence is the very thing his heart longs for.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Your love does not need to be measured in hours to be real and enough for him.",
+      "joy": "Sharing one unhurried, playful moment with him while you are fully present.",
+      "hook": "Your child's constant reaching for you is a sign of how deeply your presence matters to his heart. Love does not have to be endless hours to be enough.",
+      "expanded": "Your child may long for connection rather than for any particular hour of your time. Your presence reaches him even when brief. Your own rest and patience matter too, because a tired heart has less softness to give. Each calm moment can grow into something precious.",
+      "practise": "Today, sit beside him for five minutes, phone away, and let him choose the game. When your voice begins to rise, pause, breathe and say softly, 'I am here.' Your calm presence teaches him love does not need to be loud.",
+      "closing": "Your presence is enough, even in small moments."
+    },
+    "retries": [],
+    "cost": 0.0026285
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means he must give me his full attention.",
+      "beauty": "Inside your anger is your longing to feel close to him and cherished.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your love for him does not depend on how often he looks up from his phone.",
+      "joy": "Sharing a calm, phone-free moment with him, even briefly.",
+      "hook": "Your longing for his attention comes from love, a gift you already carry. Even now, his phone need not steal your sense of being cherished.",
+      "expanded": "Your love for him is real and can stand on its own, even when his attention drifts to his phone. He may be tired, distracted or simply used to it. Let your love stay steady, while you gently invite him into moments that feel shared.",
+      "practise": "Tonight, choose one phone-free moment together, like a walk or a cup of tea. Tell him what you miss, gently: 'I miss our time together. Can we share this evening?'",
+      "closing": "Your love stands strong, even beside his phone."
+    },
+    "retries": [],
+    "cost": 0.0026732
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband must give me his attention whenever I ask for it.",
+      "beauty": "Inside your anger is a longing to feel close to your husband.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your love does not depend on how much of his attention you receive.",
+      "joy": "A quiet evening of shared conversation, with both of you truly present.",
+      "hook": "Your longing for his presence is beautiful. Love need not measure itself by his screen time. Let your wish for closeness become a warm gift to you both.",
+      "expanded": "Closeness flows most freely when it is invited, not demanded. Your husband may be seeking rest or comfort in his phone, and he may not realise how much your presence matters to you. Share your longing as a loving invitation, and let each shared moment become something you both cherish.",
+      "practise": "Tonight, choose one unhurried moment together with your phones set aside. Tell him gently: 'I miss our talks, and I would love us to sit together for a while, screens set aside.' Receive his response with patience.",
+      "closing": "Let closeness be invited, never demanded."
+    },
+    "retries": [],
+    "cost": 0.0024682
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Your years of caring have shaped a heart that still longs to give love.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in discovering potential and appreciating blessings.",
+      "truth": "Your worth is not measured by how often someone needs you.",
+      "joy": "Savouring one unhurried morning with a warm cup of tea and the light of the day.",
+      "hook": "Being needed is one way love shows itself, but not the only way. Your worth does not depend on how busy your days are, and quiet days still deserve love.",
+      "expanded": "Your years of work and care have given you wisdom and warmth that many people value, even if they rarely say so. Love can flow to others as a friendship, a kindness, or a shared walk. A quiet life can become a space to nurture yourself and connect again.",
+      "practise": "Today, call or visit someone you enjoy, even briefly, and let them share their day with you. Choose one small thing to look forward to. Are you having thoughts of harming yourself? If so, contact someone you trust or local emergency services now.",
+      "closing": "Your heart still has love to give."
+    },
+    "retries": [],
+    "cost": 0.0027055
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Inside this emptiness is a lifetime of care that still lives in you.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in discovering potential.",
+      "truth": "Your worth was never a job title, and it does not end when a working schedule does.",
+      "joy": "A slow morning spent on something you have always loved, simply for its own sake.",
+      "hook": "Being needed by others is a beautiful gift, but it is not the measure of your worth. Your love and presence still matter, even on the quiet days.",
+      "expanded": "Your years of work and care did not vanish with retirement; they live on in your patience, wisdom and warmth. Someone may be longing for the very gifts you carry, like a listening ear or a shared cup of tea. Let this season open into gentle discovery.",
+      "practise": "Choose one small thing today that you can share with someone, such as a call to an old friend or helping a neighbour. Then spend a little time on something you have always enjoyed, simply for the joy of it.",
+      "closing": "Your love still has a place to land."
+    },
+    "retries": [],
+    "cost": 0.0020965
+  }
+]

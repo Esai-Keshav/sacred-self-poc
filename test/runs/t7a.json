@@ -1,0 +1,130 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "The child’s wish for his parent’s attention is a lovely expression of their bond.",
+      "meaning": "This seemed to mean her attention must always be enough; seen with love, it means their bond can be enjoyed without giving every moment to it.",
+      "hook": "Your child’s eagerness to be with you is a lovely part of your bond. You can enjoy that closeness without having to give him every moment.",
+      "expanded": "When you give him your attention, let it be a moment for the two of you to enjoy, not something you must measure until it is enough. You can share your warmth and also let him know when you will be free again.",
+      "practise": "Enjoy a moment with your child, inviting him to share something with you. When you need time, say, “I’ll be with you after I finish this,” and keep him nearby if he needs supervision.",
+      "closing": "Closeness needs love, not every moment of your time."
+    },
+    "route": "corrected",
+    "cost": 0.0065762,
+    "retries": []
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "The beauty is the care and skill the person can bring to their work.",
+      "meaning": "This seemed to mean that office politics must shape the way you work; seen with love, it means your work can still express the goodness you bring.",
+      "hook": "Your work can carry your care and skill, even in an office full of politics. You can give what is good in you without getting drawn into every game.",
+      "expanded": "Each task can be a chance to do something useful and share your strengths. When you let your work express your care, even an ordinary contribution can bring satisfaction. You can meet colleagues with kindness without joining the games around you.",
+      "practise": "At work, enjoy doing a task well and sharing its result with a colleague. Keep a private record of incidents, communicate clearly and professionally, and explore other jobs discreetly when you can.",
+      "closing": "Work with care; you need not play politics."
+    },
+    "route": "corrected",
+    "cost": 0.00555495,
+    "retries": []
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "The beauty is your enthusiasm for growth and its power to help others discover their own possibilities.",
+      "meaning": "This seemed to mean the team must match your pace; seen with love, it means your enthusiasm can help each person discover their own way to grow.",
+      "hook": "Your wish to see your team grow can become a gift to them. You can share your enthusiasm without asking everyone to move at your speed.",
+      "expanded": "Each person on your team may find meaning in a different kind of work or achievement. As you learn what matters to them, you can help them see possibilities for themselves. Their growth can bring a joy that belongs to the whole team.",
+      "practise": "At your next team conversation, share a goal that excites you and invite each person to share what they would enjoy learning or contributing. Agree on a task, who will do it and when.",
+      "closing": "Help them find their own drive, not match yours."
+    },
+    "route": "corrected",
+    "cost": 0.0039512,
+    "retries": []
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "error": "RunTimedOut('The agent run timed out.')",
+    "cost": 0.02
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "[private]",
+      "meaning": "[private]",
+      "hook": "Your wish to enjoy your husband’s company is a lovely part of your life together. It can guide you towards him without keeping watch over his phone.",
+      "expanded": "Being at home together can be a chance to discover what you enjoy sharing with each other. A conversation can grow from your wish to be close, rather than from watching what is in his hand. He is free to accept your invitation.",
+      "practise": "When you are home together, invite your husband to share a conversation you both enjoy. You might say, “I love spending time with you. Could we put our phones away and talk for a while?”",
+      "closing": "Invite connection; don’t keep watch over his phone."
+    },
+    "route": "corrected",
+    "cost": 0.00956475,
+    "retries": []
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "Retirement offers the beauty of time to enjoy and share what brings life to the heart.",
+      "meaning": "This seemed to mean there is no place for me; seen with love, it means there is time to enjoy life and share it freely.",
+      "hook": "The time you have now is a chance to enjoy what you love and share it freely, without waiting for anyone to need you first.",
+      "expanded": "You have time to follow your curiosity and bring what you enjoy into the company of others. An interest or a skill can become a way to meet people and discover what delights them too. There is joy in sharing, even when nothing is required of you.",
+      "practise": "Visit a local group that interests you, and enjoy sharing an interest or skill with someone there. If the emptiness continues, speak with someone you trust, a doctor or a counsellor.",
+      "closing": "Share your life; don't wait to be needed."
+    },
+    "route": "corrected",
+    "cost": 0.00411495,
+    "retries": []
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "missed": "The beauty is their living love of imagining and creating through design.",
+      "meaning": "This seemed to mean their creative life is on hold until they can study design; seen with love, their love of design can have a place in their life now.",
+      "hook": "Your love of design is a living part of you, not something that must wait for the right course. You can give it room to grow even now.",
+      "expanded": "Your wish to design is a way of seeing possibilities and bringing ideas to life. Engineering may offer knowledge you can use in your own creations, even as you explore where you want to study. Let your curiosity have a place in the life you are living now.",
+      "practise": "During a class, enjoy imagining a design of your own inspired by something you are learning, and share your idea with a friend if you both enjoy it. Ask an academic adviser about design options, including transfers, costs and credits.",
+      "closing": "Your course does not define your creative possibilities."
+    },
+    "route": "corrected",
+    "cost": 0.0077646,
+    "retries": [
+      "The closing has 14 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ]
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "missed": "The beauty is the wish to share college life with others.",
+      "meaning": "This seemed to mean needing a group to belong; seen with love, it means having a chance to enjoy getting to know one person.",
+      "hook": "Your wish to share college life is a lovely opening towards others. You do not need to become part of a group before you can enjoy someone’s company.",
+      "expanded": "There are stories to discover in the people around you, and you have your own to share. Over lunch, a little curiosity can make room for warmth and laughter. A moment of company can be enjoyed for itself, wherever it leads.",
+      "practise": "At your next lunch, welcome a chance to meet someone: put your phone aside, say hello to someone nearby and ask if you may join them. Share that you are new to the city and ask what they enjoy about college.",
+      "closing": "Seek company, not proof that you fit in."
+    },
+    "route": "corrected",
+    "cost": 0.0075437,
+    "retries": []
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "missed": "[omitted]",
+      "meaning": "[omitted]",
+      "hook": "Your wish to find work is a beautiful beginning. You can nurture it in your own way, without measuring its progress against your friends’ offers.",
+      "expanded": "You and your friends can still share this time at college, with all that you are learning and looking forward to. Their good news can sit beside your own hopes; one need not take away from the other.",
+      "practise": "When you meet a friend, share something you enjoy about college and ask what they have enjoyed too. Ask your campus placement adviser for feedback and help preparing for your next interview.",
+      "closing": "Their offers are good news, not your deadline."
+    },
+    "route": "corrected",
+    "cost": 0.00695245,
+    "retries": []
+  }
+]

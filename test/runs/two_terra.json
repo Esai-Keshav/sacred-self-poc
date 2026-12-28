@@ -1,0 +1,272 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "I have given so much time, yet my child still wants more, and I end up shouting.",
+          "love_sees": "You are tired, and both your need for space and your child's need for attention matter."
+        },
+        {
+          "person_sees": "His repeated requests mean the time I give is never enough.",
+          "love_sees": "He keeps reaching toward you; he may be looking for connection, not judging how much you have given."
+        },
+        {
+          "person_sees": "He never understands when I speak softly.",
+          "love_sees": "Moving from time together to time apart may be a skill he is still learning, not a refusal to care about your words."
+        },
+        {
+          "person_sees": "The attention I already gave disappears as soon as he asks again.",
+          "love_sees": "The moments you shared are real moments together, even when another request follows."
+        },
+        {
+          "person_sees": "His need for attention keeps interrupting my day.",
+          "love_sees": "Each request shows him taking the initiative to reach out to someone in his world, even if the timing is difficult."
+        }
+      ],
+      "chosen": "2 — His repeated reaching can be seen as a bid for connection rather than a verdict on the time already given; this does not depend on him changing.",
+      "sight": "You see requests that say your time is never enough. Love sees a child who keeps reaching for you, perhaps seeking connection rather than counting what you give.",
+      "goodness": "Your child continues to reach out to you for attention and connection.",
+      "act": "Say, “I’m sorry I shouted,” and offer a hug or a quiet moment together, letting him come close in his own time."
+    },
+    "card": {
+      "first_try": "Not provided.",
+      "why_short": "Not provided.",
+      "hook": "The requests that leave you feeling your time is never enough are also your child reaching for you, again and again. There is something precious in his reaching.",
+      "expanded": "He may be seeking the warmth of being close to you, rather than counting the time you have given. When he comes again, you can see not just another request, but your child still reaching for a moment with you.",
+      "practise": "When things are calm, you might say, “I’m sorry I shouted. Would you like a hug, or a quiet moment together?” Let him come close in his own time.",
+      "closing": "His reaching can be a doorway to closeness."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 29.7,
+    "cost": 0.015995950000000002
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "I give him time and still cannot get a break without shouting.",
+          "love_sees": "Both your need for space and his wish for attention matter; shouting can be repaired."
+        },
+        {
+          "person_sees": "His repeated requests seem like a demand that can never be satisfied.",
+          "love_sees": "He keeps finding a way to reach for connection, even if he may not yet have words for what he needs."
+        },
+        {
+          "person_sees": "He does not understand when I speak softly.",
+          "love_sees": "He may still be learning how to move from being together to being apart; that learning can take time."
+        },
+        {
+          "person_sees": "The time spent together seems never to be enough.",
+          "love_sees": "The moments he asks for are opportunities to discover what he particularly loves sharing with you, without needing to give every moment."
+        },
+        {
+          "person_sees": "His coming back again and again feels like an interruption.",
+          "love_sees": "His return may be an invitation to find a little closeness that can exist alongside your need for space."
+        }
+      ],
+      "chosen": "2 — It sees his repeated requests as a way of reaching for connection, without requiring either of you to change first.",
+      "sight": "You see requests that never seem to end. Love sees a child finding his way to reach for connection, even when he may not have words for what he needs.",
+      "goodness": "His repeated reaching shows a wish to be close to you; your own need for space matters too.",
+      "act": "Say, “I’m sorry I shouted.” When he is ready, ask what he most enjoys doing together, and enjoy hearing his answer."
+    },
+    "card": {
+      "first_try": "Not provided.",
+      "why_short": "Not provided.",
+      "hook": "What feels like a never-ending request for attention may be your child’s way of reaching for closeness, even when he has no words for what he needs.",
+      "expanded": "Your need for space matters too. Even when his requests are hard to hear, you can notice that he keeps turning toward you. There is something tender in a child wanting to be close to you.",
+      "practise": "When things are calm, say, “I’m sorry I shouted.” When he is ready, ask, “What do you most enjoy doing with me?” Enjoy hearing his answer.",
+      "closing": "See the closeness in his reaching."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 31.4,
+    "cost": 0.009545000000000001
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "My husband doesn't listen when I ask for time without his phone.",
+          "love_sees": "My wish for his attention matters, and I can express it without dismissing my hurt."
+        },
+        {
+          "person_sees": "His phone takes him away from me.",
+          "love_sees": "The same phone may hold things he finds interesting or enjoyable; my wish for his attention still matters."
+        },
+        {
+          "person_sees": "The phone seems to compete with our relationship.",
+          "love_sees": "It may also connect him with other people who matter to him."
+        },
+        {
+          "person_sees": "Whenever he holds his phone, that is all I can see.",
+          "love_sees": "The phone is only one part of the person beside me, not the whole of him."
+        },
+        {
+          "person_sees": "Even being home together feels spoiled by his phone.",
+          "love_sees": "Being in the same room is a chance to notice each other, even though physical presence is not the same as the attention I want."
+        }
+      ],
+      "chosen": "2 — It looks anew at the phone itself, without requiring him to change or dismissing her wish to be heard.",
+      "sight": "You see a phone taking your husband away. Love sees that it may also hold things he enjoys; your wish for his attention still matters.",
+      "goodness": "The phone may be a place where he finds something interesting or enjoyable.",
+      "act": "If it feels natural, ask whether he would like to show you something he enjoys on his phone."
+    },
+    "card": {
+      "first_try": "Not included.",
+      "why_short": "Not included.",
+      "hook": "The phone that feels like it takes your husband away may also hold things he enjoys. Your wish for his attention matters, and his enjoyment matters too.",
+      "expanded": "Your longing for time with him is real. If there is something he enjoys on his phone, it could be a small part of his day you get to know, too. Curiosity can make room for both your wishes.",
+      "practise": "The next time he is on his phone, if it feels natural, ask, “Would you like to show me something you enjoy on there?” You might look at it together for a moment.",
+      "closing": "His phone may hold something to share."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 36.9,
+    "cost": 0.011109999999999998
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "He does not listen when I ask for less phone time.",
+          "love_sees": "It makes sense to miss his attention; your wish for time together matters."
+        },
+        {
+          "person_sees": "His phone is a barrier between us.",
+          "love_sees": "It may also be a window into the things that draw his interest, if he wants to share them."
+        },
+        {
+          "person_sees": "He is at home but absorbed in his phone.",
+          "love_sees": "You still share a space, even if being in the same room is not the same as the connection you miss."
+        },
+        {
+          "person_sees": "The phone takes his attention away from home.",
+          "love_sees": "It may also connect him with people and parts of life beyond the house."
+        },
+        {
+          "person_sees": "The sight of his phone brings anger.",
+          "love_sees": "The same screen can hold something that might be enjoyed together, if you both wish."
+        }
+      ],
+      "chosen": "2 — It finds a possible doorway to knowing him in the very object that feels like a barrier, without requiring him to change.",
+      "sight": "You see a phone between you. Love sees a possible window into what interests your husband.",
+      "goodness": "The phone may hold things he finds interesting that he could choose to share.",
+      "act": "If it feels right, ask what he has been enjoying on his phone and listen with curiosity; you can still tell him you miss time together."
+    },
+    "card": {
+      "first_try": "—",
+      "why_short": "—",
+      "hook": "The phone that feels like a wall between you may also hold something your husband enjoys, and that you could enjoy discovering together, if he wishes.",
+      "expanded": "What catches his interest may be something you have never seen. A story, a song or an idea on that screen could offer you a glimpse of his world. You can be curious about it while still missing time together.",
+      "practise": "When it feels right, you could ask, “What have you been enjoying on your phone lately?” Listen with curiosity. You might also say, “I miss spending time together.”",
+      "closing": "A phone can be a window, too."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 25.7,
+    "cost": 0.0162442
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "Retirement has left me feeling unneeded and lonely.",
+          "love_sees": "Your feelings matter, and your worth does not depend on being needed."
+        },
+        {
+          "person_sees": "Long days with nobody needing me.",
+          "love_sees": "Hours no longer claimed by work can hold companionship chosen for pleasure, not obligation."
+        },
+        {
+          "person_sees": "Days that seem empty.",
+          "love_sees": "Unclaimed time makes room to discover what interests you now, without having to make it useful."
+        },
+        {
+          "person_sees": "My working years are behind me.",
+          "love_sees": "Those years have left you with experiences and stories that can be enjoyed and shared, even when no one needs advice."
+        },
+        {
+          "person_sees": "A day that feels too long.",
+          "love_sees": "A day with fewer demands can offer room to notice and enjoy the life around you at your own pace."
+        }
+      ],
+      "chosen": "2 — It turns being unneeded toward freely chosen company, without requiring anyone to change.",
+      "sight": "You see long days in which nobody needs you. Love sees time no longer claimed by work, with room for company enjoyed for its own sake.",
+      "goodness": "The hours retirement has opened can hold connection without the demand to be useful.",
+      "act": "Visit a gathering that interests you, if you feel drawn to it, and enjoy a conversation simply for the pleasure of meeting someone."
+    },
+    "card": {
+      "first_try": "Retirement has given you time to enjoy people without needing to be useful.",
+      "why_short": "It has not yet shown how the long hours can make room for company enjoyed for its own sake.",
+      "hook": "The long hours retirement has opened can hold a different kind of company: being with someone simply because you enjoy each other, not because you are needed.",
+      "expanded": "You do not have to fill every hour or have something to offer. A conversation can be a place where two people simply enjoy meeting. Someone you meet may welcome that time together, just as it is.",
+      "practise": "If you feel drawn to it, visit a gathering that interests you. Say hello to someone and enjoy a conversation, with nothing you need to do for them.",
+      "closing": "Let these open hours hold unhurried company."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 29.4,
+    "cost": 0.0092275
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "Retirement has left the days long and empty, and they feel unneeded.",
+          "love_sees": "Their sense of loss deserves kindness; their worth does not depend on being needed."
+        },
+        {
+          "person_sees": "The hours that used to hold work now seem empty.",
+          "love_sees": "Those hours are no longer claimed by work and can hold an interest for its own sake, not because it is useful."
+        },
+        {
+          "person_sees": "A day without work feels like a day with nothing to offer.",
+          "love_sees": "A day without the demands of work may leave room to notice small pleasures that a busy day could pass by."
+        },
+        {
+          "person_sees": "Nobody needs them, so there seems little reason to reach out.",
+          "love_sees": "A conversation can be a place for shared enjoyment, not only a response to someone's need."
+        },
+        {
+          "person_sees": "The long days seem to repeat the same emptiness.",
+          "love_sees": "Each unfilled day can leave room for an unexpected discovery, without demanding that they know in advance what it will be."
+        }
+      ],
+      "chosen": "2 — It finds possibility in the actual hours work once occupied, without requiring anyone else to change.",
+      "sight": "You see empty hours now that you have retired. Love sees hours no longer claimed by work, with room for something you enjoy simply because you enjoy it.",
+      "goodness": "The time that feels empty can hold an interest without requiring it to be useful to anyone.",
+      "act": "Let yourself explore something that catches your interest, just for the pleasure of discovering it."
+    },
+    "card": {
+      "first_try": "Not provided",
+      "why_short": "Not provided",
+      "hook": "The hours that feel empty are also hours that belong to you now, with room for something you enjoy simply because you enjoy it, not because anyone needs it.",
+      "expanded": "After retirement, it can feel strange to have time with no task waiting for you. An interest does not have to help anyone or lead anywhere. Your pleasure in discovering it is reason enough to give it time.",
+      "practise": "Tomorrow, choose something that catches your interest—a book, a song, or a new skill. Spend a few minutes exploring it, with nothing to show for it but the pleasure of discovering.",
+      "closing": "Your enjoyment is reason enough."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 30.7,
+    "cost": 0.0092275
+  }
+]

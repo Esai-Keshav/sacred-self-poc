@@ -1,0 +1,130 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child enough attention that he stops asking for more.",
+      "beauty": "Your child keeps turning toward you; your presence is where he seeks closeness.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in meaningful relationships.",
+      "truth": "1. It is exhausting when your child keeps seeking you and only stops after you shout. 2. His repeated bids may be his way of returning to the person he most wants to share life with, not proof you have failed to give enough. 3. The pause after a shout may end the moment without giving either of you the closeness you were hoping for. Chosen: His repeated bids may be his way of returning to the person he most wants to share life with, not proof you have failed to give enough.",
+      "joy": "Enjoying one small, fully present moment with him, without asking it to be enough for the whole day.",
+      "hook": "Your child keeps turning toward you; he may be reaching for the person he most wants close. His repeated asking need not mean you have failed to give enough.",
+      "expanded": "His repeated bids may be his way of returning to the person he most wants to share life with, not proof that you have failed to give enough. A shout may stop the moment, but a warm, clear rhythm can help closeness feel steady—and give you both something good to look forward to.",
+      "practise": "Choose a small, predictable time for just the two of you. When it ends, warmly name what comes next: “I loved playing with you. Now I’ll finish this, and we’ll have our next time later.” If you shout, repair: “I’m sorry I shouted. I love being with you.”",
+      "closing": "Let closeness grow in small, clear moments."
+    },
+    "retries": [
+      "practise has 51 words. Write it in 1-49 words, following the Practise rules of your perspective."
+    ],
+    "tokens": [
+      21222,
+      2542
+    ],
+    "cost": 0.00282656
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving enough attention that my child never asks for more.",
+      "beauty": "Your child keeps turning toward you; that repeated reaching is a living thread between you.",
+      "wisdom": "Love is nurturing and supportive. Love includes you and your child equally.",
+      "truth": "1. It can be exhausting when your child keeps seeking attention, and shouting is not how you want to connect. 2. Your child's repeated bids may be a wish to return to closeness, not a measure of whether your love is enough. 3. A small, steady moment of focused time can become a warm place you both look forward to. Chosen: Your child's repeated bids may be a wish to return to closeness, not a measure of whether your love is enough.",
+      "joy": "Enjoying one small, child-led moment of play or conversation together.",
+      "hook": "Your child keeps turning toward you; that reaching is a living thread between you, not proof that you must give attention until no more is asked.",
+      "expanded": "Your child's repeated bids may be a wish to return to the closeness he enjoys with you, not a test of whether your love is enough. Children are still learning to wait and shift attention. A steady little ritual can give you both something warm to look forward to.",
+      "practise": "If you shouted, repair simply: “I’m sorry I shouted. I love being with you.” Set a small daily pocket of child-led time. Use a timer, then calmly say what you’re doing next and when you’ll reconnect.",
+      "closing": "Let closeness be a ritual, not a test."
+    },
+    "retries": [],
+    "tokens": [
+      9612,
+      1823
+    ],
+    "cost": 0.00101896
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband must put his phone away before we can feel close.",
+      "beauty": "You value the shared time you hope to enjoy with your husband at home.",
+      "wisdom": "Love includes oneself and others equally. Joy can arise through meaningful relationships.",
+      "truth": "1. You have asked for less phone time at home, and you feel frustrated that nothing changes.\n2. The phone has become the face of a deeper wish: to share attention and feel together at home.\n3. A clear invitation to one shared ritual may open a moment of connection without pretending the phone use does not bother you.\nChosen: The phone has become the face of a deeper wish: to share attention and feel together at home.",
+      "joy": "A small moment of shared attention to enjoy together.",
+      "hook": "The phone may be in his hand, but the heart of this is your wish to share the ordinary warmth of home with your husband.",
+      "expanded": "Your wish for shared attention can become an invitation to create a small ritual together, rather than another request to stop. He may use his phone to unwind, while you hope to connect at home. A calm talk could open space for a simple moment together to enjoy.",
+      "practise": "At a calm moment, say, “I miss sharing your attention at home. I’d love us to have dinner phone-free a few nights a week.” Suggest one simple thing to enjoy together. If this keeps happening, speak honestly about how it affects you.",
+      "closing": "Invite the warmth you miss."
+    },
+    "retries": [],
+    "tokens": [
+      9600,
+      5331
+    ],
+    "cost": 0.00277284
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means I must keep asking until he puts his phone away.",
+      "beauty": "Your attention still turns toward the life you share at home.",
+      "wisdom": "Love dissolves negativity by recontextualising it rather than attacking it. Joy arises in meaningful relationships.",
+      "truth": "You can invite a shared moment without making his phone the measure of his love.",
+      "joy": "A small phone-free moment together, doing something you both enjoy.",
+      "hook": "Your attention still turns toward the life you share at home. You can invite closeness without making each time he picks up his phone a measure of love.",
+      "expanded": "You can invite a shared moment without making his phone the measure of his love. It may be his way of unwinding, while you are longing for togetherness. That difference can become a gentle opening: time at home to enjoy one another, not just a repeated argument about a screen.",
+      "practise": "At a calm moment, say you miss sharing his attention and invite one small phone-free time—dinner or a short walk—doing something you both enjoy. If he declines, talk later about what could feel workable for both.",
+      "closing": "Invite closeness without turning the phone into a verdict."
+    },
+    "retries": [],
+    "tokens": [
+      9600,
+      2022
+    ],
+    "cost": 0.00112271
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed every day.",
+      "beauty": "Retirement has given you unclaimed hours that can belong to you, not only to a job.",
+      "wisdom": "Love includes oneself and others equally. Joy explores new possibilities.",
+      "truth": "Your days need not prove your usefulness; they can become a place where you meet life for its own sake.",
+      "joy": "Giving one small, pleasant thing your attention, simply for the joy of it.",
+      "hook": "Retirement has left you with hours no longer claimed by work. They may feel empty, yet they can become yours—not to prove your worth, but to meet life anew.",
+      "expanded": "Your days need not prove your usefulness; they can become a place where you meet life for its own sake. Retirement may also open space for small pleasures and new companionship, if you welcome them. There is no need to fill every hour; let one good moment matter.",
+      "practise": "Tomorrow, choose one small pleasure to give your attention to—a walk, music, a book, or learning something new. Let it be enjoyable, not productive. If the quiet feels lighter with company, invite someone for tea or join a familiar group.",
+      "closing": "Your days can belong to life, not proof."
+    },
+    "retries": [],
+    "tokens": [
+      9583,
+      1983
+    ],
+    "cost": 0.00109867
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being useful every day.",
+      "beauty": "The open hours that feel empty are also yours to shape around what you enjoy.",
+      "wisdom": "Love is unconditional and does not depend on usefulness. Joy can grow through exploring new possibilities.",
+      "truth": "1. Retirement can feel painful when familiar roles and routines change.\n2. The empty hours are not proof that your life is empty; they are space you can slowly shape.\n3. A working role was one way to meet the world; new joys may grow through what you choose to explore and share.\nChosen: Your working role has changed, but life is still offering places for your curiosity and joy to meet it.",
+      "joy": "Enjoying one small pleasure you choose for its own sake, such as music, a walk, or a shared visit.",
+      "hook": "Retirement has left long, quiet hours, but those hours are not proof that your life is empty. They are space you can slowly shape around what brings you alive.",
+      "expanded": "Your job was one place where your time and abilities met the world; now they may find new paths. You don't have to fill every hour or discover a grand purpose at once. A small pleasure, shared interest, or kindness can make a day feel lived in again.",
+      "practise": "Tomorrow, choose one small pleasure—a walk, music, tending a plant, or a visit—and give it an unhurried place in the day. If it feels good, let it become a gentle rhythm, not a new duty.",
+      "closing": "Let your days grow around what brings you alive."
+    },
+    "retries": [],
+    "tokens": [
+      9583,
+      2502
+    ],
+    "cost": 0.001360585
+  }
+]

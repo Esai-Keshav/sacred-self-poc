@@ -1,0 +1,130 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention whenever he asks.",
+      "beauty": "Your child keeps turning to you for closeness; that bond is already precious.",
+      "wisdom": "Love includes oneself and others equally. Joy grows through meaningful relationships.",
+      "truth": "Your love for your child is not measured by how much attention you give.",
+      "joy": "Enjoying a short, undistracted playtime together.",
+      "hook": "Your child keeps turning to you for closeness; that bond is already precious. Love does not mean being available every moment or proving yourself through attention.",
+      "expanded": "Your love for your child is not measured by how much attention you give. Your child may be seeking closeness, not ignoring you. A small, predictable playtime can become something you both look forward to; clear, calm words can guide the rest of the day.",
+      "practise": "Today, set a short timer for child-led play and enjoy it fully. Before it ends, give a gentle warning; when it rings, say, “I loved our time. Now I’m doing this; you can draw nearby.” If you shout, say sorry simply and reconnect.",
+      "closing": "Your love lives beyond any single moment."
+    },
+    "retries": [],
+    "tokens": [
+      6657,
+      1717
+    ],
+    "cost": 0.00094216
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention whenever he asks.",
+      "beauty": "The bond between you is already alive in your child's repeated bids for your attention.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in meaningful relationships.",
+      "truth": "Your love for your child remains real even when you cannot give attention every moment.",
+      "joy": "A small, playful moment together that you both enjoy.",
+      "hook": "Your child's repeated bids for attention show that the bond between you is alive. Love does not require you to be available every moment to prove it.",
+      "expanded": "Your love for your child remains real even when you cannot give attention every moment. He may be asking for closeness in the way he knows how; a steady rhythm of connection and clear, kind transitions may help you both enjoy each other without waiting for shouting to end the moment.",
+      "practise": "When calm, say, “I’m sorry I shouted. I love being with you.” Set a short, predictable time for play, then use a timer and calmly say when you’ll reconnect. Keep that promise, so connection has a gentle rhythm.",
+      "closing": "Your love is bigger than any one moment."
+    },
+    "retries": [],
+    "tokens": [
+      6657,
+      1387
+    ],
+    "cost": 0.00077141
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means I must make him put the phone down before we can be close.",
+      "beauty": "Your anger reveals that you already value being truly present with one another at home.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Your capacity for love and presence remains yours, whatever he does with his phone.",
+      "joy": "A shared, phone-free cup of tea or meal, enjoyed as a small moment of togetherness.",
+      "hook": "Your anger points to how much you value being present together. Love need not wait for him to put down his phone before you can offer warmth.",
+      "expanded": "Your capacity to offer warmth is yours, even while his phone use frustrates you. He may not realize how much this bothers you, or may be unwinding in a way he has not considered. A gentle, specific request could open a small moment of connection.",
+      "practise": "At a calm time, say, “I miss being present together. Could we choose one phone-free meal or 20 minutes tonight?” Enjoy the moment if he agrees; if not, return to what shared time could work for both.",
+      "closing": "Let closeness begin with one honest invitation."
+    },
+    "retries": [],
+    "tokens": [
+      6645,
+      2313
+    ],
+    "cost": 0.00123429
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband must put his phone away when he is home.",
+      "beauty": "Beneath your anger is the love you already carry for sharing time together.",
+      "wisdom": "Love is unconditional, not transactional. Joy arises in meaningful relationships.",
+      "truth": "Your love for him is not measured by whether he puts his phone down.",
+      "joy": "Enjoying a shared meal or walk with your phones set aside.",
+      "hook": "Beneath your anger is your love for being together. His phone need not decide whether that love can be expressed; a gentle invitation can open a moment of closeness.",
+      "expanded": "Your love for him is not measured by whether he puts his phone down. He may not realize how much this matters to you. A calm invitation to share a meal or walk can open a moment of closeness to enjoy together, not a test.",
+      "practise": "At a calm moment, say, “I’d love us to put our phones aside for dinner tonight and enjoy each other’s company.” Agree on a small, realistic time together, and keep the conversation about connection rather than the phone itself.",
+      "closing": "Let love invite closeness, not keep score."
+    },
+    "retries": [],
+    "tokens": [
+      6645,
+      1768
+    ],
+    "cost": 0.001711475
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed for a job.",
+      "beauty": "The care you want to share is still yours to give.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in meaningful relationships.",
+      "truth": "Your worth and capacity to love remain, even when your working role ends.",
+      "joy": "Sharing an unhurried conversation with someone you enjoy.",
+      "hook": "Retirement may have ended a role, but it has not ended the care you can share. Your worth was never measured by how many people needed your job.",
+      "expanded": "Your worth and capacity to love remain, even when your working role ends. The people around you may welcome your company or a small, freely offered contribution, though you need not prove your value by being useful. There may be pleasure in discovering new ways to connect and share life.",
+      "practise": "This week, choose one small source of connection: call someone you enjoy, visit a community group, or offer your experience where it is welcome. Let the moment be about sharing life, not proving you are needed.",
+      "closing": "Your worth did not retire."
+    },
+    "retries": [],
+    "tokens": [
+      6628,
+      1275
+    ],
+    "cost": 0.00071512
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed.",
+      "beauty": "The wish to share your days with others is still alive in you.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy arises in meaningful relationships.",
+      "truth": "Your worth does not depend on being needed; the love in you remains.",
+      "joy": "An unhurried conversation with someone you enjoy, simply for the pleasure of being together.",
+      "hook": "Retirement may have changed your days, but it has not taken away your wish to share life with others. Your worth is not measured by how many people need you.",
+      "expanded": "Your worth does not depend on being needed; the love in you remains. Retirement can leave a real gap when familiar roles and rhythms end. Someone in your circle may be longing for your company, not your help. A shared story, meal, or walk could bring warmth to both lives.",
+      "practise": "This week, invite someone you enjoy for tea or a walk, simply to share time—not because you must be useful. Add one regular activity that gives your days a gentle shape, such as a class, group, garden, or volunteering if it appeals.",
+      "closing": "Your worth remains; love still grows."
+    },
+    "retries": [
+      "The closing has 10 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "tokens": [
+      15099,
+      2097
+    ],
+    "cost": 0.00143653
+  }
+]

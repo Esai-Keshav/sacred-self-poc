@@ -1,0 +1,31 @@
+--- /tmp/claude-1000/s/511770672276/scratchpad/agent_before_v59.py	2026-12-27 17:46:30.945666636 +0530
++++ agent.py	2026-12-27 17:46:30.972989125 +0530
+@@ -68,23 +68,23 @@
+     # Written first; the card is built from them. exclude=True keeps them out of model_dump() and model_dump_json().
+     belief: str = Field(
+         exclude=True,
+-        description="Always write this in full, because the card is built from it. The false belief in one line: 'Love means…', 'Worth means…' or 'Joy means…'.",
++        description="Always write this in full, because the card is built from it. As 'belief' in section 4.",
+     )
+     beauty: str = Field(
+         exclude=True,
+-        description="Always write this in full, because the card is built from it. The one love or goodness hidden inside the very thing that troubles them: a gift they already have, not a need they must meet or praise for their effort. In abuse or danger, write only 'Safety first'.",
++        description="Always write this in full, because the card is built from it. As 'beauty' in section 4. In abuse or danger, write only 'Safety first'.",
+     )
+     wisdom: str = Field(
+         exclude=True,
+-        description="Always write this in full, because the card is built from it. The two Love & Joy principles chosen: first the one that answers 'belief', then the one that opens joy. In abuse or danger, write only 'Safety first'.",
++        description="Always write this in full, because the card is built from it. As 'wisdom' in section 4. In abuse or danger, write only 'Safety first'.",
+     )
+     truth: str = Field(
+         exclude=True,
+-        description="Always write this in full, because the card is built from it. What the first principle in 'wisdom' shows is true instead of 'belief', in one plain sentence. In abuse or danger, write only 'Safety first'.",
++        description="Always write this in full, because the card is built from it. As 'truth' in section 4, in one plain sentence. In abuse or danger, write only 'Safety first'.",
+     )
+     joy: str = Field(
+         exclude=True,
+-        description="Always write this in full, because the card is built from it. One joy they can live here, opened by the second principle in 'wisdom'. In abuse or danger, write only 'Safety first'.",
++        description="Always write this in full, because the card is built from it. As 'joy' in section 4. In abuse or danger, write only 'Safety first'.",
+     )
+ 
+     # The card the person sees.

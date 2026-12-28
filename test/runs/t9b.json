@@ -1,0 +1,128 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "living": "When my child keeps asking for me and my soft words do not bring a pause, I shout, and he leaves. I see how much he may enjoy being close to me, and I enjoy being close to him too. I can apologise and still set a kind limit. I don’t need him to stop wanting me to have time to myself. I gladly share something we both enjoy and tell him when I can return.",
+      "hook": "Your child may keep seeking you because being close to you brings him joy. You can enjoy the love in his reaching without having to give every moment.",
+      "expanded": "The time you share can be a chance to discover delight together, rather than something to measure. With a clear, kind limit and a promise you can keep, you can make room for your own time while welcoming him back.",
+      "practise": "Gladly share something you both enjoy with your child. Say, “I need a little time, then we can play,” and return as promised. Choose a wait he can manage, keep him nearby if he needs supervision, and apologise if you shout.",
+      "closing": "A child’s wish for closeness can become shared joy."
+    },
+    "route": "corrected",
+    "cost": 0.0082437,
+    "retries": []
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "living": "Office politics makes it hard to stay, and I need this job. I notice that I can still take care with my work and offer something useful to the people around me. I enjoy knowing that my contribution is mine to make; I do not need everyone to agree with me or notice it. I turn to my next task gladly, and I keep my options open.",
+      "hook": "You can take pleasure in doing your work well, and offer your sincerity freely, without letting office politics decide the kind of person you become.",
+      "expanded": "Each task is a chance to bring your care and skill into the day. A sincere contribution can make working life better for the people around you, too. You can enjoy doing your work with care while leaving others free to choose how they act.",
+      "practise": "As you work, enjoy giving one task your sincere attention, knowing it may help someone else too. Communicate clearly, keep a private record of specific incidents, and explore other jobs discreetly.",
+      "closing": "Your care can shine through the work you do."
+    },
+    "route": "corrected",
+    "cost": 0.00517745,
+    "retries": []
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "living": "My team does not share my speed or my wish to earn and grow. Yet I can enjoy how much I want us all to do well. I no longer need them to want growth exactly as I do. I can be curious about what each person finds worth doing, and gladly invite their ideas on a task. My drive can help me notice and encourage what matters to them.",
+      "hook": "You want your whole team to earn and grow. That wish can help you bring out what matters to each person, without making your pace theirs.",
+      "expanded": "Your enthusiasm can open a door for others to discover what they enjoy and do well. Each person may have a different reason to take on a task. Finding it together can make work a place where everyone's strengths have room to grow.",
+      "practise": "At your next team conversation, share what excites you about a goal and invite each person to share what interests them. Explore how a task could draw on their interests, agree on who will do it, and appreciate progress together.",
+      "closing": "Your joy in growth can help others find theirs."
+    },
+    "route": "corrected",
+    "cost": 0.0036333,
+    "retries": []
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "living": "I feel guilty that I cannot do more at home, with so much work at the office and at home. Then I notice how beautifully the men at home are stepping up. Their care is here for me to enjoy, not a debt I must repay. I don't need anyone to count what I have done. I thank them gladly and welcome their help.",
+      "hook": "You can see the love in the way the men at home are stepping up, and enjoy receiving their care without counting what you can give back.",
+      "expanded": "This full week is also a chance to see your family’s care in action. Their willingness to help is something you can celebrate together. Let their love reach you, and let your own love be present in the warmth with which you receive it.",
+      "practise": "When you are together at home, gladly tell the men how much their help means to you. Share your joy in the care you give one another, and let their support be a gift you enjoy.",
+      "closing": "Their help lets love fill your home differently."
+    },
+    "route": "corrected",
+    "cost": 0.0049633,
+    "retries": []
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "living": "The sight of my husband holding his phone stirs anger in me. I have asked him to spend less time on it at home, and he still does not listen. Yet I can feel how much I enjoy being close to him. I don’t need him to put his phone down before I can feel the love behind that wish. I gladly invite him to share a moment together.",
+      "hook": "Your wish to be close to your husband is love reaching toward him. Let it be an invitation to enjoy each other, not a count of his phone time.",
+      "expanded": "There is joy in wanting to share life with the person you love. Your wish can become a warm invitation to be together, rather than a struggle with a phone. Even a simple moment of attention can be something you both enjoy.",
+      "practise": "When you are home together, invite your husband to share a moment of each other’s company, with your phones set aside. You could say, “I love being with you; shall we have some time together without our phones?”",
+      "closing": "Love turns longing for company into an invitation."
+    },
+    "route": "corrected",
+    "cost": 0.00636305,
+    "retries": []
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "living": "I retired last year, and the days feel long when nobody needs me. I notice my wish to be useful; there is care in that wish, still ready to be shared. These hours are also an invitation to discover what I enjoy, without waiting for someone to need me. I gladly look for a local group where I might explore an interest alongside others.",
+      "hook": "Your wish to be needed holds a wish to give. Now your time can be a place to discover what you love and share it freely.",
+      "expanded": "Retirement offers time to follow an interest simply because it brings you alive. You may find people who enjoy it too, and discover the pleasure of learning and sharing together. Your care has room to take a new shape, without needing a role to give it meaning.",
+      "practise": "Look for a local group around an interest you might enjoy, and explore it alongside others. If the emptiness persists, tell someone you trust or speak with a doctor or counsellor.",
+      "closing": "Your care can flower beyond your working years."
+    },
+    "route": "corrected",
+    "cost": 0.00647165,
+    "retries": []
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "living": "I am in my second year of engineering, and I have no interest in my classes. I still want to study design, and I love that something in me is drawn to it. My friends look happy in their courses; I can enjoy seeing that without needing my life to match theirs. I let myself explore design with delight, while I find out what choices I have.",
+      "hook": "Your wish to study design is something you can begin to enjoy now. You don't have to measure it against the happiness you see in your friends.",
+      "expanded": "Seeing your friends look happy in their courses can remind you how wonderful it is to feel drawn to what you learn. Your interest in design is here to be enjoyed, too, and you can explore it as you discover the choices open to you.",
+      "practise": "Choose a design activity that interests you and enjoy exploring it, just for the pleasure of discovering what you can create. Ask an academic adviser about design options, transfers, costs and credits.",
+      "closing": "Your love of design is a beginning in itself."
+    },
+    "route": "corrected",
+    "cost": 0.0049077,
+    "retries": []
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "living": "I eat lunch alone while everyone else is with their groups, and I act busy on my phone. I notice how much I would like to know the people around me. I enjoy the thought that there are people here I have yet to meet. I do not need a group to choose me before I can be curious about someone. I put my phone down and gladly say hello.",
+      "hook": "Your wish to know people is a beautiful beginning in this new city. You can let that wish lead you, without having to find a group today.",
+      "expanded": "The people around you have stories you have not heard yet, and you have your own to share. A hello can give you both a chance to discover something new. Let your curiosity make this new college a place to meet people, one conversation at a time.",
+      "practise": "At lunch, share a hello with someone nearby and enjoy the chance to get to know them. You could put your phone aside and say, “I’m new here. May I join you?”",
+      "closing": "Your curiosity can be the beginning of friendship."
+    },
+    "route": "corrected",
+    "cost": 0.0049278,
+    "retries": []
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "living": "Five companies have said no, and all my friends are celebrating their placements. I notice how much I want to find work I can look forward to, and I love that this hope is still mine. I can be glad for my friends without needing their timing to be mine. When I speak with a friend, I share what I hope for and listen to what they look forward to.",
+      "hook": "Your wish to find work you enjoy is something to cherish. You can share in your friends’ happiness while allowing your own hope its own time.",
+      "expanded": "A friend’s good news need not set the clock for your own life. You can enjoy hearing what they look forward to and share what you hope for, too. There is room in your friendship for more than one kind of beginning.",
+      "practise": "When you next speak with a friend, share what you hope to do in your work and invite them to share what they look forward to in theirs. When you feel ready, ask your campus placement adviser for feedback and help preparing for interviews.",
+      "closing": "A friend’s joy leaves room for your own hope."
+    },
+    "route": "corrected",
+    "cost": 0.00765755,
+    "retries": []
+  }
+]

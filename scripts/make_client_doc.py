@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 import agent
 import config
-from prompts import COMMON_FILES, build_system_prompt
+from prompts import build_system_prompt
 
 OUT = Path(__file__).parent.parent / "docs" / "client-prompts.md"
 
@@ -44,7 +44,7 @@ Client review copy. Generated {date.today().isoformat()} from the live codebase.
 ## How a card is generated
 
 1. The person types one short thought about their own life.
-2. The app sends that thought to the model twice, in parallel: once as Willingness, once as Love & Joy.
+2. The app sends that thought to the model twice, in parallel: once as Willingness + Reason, once as Love & Joy.
 3. Each call returns one structured card: hook, expanded text, practise, closing, plus hidden notes.
 4. Code checks the card (lengths, punctuation, banned phrases). A failed check goes back to the model to rewrite, up to 8 times.
 5. A passing card is saved and shown. A non-personal message (general knowledge, coding, news) returns no card.
@@ -59,21 +59,17 @@ Client review copy. Generated {date.today().isoformat()} from the live codebase.
 
 ### Per perspective (fixed until the prompt files change)
 
-Willingness loads these common files, in this order: {", ".join(f"`prompt/{name}`" for name in COMMON_FILES)}. Together they cover scope, grounding rules, the decision ladder, voice and tone, card field rules, practise rules, the crisis exception, and the final check. It then adds `prompt/willingness.md`, with its 22 teachings from `prompt/teachings.md` inserted at the `{{TEACHINGS}}` marker.
+Willingness + Reason loads only `prompt/willingness_reason.md`. It holds the purpose, the thinking steps, 22 teachings, card and voice rules, client corrections and worked examples. Its crisis section is {"included" if config.CRISIS_RULES else "left out"} (`CRISIS_RULES = {config.CRISIS_RULES}`).
 
 Love & Joy loads only `prompt/love_joy.md`, which carries its own rules, safety safeguards, voice and examples.
 
 Love & Joy limits are written in its own file. Willingness numbers are filled from config at build time: hook {config.HOOK_MIN_WORDS}–{config.HOOK_MAX_WORDS} words, expanded {config.EXPANDED_MIN_WORDS}–{config.EXPANDED_MAX_WORDS}, closing {config.CLOSING_MIN_WORDS}–{config.CLOSING_MAX_WORDS}, practise {config.practise_words("willingness")}.
 
-### Willingness only
-
-Willingness also gets the v5 voice guide (`prompt/language_v5.md`, chosen by `PROMPT_VERSION = "{config.PROMPT_VERSION}"`) and 8 worked examples in the `EXAMPLES_V5` list in `prompts.py`. Love & Joy gets no voice guide, and its examples are inside its file.
-
 ### Output format sent with every call
 
 The model must fill these fields, in this order. Hidden fields shape the visible card but are never shown to the person.
 
-#### Willingness card fields
+#### Willingness + Reason card fields
 
 | Field | Shown to person? | Instruction sent to the model |
 |---|---|---|
@@ -95,9 +91,9 @@ Four fields only, with their own descriptions. There is no `reflection` or `teac
 - Temperature: not sent (this model rejects it)
 - Timeout: {config.settings.request_timeout:.0f} seconds per call
 
-## Full prompt — Willingness
+## Full prompt — Willingness + Reason
 
-Everything the model receives as system prompt for a Willingness card, in order: common rules, the Willingness file with teachings inserted, the v5 voice guide, then the examples.
+Everything the model receives as system prompt for a Willingness + Reason card, which is that file alone with the word limits filled in.
 
 ```text
 {w}

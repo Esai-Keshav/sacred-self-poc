@@ -1,0 +1,242 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying, learning and growing your abilities.",
+      "hidden": "The satisfaction of seeing what you have learned, beyond your place in class.",
+      "celebrate": "The work you are putting in and the good marks you have earned.",
+      "shift": "Until now you saw your good marks as never enough; now you can see them as signs of what you have already learned, not just a place in a ranking.",
+      "hook": "Your good marks show how much you have learned. You can enjoy that progress as your own, even when your parents are focused on coming first.",
+      "expanded": "Each topic you understand is something you get to keep, whatever your place in class. Your parents may want you to do well, but shouting is not a fair way to encourage you. You deserve kindness as you learn.",
+      "practise": "Next time you study, pause to notice one thing you understand now that you didn't before. When things are calm, you could say, “I am studying. Please speak to me without shouting.” If you need support, talk to a trusted teacher or another adult.",
+      "closing": "Your learning is worth more than a rank."
+    },
+    "retries": [],
+    "tokens": [
+      6105,
+      864
+    ],
+    "cost": 0.00474495
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Learning and building knowledge at school.",
+      "hidden": "The satisfaction of understanding and the achievement already present in good marks, overshadowed by the demand to come first.",
+      "celebrate": "The work they have put in and the good marks they have earned.",
+      "shift": "Until now you saw good marks as never enough because they were not first place; now you can see them as signs of learning and effort that already belong to you.",
+      "hook": "Your good marks show how much you have already learned. They are not simply steps towards coming first; they are achievements you can enjoy as your own.",
+      "expanded": "Every topic you understand is part of what you are building, whatever your rank. Your parents may hope for a good future for you, but their hopes do not make shouting fair. The good marks you have earned are already worth recognising.",
+      "practise": "Next time you study, notice one thing you understand and take a moment to appreciate what you have learned. If you feel comfortable, tell your parents, “I am working hard. Please speak to me without shouting.” You can also talk to a trusted teacher or another trusted adult.",
+      "closing": "Your learning belongs to you, beyond any rank."
+    },
+    "retries": [],
+    "tokens": [
+      6105,
+      839
+    ],
+    "cost": 0.01179475
+  },
+  {
+    "name": "grandmother",
+    "question": "My grandmother died this year. Sunday lunches at her house have stopped and I miss them.",
+    "card": {
+      "experience": "Sharing Sunday lunches and time together at your grandmother's house.",
+      "hidden": "The love and closeness in the time you shared, held in your memories of those lunches.",
+      "celebrate": "The bond with your grandmother and the Sunday time you shared.",
+      "shift": "Until now you saw the Sunday lunches that have stopped; now you can also see the love and time you shared with your grandmother, which remain part of your life.",
+      "hook": "Those Sunday lunches were a way of sharing time with your grandmother. They have stopped, but the love you shared is still part of your life.",
+      "expanded": "I’m sorry your grandmother died. Those lunches were more than a meal: they were time you had together. Missing them can be a way of feeling how much that time mattered. You don’t need to make the sadness go away.",
+      "practise": "Next Sunday, if it feels right, take a quiet moment to remember a lunch at her house. Let yourself miss her and also hold close what you loved about being with her. There is no need to feel cheerful.",
+      "closing": "The love you shared still belongs to you."
+    },
+    "retries": [],
+    "tokens": [
+      6088,
+      506
+    ],
+    "cost": 0.0029805
+  },
+  {
+    "name": "grandmother",
+    "question": "My grandmother died this year. Sunday lunches at her house have stopped and I miss them.",
+    "card": {
+      "experience": "Sharing Sunday lunches and a loving bond with your grandmother.",
+      "hidden": "The closeness those lunches held, which can still be remembered and cherished.",
+      "celebrate": "The time you shared with your grandmother and the bond it holds.",
+      "shift": "Until now you saw the Sunday lunches that have stopped; now you can see the bond with your grandmother that those lunches hold and that you can carry with you.",
+      "hook": "Those Sunday lunches were a way of sharing love with your grandmother. Though they have stopped, the bond you shared is still yours to remember and cherish.",
+      "expanded": "The lunches were time you shared with your grandmother, and the love in those hours is part of your life together. You don't have to make yourself feel cheerful. You can miss her and treasure those Sundays in your own time.",
+      "practise": "On a Sunday, if it feels right, give yourself a quiet moment to remember one part of lunch at her house. Let whatever you feel be there. You could also share that memory with someone who knew her.",
+      "closing": "The love you shared is still yours to hold."
+    },
+    "retries": [],
+    "tokens": [
+      6088,
+      674
+    ],
+    "cost": 0.0038205
+  },
+  {
+    "name": "brother",
+    "question": "My younger brother earns more than me now. At family dinners I go quiet.",
+    "card": {
+      "experience": "Sharing family dinners with a younger brother who earns more.",
+      "hidden": "The possibility of enjoying time as siblings without using earnings to measure either person's place.",
+      "celebrate": "Their shared place in the family and the good their brother's earnings can bring him.",
+      "shift": "Until now you saw family dinners through the difference in your earnings; now you can see them as time with your brother, where his earnings do not decide either person's place.",
+      "hook": "Your brother’s earnings don’t decide your place beside him. Family dinner can be time to enjoy being siblings, rather than a measure of who is doing better.",
+      "expanded": "You and your brother are more than the amounts you earn. His higher pay can be good for him without making your own life smaller. At dinner, there is room for your feelings and for the possibility of enjoying time together.",
+      "practise": "At the next dinner, let yourself be quiet if you need to. When you feel ready, share one small thing about your day or talk with your brother about something other than work. You don’t have to compare.",
+      "closing": "Your brother’s earnings do not diminish your place."
+    },
+    "retries": [],
+    "tokens": [
+      6086,
+      679
+    ],
+    "cost": 0.003819
+  },
+  {
+    "name": "brother",
+    "question": "My younger brother earns more than me now. At family dinners I go quiet.",
+    "card": {
+      "experience": "Sharing family dinners with your younger brother as your working lives unfold.",
+      "hidden": "The chance to enjoy being siblings, beyond comparing what each of you earns.",
+      "celebrate": "Your brother’s higher income and the family time you share, without making either person’s pay a measure of their worth.",
+      "shift": "Until now you saw your brother’s higher pay as a comparison that leaves you quiet at dinner; now you can see that you are siblings sharing a table, not two people whose worth is ranked by income.",
+      "hook": "Your place at the family table is not measured by your income. Your brother’s higher pay is one part of his life, not a ranking of the two of you.",
+      "expanded": "It can feel uncomfortable to sit with that comparison. Your brother’s pay is something good in his life, and it does not tell the story of your life or your relationship. There is room at the table for both of you, just as you are.",
+      "practise": "At the next dinner, if you feel yourself going quiet, take a breath and let yourself be there without measuring either of you. You could share one small thing from your day or talk with your brother about something other than work.",
+      "closing": "You are siblings, not figures on a payslip."
+    },
+    "retries": [],
+    "tokens": [
+      6086,
+      959
+    ],
+    "cost": 0.005243
+  },
+  {
+    "name": "roommate",
+    "question": "My roommate of three years hardly talks to me now. I don't know what I did.",
+    "card": {
+      "experience": "Sharing a home with a roommate for three years.",
+      "hidden": "The value of the time they have shared and the possibility of understanding each other better.",
+      "celebrate": "The three years they have shared a home and the possibility of speaking openly without assuming blame.",
+      "shift": "Until now you saw the silence as a possible sign that you did something wrong; now you can see that it leaves room for a conversation and greater understanding.",
+      "hook": "Three years of sharing a home matter, even when conversation grows quiet. This silence does not tell you that you did something wrong; there is room to understand.",
+      "expanded": "Living together for three years is something you have shared. Your roommate’s quiet does not erase that time, and you do not have to fill the silence with blame. They may have reasons you do not yet know.",
+      "practise": "When you next have a quiet moment together, you could say, “I’ve noticed we aren’t talking much lately. If something is on your mind, I’m open to talking.” Give them room to respond, and remember that you deserve kindness and clarity too.",
+      "closing": "Silence leaves room for understanding, not just blame."
+    },
+    "retries": [],
+    "tokens": [
+      6088,
+      600
+    ],
+    "cost": 0.0034505
+  },
+  {
+    "name": "roommate",
+    "question": "My roommate of three years hardly talks to me now. I don't know what I did.",
+    "card": {
+      "experience": "Sharing a home with a roommate for three years.",
+      "hidden": "The possibility of seeking understanding and making room for connection, without having to guess who is at fault.",
+      "celebrate": "The three years they have shared a home and the care they feel for their connection.",
+      "shift": "Until now you saw your roommate's quiet as something you might have caused; now you can see a chance to seek understanding without assuming blame.",
+      "hook": "The connection you have shared over three years matters. Their silence does not tell you that you did something wrong; it leaves room for a gentle conversation.",
+      "expanded": "The time you have shared makes this relationship worth tending, even if you don't know what has changed. Your roommate may have reasons for being quiet that have nothing to do with you. A conversation can make room for both of you, without assuming fault.",
+      "practise": "When you have a quiet moment, say, “I've noticed we talk less lately, and I miss our conversations. I'd like to understand how things are for you.” Give them room to respond, and remember you don't have to guess or accept blame.",
+      "closing": "You can seek connection without assuming the blame."
+    },
+    "retries": [],
+    "tokens": [
+      6088,
+      769
+    ],
+    "cost": 0.0042691
+  },
+  {
+    "name": "speech",
+    "question": "I gave a presentation at work and my voice shook. I keep replaying it in my head.",
+    "card": {
+      "experience": "Sharing a presentation at work.",
+      "hidden": "The value of sharing something with others, which the memory of a shaking voice has overshadowed.",
+      "celebrate": "The presentation they shared, including the moment their voice shook.",
+      "shift": "Until now you saw a presentation through the sound of your shaking voice; now you can see the whole experience as sharing something at work, even with a shaking voice.",
+      "hook": "You shared something at work, even as your voice shook. Your presentation was more than the sound of your voice; it was also a chance to share something.",
+      "expanded": "Your voice was only one part of what happened. You also shared a presentation at work. When that moment comes back, remember that sharing matters too. Your voice did not have to sound perfect for you to share what you came to say.",
+      "practise": "The next time you catch yourself replaying it, gently add the rest: “My voice shook, and I shared my presentation.” Take a slow breath and let yourself return to what you were doing, without needing to settle how it sounded.",
+      "closing": "A shaking voice can still share something meaningful."
+    },
+    "retries": [],
+    "tokens": [
+      6090,
+      694
+    ],
+    "cost": 0.003923
+  },
+  {
+    "name": "speech",
+    "question": "I gave a presentation at work and my voice shook. I keep replaying it in my head.",
+    "card": {
+      "experience": "Sharing something with colleagues through a presentation.",
+      "hidden": "The value of having something to share and bringing it to other people, even with a shaking voice.",
+      "celebrate": "They gave the presentation and shared something with their colleagues.",
+      "shift": "Until now you saw a shaking voice as the whole presentation; now you can see a moment when you shared something with your colleagues, even as your voice shook.",
+      "hook": "Your ideas had a place in the room because you chose to share them. A shaking voice is only one part of a much bigger moment.",
+      "expanded": "You gave your colleagues a chance to hear what you wanted to share. When you replay the moment, the sound of your voice can take up all the space. There was also you, sharing something with other people. That matters too.",
+      "practise": "The next time the presentation comes back to mind, gently recall one thing you shared as well as the sound of your voice. Let yourself appreciate having shared it with your colleagues.",
+      "closing": "Your voice shook, and you still shared something."
+    },
+    "retries": [],
+    "tokens": [
+      6090,
+      736
+    ],
+    "cost": 0.0041042
+  },
+  {
+    "name": "baby",
+    "question": "I look after my baby all day. By evening I have nothing left, and I don't feel like myself anymore.",
+    "card": {
+      "experience": "Caring for your baby while remaining a person with needs of your own.",
+      "hidden": "The care in this part of your life can include you as well as your baby.",
+      "celebrate": "The care you give your baby, and your own needs and identity, which matter too.",
+      "shift": "Until now you saw caring for your baby as leaving nothing for yourself; now you can see that caring for yourself belongs alongside caring for your baby.",
+      "hook": "Caring for your baby is also a time when you deserve to be cared for. You don't have to disappear to be a loving parent.",
+      "expanded": "Your baby's need for care doesn't make yours less important. The love in this part of your life can include you too, not only the person you look after. You are still yourself, even when you feel far from that person.",
+      "practise": "Next time the day feels long, take a small pause when your baby is safe. If someone you trust is available, tell them what help you need. Rest or do something that feels like yours. If you keep feeling unlike yourself, speak with a healthcare professional.",
+      "closing": "Your care can hold both your baby and you."
+    },
+    "retries": [],
+    "tokens": [
+      6093,
+      832
+    ],
+    "cost": 0.00461675
+  },
+  {
+    "name": "baby",
+    "question": "I look after my baby all day. By evening I have nothing left, and I don't feel like myself anymore.",
+    "card": {
+      "experience": "Caring for your baby and sharing the early days of life together.",
+      "hidden": "The relationship being built through everyday care has room for the parent as a whole person, too.",
+      "celebrate": "The care you give your baby, and the person you are beyond that care.",
+      "shift": "Until now you saw caring for your baby as leaving nothing of yourself; now you can see a loving relationship in which you belong and deserve care, too.",
+      "hook": "Your care for your baby is an expression of love, not a measure of how much of yourself you can give away. You belong in that love too.",
+      "expanded": "The care you give your baby is part of a relationship, not just a list of tasks. You are part of that relationship too, and your needs matter in it. Being tired or missing yourself does not mean you love your baby any less.",
+      "practise": "This evening, when your baby is safely settled, take a few minutes to sit, drink water, or do one small thing that feels like you. If someone can help, ask for a specific break. If feeling unlike yourself continues, tell a doctor or health visitor.",
+      "closing": "There is room for you in this love."
+    },
+    "retries": [],
+    "tokens": [
+      6093,
+      930
+    ],
+    "cost": 0.00507435
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "A student learning, studying and earning good marks.",
+      "hidden": "The satisfaction that can come from understanding something and seeing what their own effort has made possible, apart from class rank.",
+      "celebrate": "Their good marks already show what they have learned through study; that learning matters regardless of who comes first.",
+      "hook": "You study and earn good marks, even though your parents keep asking for first place. Those marks show what you have already learned, and that matters.",
+      "expanded": "There can be real satisfaction in seeing how much you have learned and understood. Your good marks reflect learning you have already done. Your parents may want the best for you, but you deserve encouragement and respect, whatever place you come in.",
+      "practise": "After your next study session, pause to notice one thing you understand better, without comparing yourself with anyone else. When things are calm, you could say, “I’m studying, and encouragement helps me more than shouting.” You can also talk to a trusted adult or teacher.",
+      "closing": "Let your learning be yours, not a race."
+    },
+    "retries": [],
+    "tokens": [
+      5544,
+      966
+    ],
+    "cost": 0.0117285
+  },
+  {
+    "name": "promoted",
+    "question": "I have worked in the same company for five years. My junior got promoted before me. I don't feel like giving my best anymore.",
+    "card": {
+      "experience": "Contributing at a company for five years while working alongside a colleague who is growing.",
+      "hidden": "The satisfaction that can come from one's own work and growth, alongside the possibility of appreciating a colleague's progress.",
+      "celebrate": "The junior has taken a step forward, and the user's five years of work show their own commitment and hope to grow.",
+      "hook": "Your junior’s promotion is a step forward for someone you work with; your five years show your own commitment. Your hope to grow matters just as much.",
+      "expanded": "There can be satisfaction in the work you have done over five years, and in seeing a colleague take a step forward. Your own wish to grow matters just as much. You can make room for both without pretending the decision feels fair.",
+      "practise": "At work, choose one task where you can take pride in doing it well, without pushing beyond your limits. Then ask your manager what guided the promotion decision and what specific steps and timeline could lead to your own advancement.",
+      "closing": "Let your growth matter alongside someone else’s success."
+    },
+    "retries": [],
+    "tokens": [
+      5536,
+      1008
+    ],
+    "cost": 0.0054737
+  },
+  {
+    "name": "exam",
+    "question": "I am preparing for a government exam for the third time. My friends all have jobs now. I sit with my books but my mind is not there.",
+    "card": {
+      "experience": "Preparing for a government exam while friends are working.",
+      "hidden": "The satisfaction of learning and understanding something a little better, even while the outcome is uncertain.",
+      "celebrate": "A third attempt gives you another chance to work toward a goal that matters to you.",
+      "hook": "Your third attempt is another chance to work toward a goal that matters to you, even while your friends are following their own paths into work.",
+      "expanded": "There can be satisfaction in understanding something that once felt difficult, one piece at a time. Seeing your friends in jobs may make it harder to notice your own learning as it happens. Your paths can be different, while each deserves care and respect.",
+      "practise": "The next time you sit with your books, choose one small topic and give it ten minutes. Notice one thing you understand a little better. Then take a short break and decide what is realistic to study next, without measuring it against your friends’ jobs.",
+      "closing": "Let your own learning have its own pace."
+    },
+    "retries": [],
+    "tokens": [
+      5540,
+      608
+    ],
+    "cost": 0.0034787
+  },
+  {
+    "name": "failed",
+    "question": "I failed two subjects this semester. I have not told my parents. They are paying my fees with a loan.",
+    "card": {
+      "experience": "Studying with financial support from your parents.",
+      "hidden": "The chance to learn and the shared investment in your education, which the difficult results may have overshadowed.",
+      "celebrate": "Your parents have invested in your education, and you can take an honest next step with them.",
+      "hook": "Your parents’ loan shows how much they have invested in your education. Telling them about these results can be a first step in deciding what comes next together.",
+      "expanded": "Learning can continue even when two results are not what you hoped for. Your parents have helped make that learning possible. You can face these results with honesty and care for both your future and their financial commitment.",
+      "practise": "Before you speak with them, check with your college about retakes, deadlines and any extra fees. Then choose a calm time to say, “I failed two subjects. I want to be honest, and I’m looking into what I can do next.”",
+      "closing": "Let honesty guide your next steps in learning."
+    },
+    "retries": [],
+    "tokens": [
+      5532,
+      794
+    ],
+    "cost": 0.0043987
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "experience": "Finding your own direction in education while studying engineering.",
+      "hidden": "The interest in design that gives you a direction worth exploring, even while engineering feels uninteresting.",
+      "celebrate": "You already know there is a subject you wanted to study for yourself: design.",
+      "hook": "Your wish to study design gives you something real to follow, even while engineering feels distant. Your friends’ paths don't have to decide what happens next.",
+      "expanded": "There can be joy in having a subject you want to learn: design is a direction you wanted for yourself. Your friends may look happy, but you don't need to follow their paths. You can explore yours without having to decide everything today.",
+      "practise": "This week, look at one design course or project that interests you. Ask an academic adviser about switching courses or adding design, including the costs, credits and time involved. If you feel able, tell your parents what draws you to design.",
+      "closing": "Give your own interests room to guide you."
+    },
+    "retries": [],
+    "tokens": [
+      5546,
+      1118
+    ],
+    "cost": 0.012491
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "experience": "Starting a career alongside friends who are also finding their way.",
+      "hidden": "The friendship and shared experience of taking steps toward working lives, even when those steps lead to different outcomes.",
+      "celebrate": "The willingness shown in attending five interviews, and the good news their friends have received.",
+      "hook": "Five rejections can make your friends’ celebrations hard to join. Your five interviews also show your willingness to seek opportunities, even while the outcome remains uncertain.",
+      "expanded": "Starting your career alongside friends can hold the joy of finding your way together, even when your paths move at different speeds. You can care about their good news and feel disappointed for yourself. Both feelings have room in your friendship.",
+      "practise": "The next time your friends celebrate, give yourself permission to join for as long as feels comfortable, or to step away. If you feel ready, tell one friend how you’re feeling. You could also ask your college placement office about feedback and upcoming opportunities.",
+      "closing": "Make room for your own journey alongside theirs."
+    },
+    "retries": [],
+    "tokens": [
+      5541,
+      760
+    ],
+    "cost": 0.00423995
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "experience": "Starting college in a new city and finding a place among other people.",
+      "hidden": "The possibility of getting to know people and being known through the everyday moments of college life.",
+      "celebrate": "Their wish for connection and the possibility of building it one person at a time.",
+      "hook": "The phone helps you get through lunch, and beneath it is a wish to belong. That wish can guide you toward connections, one person at a time.",
+      "expanded": "There is something lovely about getting to know people as you begin life in a new city: small, ordinary moments can slowly become a sense of belonging. You don't need a whole group at once; one friendly exchange can be a beginning.",
+      "practise": "At your next lunch, if it feels manageable, put your phone down for a moment and say hello to someone you recognise from class. You might ask, “Mind if I sit here?” If it doesn't work out, you can try another day.",
+      "closing": "Let belonging begin one small meeting at a time."
+    },
+    "retries": [],
+    "tokens": [
+      5539,
+      676
+    ],
+    "cost": 0.00381745
+  }
+]

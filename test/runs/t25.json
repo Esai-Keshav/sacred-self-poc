@@ -1,0 +1,62 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Caring for your son and his learning.",
+      "hidden": "The love behind your concern, and the chance to understand your son better.",
+      "asking": "How do I get my son to study?",
+      "deeper": "What care for my son is already present in my concern about his studying?",
+      "hook": "Your concern about your son’s studying comes from caring about him. That same care gives you a place to begin: understanding him, not just his studies.",
+      "expanded": "There is love in wanting to support your son’s learning, and closeness in making room to hear his experience. His not studying may have many reasons; you don’t need to decide what they are before listening. Both his needs and yours matter.",
+      "practise": "When studying comes up again, notice the care behind your concern. In a calm moment, tell your son, “I want to understand what studying is like for you.” Listen without assuming, then see whether you can choose one manageable next step together.",
+      "closing": "Your care is a place to begin together."
+    },
+    "retries": [],
+    "tokens": [
+      6114,
+      723
+    ],
+    "cost": 0.0040524
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Wanting more interesting opportunities at work while seeing others receive them.",
+      "hidden": "Your wish for more interesting projects reveals what you value in your work and gives you something worth speaking up for.",
+      "asking": "Why do the good projects always go to others?",
+      "deeper": "What do the projects I want reveal about the work I value?",
+      "hook": "The projects you want reveal something important: you care about the kind of work you do, and you have a voice in shaping what comes next.",
+      "expanded": "There is something worth appreciating in knowing that you want work that interests you. Seeing others receive those projects while you get the work nobody wants may leave you feeling overlooked. Their opportunities and your wish for more interesting work both matter.",
+      "practise": "When projects are assigned, notice what interests you and appreciate your willingness to speak up. Privately tell your manager: “I'd love to contribute to a project like that. Your guidance on how I could be considered for the next one would really help.”",
+      "closing": "Your interest shows the work you value."
+    },
+    "retries": [],
+    "tokens": [
+      6126,
+      835
+    ],
+    "cost": 0.0046274
+  },
+  {
+    "name": "bills",
+    "question": "My husband and I only talk about bills and the children now.",
+    "card": {
+      "experience": "Sharing daily life with her husband and talking about their children and bills.",
+      "hidden": "Their everyday conversations are part of the life they share, with room for each of them to be seen beyond their responsibilities.",
+      "asking": "Where did our connection go?",
+      "deeper": "What shared life is already present in our everyday conversations?",
+      "hook": "Your conversations about bills and the children are part of a life you share. They also hold a chance to see each other, not only the tasks.",
+      "expanded": "There is something precious in sharing a life where you talk about your children and what needs paying. Those everyday conversations are part of your connection. Yet when they are all you talk about, you may miss being known beyond those roles.",
+      "practise": "Next time you talk about the children or bills, notice the life you are sharing and appreciate your own wish to feel close. You might tell him, “I’d love some time to talk about us too. It would help me feel closer to you.”",
+      "closing": "Your shared life holds room for you both."
+    },
+    "retries": [],
+    "tokens": [
+      6121,
+      740
+    ],
+    "cost": 0.01131975
+  }
+]

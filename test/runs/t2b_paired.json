@@ -1,0 +1,61 @@
+[
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "The person's work helps sustain their life.",
+      "meaning": "This seemed to mean having to stay trapped in office politics; seen with love, it means their work is helping them care for their life now.",
+      "hook": "Your work helps sustain your life, and that is something beautiful to see. Office politics need not take away the value of what your work makes possible.",
+      "expanded": "The money you earn is one way you care for your life. You can appreciate what your work makes possible today and still be curious about what else interests you. Let each choice grow from care for the life you are building.",
+      "practise_changes": [],
+      "closing": "Earning a living can be an act of love.",
+      "practise": "At work, keep conversations professional and make private, factual notes of troubling incidents, without including confidential information. When you have a little time, explore one role that interests you, without pressure to leave your job."
+    },
+    "route": "corrected",
+    "cost": 0.0132461,
+    "retries": [],
+    "draft": {
+      "belief": "Love means choosing between my wellbeing and my livelihood.",
+      "beauty": "The job that troubles you also provides income you need right now.",
+      "wisdom": "Love includes oneself and is nurturing. Joy can be found in exploring new possibilities.",
+      "truth": "You can care for yourself while taking steps to protect your income.",
+      "joy": "Exploring a future role that sparks your curiosity.",
+      "hook": "The job that feels so difficult also provides income you need right now. You don’t have to dismiss your wellbeing in order to protect your livelihood.",
+      "expanded": "You can care for yourself while taking steps to protect your income. Office politics can be exhausting, especially when leaving is not affordable. You may be able to make work a little more manageable while quietly exploring possibilities that interest you.",
+      "practise": "At work, keep conversations professional and make private, factual notes of troubling incidents, without including confidential information. When you have a little time, explore one role that interests you, without pressure to leave your job.",
+      "closing": "Your wellbeing and livelihood both matter."
+    }
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "The time retirement offers for unhurried attention and connection.",
+      "meaning": "This seemed to mean the days have no purpose unless someone needs you; seen with love, they offer time to share attention freely and enjoy connection.",
+      "hook": "The time in your days is yours to give to what catches your heart. Your care can find expression without waiting for someone to need it.",
+      "expanded": "Giving someone your full attention can bring a quiet closeness. A kind word or an offer of help can open a moment of connection. Let your interest lead you, and enjoy sharing your time in ways that feel alive to you.",
+      "practise_changes": [
+        {
+          "old": "play a song you enjoy and give yourself those few minutes",
+          "new": "look around and notice something that catches your interest"
+        }
+      ],
+      "closing": "Unhurried time can be a way to share love.",
+      "practise": "Today, look around and notice something that catches your interest. If you can, tell someone you trust how empty the days have felt. A counsellor can also help if the feeling persists."
+    },
+    "route": "corrected",
+    "cost": 0.0112572,
+    "retries": [],
+    "draft": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "The time in your days offers room for something you might enjoy, just for yourself.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise through exploring new possibilities.",
+      "truth": "Your worth does not depend on having a job or being needed by others.",
+      "joy": "The pleasure of listening to a song you enjoy, just for yourself.",
+      "hook": "Retirement can leave a painful space where work once stood. In these long days, there may also be room to discover what matters to you, beyond being needed.",
+      "expanded": "Your worth does not depend on having a job or being needed. Retirement can bring a real sense of loss, and it may take time to find a new rhythm. There may be room for connection and pleasure that belong to you, too.",
+      "practise": "Today, play a song you enjoy and give yourself those few minutes. If you can, tell someone you trust how empty the days have felt. A counsellor can also help if the feeling persists.",
+      "closing": "You are worthy, even when no one needs you."
+    }
+  }
+]

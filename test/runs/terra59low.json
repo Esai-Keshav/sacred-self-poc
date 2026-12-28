@@ -1,0 +1,65 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention until he is satisfied, even when I need space.",
+      "beauty": "Your child keeps seeking connection with you, even when you have already spent time together.",
+      "wisdom": "Love nurtures both child and parent; a clear, kind limit can make room for both their needs.",
+      "truth": "Your child's wish for connection and your need for space can both belong in a loving relationship.",
+      "joy": "Enjoying a moment of connection without feeling that love requires endless attention.",
+      "hook": "Your child's reaching for you is a wish for connection, not a measure of how much love you have already given him or how much more you owe.",
+      "expanded": "It is hard to stay gentle when you feel you have to repeat yourself. Your child may need help learning what happens when you are unavailable; that takes time. A clear, consistent limit can care for both of you without waiting until you shout.",
+      "practise": "At a natural pause, offer a hug and say, “I love being with you. I need some quiet now; we can reconnect after lunch.” Follow through when possible. If you shout, apologize and begin again.",
+      "closing": "Connection and kind limits can live together."
+    },
+    "retries": [],
+    "tokens": [
+      6852,
+      284
+    ],
+    "cost": 0.0019423
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means being given attention whenever we are together.",
+      "beauty": "Being at home together offers a chance for connection, even though his phone use is leaving you feeling unheard.",
+      "wisdom": "Love includes both people equally and nurtures connection without trying to control another person's choices.",
+      "truth": "Sharing a home can hold room for both connection and individual space.",
+      "joy": "Inviting a moment of genuine attention while respecting your own need to be heard.",
+      "hook": "Being at home together can be a chance to connect, even when the sight of his phone has come to feel like a barrier between you.",
+      "expanded": "It hurts to keep asking for attention and feel unheard. You do not have to pretend the phone use is fine, or treat every moment he holds it as a measure of his love. Your need for connection matters, as does his freedom to choose.",
+      "practise": "At a calm moment, tell him you miss connecting and suggest a phone-free meal together. Listen to his response, and be honest about what you need without trying to settle everything at once.",
+      "closing": "Make room for connection without losing yourself."
+    },
+    "retries": [],
+    "tokens": [
+      6840,
+      242
+    ],
+    "cost": 0.0097285
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Retirement has opened time that no longer belongs to a working schedule.",
+      "wisdom": "Worth rests in being, not only in doing; joy can be discovered in new possibilities.",
+      "truth": "Your presence has value even when nobody is asking you to do something.",
+      "joy": "Exploring what brings you genuine interest or connection, without needing to earn your place.",
+      "hook": "These open days are yours to inhabit, not a measure of whether anyone needs you. Your presence has value beyond the work you once did.",
+      "expanded": "Retirement can leave a painful gap when work once gave shape to your days. You do not have to fill that gap immediately or pretend it feels good. In time, this open space can hold connection and interests chosen for their own sake, not just because someone needs you.",
+      "practise": "On one of these long days, visit a local group or place connected to something that interests you. Let yourself go simply to enjoy being there, without having to be useful.",
+      "closing": "You matter, even when nothing is asked of you."
+    },
+    "retries": [],
+    "tokens": [
+      6823,
+      264
+    ],
+    "cost": 0.00180605
+  }
+]

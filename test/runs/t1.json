@@ -1,0 +1,102 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "The joy of the closeness they can share in simple moments.",
+      "hook": "Your child's wish to be with you is a lovely invitation to enjoy each other. Your love can be whole without counting every minute you give.",
+      "expanded": "You might follow his lead in play and enjoy seeing what he chooses. When it is time to do something else, you can gently tell him when you will return. Each little moment together can be a place to share your love.",
+      "closing": "Love can be felt in little moments.",
+      "practise": "Try ten minutes of play together. Then say, “I love being with you. I need five minutes; I’ll come back when the timer rings.” Offer an age-appropriate activity nearby and gently repeat your words. If you shout, apologise and reconnect."
+    },
+    "route": "corrected",
+    "cost": 0.02166075,
+    "retries": [],
+    "draft": {
+      "belief": "Love means giving my child attention whenever he asks.",
+      "beauty": "Your child seeks your company.",
+      "wisdom": "Love includes oneself and others equally. Joy can arise in meaningful relationships.",
+      "truth": "You can love your child and care for yourself, even when you cannot give him attention.",
+      "joy": "Enjoying a few undistracted minutes together.",
+      "hook": "Your child keeps coming to you, and his wish to be close is precious. It is also tiring when you feel you can never do enough.",
+      "expanded": "You can love your child and care for yourself, even when you cannot give him attention. His repeated requests may be his way of seeking connection, not a sign that you are failing. A regular time together can become something you both enjoy.",
+      "practise": "Try ten minutes of play together. Then say, “I love being with you. I need five minutes; I’ll come back when the timer rings.” Offer an age-appropriate activity nearby and gently repeat your words. If you shout, apologise and reconnect.",
+      "closing": "Caring for both of you is love."
+    }
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "The person's ability to earn and the possibilities it can open beyond this workplace.",
+      "hook": "Your work supports your life, and your ability to earn belongs to you, not to one workplace. You can explore new possibilities at your own pace.",
+      "expanded": "Let your work remind you of what you can offer. You can value what your job makes possible today and be curious about what other work may offer. Each small step you choose can be an act of care for your life.",
+      "closing": "Love gives us room to choose.",
+      "practise": "At work, keep communication professional and make a private, factual record of troubling incidents. When you have the energy, look at one role that interests you on a personal device; exploring doesn’t commit you to leaving."
+    },
+    "route": "corrected",
+    "cost": 0.021107,
+    "retries": [],
+    "draft": {
+      "belief": "Love means I must endure anything to keep my job.",
+      "beauty": "Your current job provides income while you consider what comes next.",
+      "wisdom": "Love includes oneself. Joy can be found in exploring new possibilities.",
+      "truth": "Caring for yourself matters as much as protecting your livelihood.",
+      "joy": "Discovering a role that interests you, without having to decide to leave now.",
+      "hook": "The income your job provides matters, and so do you. You don’t have to treat surviving office politics as the only way to care for your future.",
+      "expanded": "Caring for yourself matters as much as protecting your livelihood. Office politics can be exhausting, especially when leaving isn’t financially possible. You may be able to explore other roles quietly while keeping your job, opening a glimpse of work that feels more welcoming.",
+      "practise": "At work, keep communication professional and make a private, factual record of troubling incidents. When you have the energy, look at one role that interests you on a personal device; exploring doesn’t commit you to leaving.",
+      "closing": "You matter as much as your livelihood."
+    }
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "The beauty of people finding their own reasons to grow.",
+      "hook": "Your wish to see your team grow can become a gift: you can invite each person to find what matters to them, without having to move them yourself.",
+      "expanded": "There is joy in seeing someone discover a step they want to take. Make space for your team to share what progress means to them. As you listen, you may find new ways to work together and celebrate what each person brings.",
+      "closing": "Love delights in helping others grow.",
+      "practise": "At your next team conversation, invite people to share what is getting in the way and what progress matters to them. Agree on one clear task and a realistic deadline, and notice the ideas that emerge."
+    },
+    "route": "corrected",
+    "cost": 0.016619500000000002,
+    "retries": [],
+    "draft": {
+      "belief": "Growth means everyone must move at my speed.",
+      "beauty": "You want growth and progress for your team, not only for yourself.",
+      "wisdom": "Love is nurturing and supportive. Joy can arise in discovering potential.",
+      "truth": "Your team can grow and contribute at different speeds while working towards shared goals.",
+      "joy": "Discovering an idea or strength someone on your team brings.",
+      "hook": "Your wish for the team to grow holds something worth cherishing: you want progress for more than yourself. Growth need not happen at the same speed for everyone.",
+      "expanded": "People can grow and contribute at different speeds while working towards shared goals. What looks like reluctance may have many causes, including unclear priorities or competing work. Listening could reveal an idea or strength you had not seen, while leaving room for clear expectations and accountability.",
+      "practise": "At your next team conversation, invite people to share what is getting in the way and what progress matters to them. Agree on one clear task and a realistic deadline, and notice the ideas that emerge.",
+      "closing": "Let different strengths find room to grow."
+    }
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "missed": "The shared care taking shape at home as the men step up.",
+      "hook": "The men at home are stepping up beautifully. Their help is a gift of love to enjoy, not something you must earn or make up for.",
+      "expanded": "There is joy in seeing the people at home find ways to care for one another. The men may enjoy being able to help, too. Let this week show you the beauty of a home where everyone has room to give and receive.",
+      "closing": "Love grows when it is shared.",
+      "practise": "In a quiet moment, let yourself enjoy the help being offered and share a warm word if you wish. Together, look at what can wait this week so the load is more manageable for everyone."
+    },
+    "route": "corrected",
+    "cost": 0.0209645,
+    "retries": [],
+    "draft": {
+      "belief": "Love means always doing my share at home, even when I am stretched.",
+      "beauty": "The men at home are stepping in to help, and you can appreciate the care in that.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise from receiving affection and support.",
+      "truth": "Your place at home does not depend on how much you get done.",
+      "joy": "Enjoying the care being offered at home without counting what you owe.",
+      "hook": "The men at home are stepping in with care, and you are allowed to receive it. Their help is not a measure of what you owe.",
+      "expanded": "Your place at home does not depend on how much you get done. Their help can be a chance to feel cared for, not a debt to repay. Your questions about your life matter too; you need not answer them in one busy week.",
+      "practise": "In a quiet moment, let yourself enjoy the help being offered and share a warm word if you wish. Together, look at what can wait this week so the load is more manageable for everyone.",
+      "closing": "You belong, even when others are helping you."
+    }
+  }
+]

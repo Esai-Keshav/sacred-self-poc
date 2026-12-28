@@ -1,0 +1,40 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying and learning while facing pressure from parents to come first.",
+      "hidden": "The pleasure of understanding and making progress, hidden by the feeling that good marks are never enough.",
+      "celebrate": "The effort already put into studying and the good marks already earned.",
+      "hook": "When your parents ask you to come first, it can feel as if your good marks are never enough. Yet those marks show how much you have already learned.",
+      "expanded": "There can be happiness in understanding something you have been studying and seeing your effort show up in good marks. Your parents may want you to do well, but their shouting hurts. You can value what you are learning without making first place the measure of everything.",
+      "practise": "The next time you study, pause when you understand something and let yourself enjoy that moment. Notice the progress your good marks show, too. If the shouting keeps hurting, talk to a trusted teacher or another adult.",
+      "closing": "Your learning is worth enjoying, whatever your rank."
+    },
+    "retries": [],
+    "tokens": [
+      5531,
+      692
+    ],
+    "cost": 0.00385625
+  },
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Studying and learning while facing pressure from parents to come first in class.",
+      "hidden": "The satisfaction of understanding what they study and seeing their learning reflected in good marks, hidden by the pressure to come first.",
+      "celebrate": "The learning behind their good marks and the progress they have already made.",
+      "hook": "Your good marks are not made smaller by your parents wanting first place. They show how much you have learned, and that is yours to appreciate.",
+      "expanded": "There is a quiet happiness in understanding something you have studied and seeing that learning show in your marks. Your parents may want you to do well, but their shouting hurts. You can value what you have achieved without agreeing that first place is all that matters.",
+      "practise": "The next time you finish studying, pause and notice one thing you understand better, and let yourself enjoy that progress. If it feels comfortable, tell your parents that their shouting hurts. You can also talk to a trusted adult.",
+      "closing": "Your learning is yours to enjoy and value."
+    },
+    "retries": [],
+    "tokens": [
+      5531,
+      649
+    ],
+    "cost": 0.00364125
+  }
+]

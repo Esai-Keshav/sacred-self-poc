@@ -1,0 +1,67 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention until he is satisfied.",
+      "beauty": "Your child keeps seeking your attention, giving you moments of closeness to share.",
+      "wisdom": "Love includes oneself and others equally. Joy can be found in meaningful moments together.",
+      "truth": "1. It is tiring when your child keeps asking for attention and gentle words do not seem to help. 2. His requests can be an invitation to share small moments, not a measure of whether you have given enough love. 3. Time apart and time together can form a rhythm in which you both enjoy returning to each other. Chosen: His requests can be an invitation to share small moments, not a measure of whether you have given enough love.",
+      "joy": "Enjoying a few unhurried minutes together before returning to your work.",
+      "hook": "Your child keeps coming to you for attention; there may be joy for him in being close to you. You can cherish that closeness without being available every moment.",
+      "expanded": "His requests can be an invitation to share small moments, not a test of how much love you can give. It is tiring when gentle words don't seem to work. A familiar rhythm of connection and pauses may help you both enjoy being together.",
+      "practise": "When calm, say, “I'm sorry I shouted.” Enjoy a few minutes together, then say, “I'll work until the timer rings, then we'll reconnect.” Keep the wait short and offer an age-suitable activity nearby. If anger rises, pause and breathe.",
+      "closing": "Let your time together be enjoyed, not measured."
+    },
+    "retries": [],
+    "tokens": [
+      9612,
+      1178
+    ],
+    "cost": 0.0065503
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means choosing me over the phone.",
+      "beauty": "You have the wish to share more time with your husband.",
+      "wisdom": "Love is nurturing and supportive. Joy can arise through meaningful relationships.",
+      "truth": "1. It is understandable to feel frustrated when your requests go unheard. 2. The time you want together is a chance to enjoy each other, not a prize for putting a phone away. 3. An invitation to a small shared moment can offer another way towards the company you miss. Chosen: The time you want together is a chance to enjoy each other, not a prize for putting a phone away.",
+      "joy": "Enjoying a quiet cup of tea together, if he is willing.",
+      "hook": "Your anger points to something precious: you want to share your life with your husband. You can invite that closeness without making his phone the whole story.",
+      "expanded": "Time together is a chance to enjoy each other, not a prize for putting a phone away. You have told him before, so it makes sense that you feel frustrated. A small, shared ritual may make room for the companionship you miss.",
+      "practise": "At a calm moment, tell him, “I miss spending time with you. I’d love a phone-free cup of tea together tonight.” If he agrees, let those minutes be for enjoying each other’s company.",
+      "closing": "Make room for the company you cherish."
+    },
+    "retries": [],
+    "tokens": [
+      9600,
+      1032
+    ],
+    "cost": 0.0058053
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Retirement has opened some hours that can be yours to shape.",
+      "wisdom": "Love is unconditional, not something earned by being useful. Joy can arise through exploring new possibilities.",
+      "truth": "1. It is understandable to feel lost when retirement changes the shape of your days. 2. A day can hold something worth enjoying even when nobody asks anything of you. 3. Time once given to work may now offer room to discover what draws you, without having to be useful to anyone. Chosen: Time once given to work may now offer room to discover what draws you, without having to be useful to anyone.",
+      "joy": "Enjoying a shared activity that interests you, simply for the companionship.",
+      "hook": "Retirement has opened hours that can be yours to shape. You don't have to be needed to fill them with something good, even if they feel empty today.",
+      "expanded": "Time once given to work may now offer room to discover what draws you, without having to be useful to anyone. Those long, empty days can hurt, and finding your way may take time. A shared activity may bring companionship and something to look forward to.",
+      "practise": "This week, try a free library event or another gathering that interests you, and stay as long as you wish. If the emptiness continues, tell someone you trust or speak with a health professional; you don't have to carry it alone.",
+      "closing": "Your days can hold joy beyond being needed."
+    },
+    "retries": [
+      "The closing has 10 words. Write one or two sentences, 1-9 words in total on a single line, with punch and no third sentence."
+    ],
+    "tokens": [
+      20281,
+      1408
+    ],
+    "cost": 0.02097985
+  }
+]

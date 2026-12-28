@@ -2,9 +2,7 @@
 
     uv run --with python-docx python scripts/make_client_docx.py [version]
 
-No version: current config version, output named after current git branch.
-With version (e.g. v3): doc built as if that language version were active,
-app config untouched, output named after the version.
+The version (e.g. v6) only names the output. Without one, it is named after the current git branch.
 Prompts stay verbatim; only heading/list/bold markup becomes Word styling.
 """
 
@@ -27,18 +25,14 @@ import prompts as prompts_mod
 from prompts import build_system_prompt
 
 _ARGS = sys.argv[1:]
-VERSION = next((a for a in _ARGS if a not in ("love", "wr", "w", "diff", "raw", "legend", "noex") and not a.startswith("base:")), None)
+VERSION = next((a for a in _ARGS if a not in ("love", "w", "diff", "raw", "legend", "noex") and not a.startswith("base:")), None)
 NOEX = "noex" in _ARGS  # drop the Examples section from built prompts
 DIFF_BASE = next((a.split(":", 1)[1] for a in _ARGS if a.startswith("base:")), "HEAD")
 ONLY_LOVE = "love" in _ARGS
-WILLINGNESS_REASON = "wr" in _ARGS
 ONLY_WILLINGNESS = "w" in _ARGS
 DIFF = "diff" in _ARGS  # render changes vs git HEAD: green=new, red=removed, yellow=edited
 RAW = "raw" in _ARGS  # prompt text only: today line + system prompt, no title/intro
 LEGEND = "legend" in _ARGS  # colour key on top, for edits made later (no diff applied)
-if VERSION:
-    prompts_mod.LANGUAGE_FILES.setdefault(VERSION, f"language_{VERSION}.md")
-    prompts_mod.config.PROMPT_VERSION = VERSION
 
 OUT_DIR = Path(__file__).parent.parent / "docs"
 HEADING_LEVELS = {"#": 2, "##": 2, "###": 3, "####": 4}
@@ -122,8 +116,6 @@ def old_prompt(perspective):
             code = (
                 "import sys; sys.path.insert(0, '.')\n"
                 "import prompts, config\n"
-                f"prompts.LANGUAGE_FILES.setdefault({VERSION!r}, 'language_' + {VERSION!r} + '.md') if {VERSION!r} else None\n"
-                f"config.PROMPT_VERSION = {VERSION!r} if {VERSION!r} else config.PROMPT_VERSION\n"
                 "sys.stdout.write(prompts.build_system_prompt(sys.argv[1]))\n"
             )
             run = subprocess.run([sys.executable, "-c", code, perspective], cwd=tmp,
@@ -156,7 +148,7 @@ def diff_lines(old, new):
 def add_p(doc, perspective):
     new = build_system_prompt(perspective)
     if NOEX:
-        new = new.split("\n\n## Examples")[0]
+        new = re.sub(r"\n# 9\. Examples\n.*?(?=\n# 10\. )", "", new, flags=re.S)
     if DIFF:
         old = old_prompt(perspective)
         add_prompt(doc, diff_lines(old, new) if old else new)
@@ -167,10 +159,8 @@ def add_p(doc, perspective):
 def build():
     if ONLY_LOVE:
         suffix = f"{VERSION or 'love'}-love-and-joy" if VERSION else "love-and-joy"
-    elif WILLINGNESS_REASON:
-        suffix = f"{VERSION or 'wr'}-willingness-reason" if VERSION else "willingness-reason"
     elif ONLY_WILLINGNESS:
-        suffix = f"{VERSION or 'w'}-willingness" if VERSION else "willingness"
+        suffix = f"{VERSION}-willingness-reason" if VERSION else "willingness-reason"
     elif VERSION:
         suffix = VERSION
     else:
@@ -179,7 +169,7 @@ def build():
         suffix += "-diff"
     if RAW:
         doc = Document()
-        doc.core_properties.title = "Willingness prompt"
+        doc.core_properties.title = "Willingness + Reason prompt"
         doc.core_properties.subject = "Exact system prompt passed to the model"
         if LEGEND:
             doc.add_heading("Legend", level=1)
@@ -198,7 +188,7 @@ def build():
         return out
     doc = Document()
     doc.core_properties.title = "Sacred Self — AI Prompts"
-    doc.core_properties.subject = f"Prompts version {VERSION or prompts_mod.config.PROMPT_VERSION}"
+    doc.core_properties.subject = f"Prompts version {VERSION}" if VERSION else "Prompts"
 
     title = doc.add_heading("Sacred Self — AI Prompts", level=0)
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -233,39 +223,27 @@ def build():
         doc.add_heading("Prompt — Love & Joy", level=1)
         add_p(doc, "love_joy")
     elif ONLY_WILLINGNESS:
-        doc.add_heading("The Willingness card", level=1)
+        doc.add_heading("The Willingness + Reason card", level=1)
         doc.add_paragraph(
-            "The Willingness card helps the person take part in their own growth: see what is theirs to own, "
-            "learn from the moment, and take one clear step."
+            "The Willingness + Reason card helps the person see what is actually happening, find what is theirs "
+            "to own, and take one clear step with a willing heart."
         )
         doc.add_paragraph(
             "Its full instructions follow, exactly as given to the AI. "
-            "Worked examples sit at the end of the prompt, under Examples."
+            "Worked examples sit near the end of the prompt, under Examples."
         )
-        doc.add_heading("Prompt — Willingness", level=1)
+        doc.add_heading("Prompt — Willingness + Reason", level=1)
         add_p(doc, "willingness")
-    elif WILLINGNESS_REASON:
-        doc.add_heading("The two cards", level=1)
-        doc.add_paragraph(
-            "Every message can produce these two cards. The Willingness card helps the person take part in their own "
-            "growth: see what is theirs to own, learn from the moment, and take one clear step. The Reason card helps "
-            "the person see the situation clearly: separate what happened from what it means, and understand what to do next."
-        )
-        doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
-        doc.add_heading("Prompt 1 — Willingness", level=1)
-        add_p(doc, "willingness")
-        doc.add_heading("Prompt 2 — Reason", level=1)
-        add_p(doc, "reason")
     else:
         doc.add_heading("The two cards", level=1)
         doc.add_paragraph(
-            "Every message produces two cards. The Willingness card helps the person take part in their own "
-            "growth: see what is theirs to own, learn from the moment, and take one clear step. The Love & Joy "
+            "Every message produces two cards. The Willingness + Reason card helps the person see what is actually "
+            "happening, find what is theirs to own, and take one clear step with a willing heart. The Love & Joy "
             "card looks at the same moment from kindness and appreciation: what is good in the people involved, "
             "and one warm, natural thing to do or say."
         )
         doc.add_paragraph("Each card follows its own full instructions, printed below exactly as given to the AI.")
-        doc.add_heading("Prompt 1 — Willingness", level=1)
+        doc.add_heading("Prompt 1 — Willingness + Reason", level=1)
         add_p(doc, "willingness")
         doc.add_heading("Prompt 2 — Love & Joy", level=1)
         add_p(doc, "love_joy")

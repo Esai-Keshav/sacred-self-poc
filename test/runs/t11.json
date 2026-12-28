@@ -1,0 +1,344 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "fact": "How much every time I spend it is not sufficient. In the end, I shout and then only he leaves.",
+      "seems": "No matter how much I give, it is never enough, and shouting is the only way he will hear me.",
+      "sees": "His coming back may be a search for reassurance that our connection will return, not a measure of how little I have given. Our closeness can continue even when my attention is elsewhere.",
+      "hook": "When your child keeps coming back for attention, it may not mean your time was insufficient. He may be looking for reassurance that your connection will return.",
+      "expanded": "It can be exhausting to feel needed all the time. You do not have to measure your love by how long you can keep giving. Your child may still be learning that a pause in your attention is not the end of your closeness.",
+      "practise": "Spend a few minutes together, then say, “I need two minutes now. We can play again when the timer rings.” Follow through when it does. If you shout, come back and say, “I’m sorry I shouted.”",
+      "closing": "Your connection can hold a little space, too."
+    },
+    "retries": [],
+    "tokens": [
+      6599,
+      956
+    ],
+    "cost": 0.00522965
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "fact": "How much ever time I spend, it is not sufficient. In the end, I shout and then only he leaves.",
+      "seems": "If he keeps asking, I am not giving enough, and only shouting will make him listen.",
+      "sees": "His coming back may be a way of seeking reassurance that our connection is still there. I can keep that connection warm while gently setting a limit on my attention.",
+      "hook": "When your child keeps coming back for your attention, it need not mean that the time you gave was not enough. He may be seeking the comfort of your connection.",
+      "expanded": "You do not have to prove your love by being available every moment. Your child can be loved even while he is disappointed that you cannot play or talk right now. There is room for his longing for you and your need for space.",
+      "practise": "Offer a hug if he wants one. Say, “I love you. I need five minutes; then we’ll spend time together.” Use a timer, repeat the limit calmly, and follow through. If you shout, say, “I’m sorry I shouted. It wasn’t your fault.”",
+      "closing": "Your connection can stay, even during a pause."
+    },
+    "retries": [],
+    "tokens": [
+      6599,
+      1191
+    ],
+    "cost": 0.01417225
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "fact": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+      "seems": "I am trapped: I must endure the politics or lose the income I need.",
+      "sees": "Even where office politics makes me want to leave, this job helps sustain my life. My work can still be of use to others while I protect the income I need.",
+      "hook": "The office politics is wearing you down, yet you cannot afford to lose your job. Staying for now can be a way of protecting the life your work supports.",
+      "expanded": "You do not have to find anything good in the politics or pretend it does not hurt. Your need for income matters, and the work you do can still be useful to others. Both can be true while you consider other possibilities.",
+      "practise": "Give one task your care, for yourself and those who rely on it. Keep a factual record of key work decisions, and quietly explore other jobs before deciding whether to leave.",
+      "closing": "Let your work support your life, not define it."
+    },
+    "retries": [],
+    "tokens": [
+      6312,
+      1024
+    ],
+    "cost": 0.0055553
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "fact": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+      "seems": "I am trapped here, and the office politics is all I can see.",
+      "sees": "The job I need to keep is also helping me keep my footing while I consider what comes next. My work can serve others and support my life, even when the politics around it is painful.",
+      "hook": "You need to keep your job, even though the office politics feels unbearable. The same job can help you keep your footing while you consider your next choice.",
+      "expanded": "The politics need not be the whole meaning of your working life. Your efforts may help people beyond the tensions you see, and your pay supports your own life. Both matter, even if the workplace remains difficult and nothing is settled yet.",
+      "practise": "At your next meeting, give your attention to the work itself. If talk turns to taking sides, you might say, “Let’s focus on what needs to be done.” Keep important decisions in writing, and quietly explore other jobs if you can.",
+      "closing": "Your work can serve life beyond office politics."
+    },
+    "retries": [],
+    "tokens": [
+      6312,
+      1087
+    ],
+    "cost": 0.0132935
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "fact": "I am finding it hard to persuade them; they are not matching my speed.",
+      "seems": "If they do not move as fast as I do, we cannot grow together.",
+      "sees": "Their different pace does not tell me what they care about. Growth may begin by discovering what we want to build together, rather than making them move like me.",
+      "hook": "They are not matching your speed, and that is frustrating. Yet a different pace does not tell you what matters to them or what you might build together.",
+      "expanded": "Your teammates may have goals or concerns you have not yet heard. Their choices do not have to mirror yours for their work to matter. There may be joy in discovering what each person values, without carrying the job of lighting their fire.",
+      "practise": "Invite your team to share what they want to build and what makes tasks hard to take on. Then agree on one specific task, who will do it and a realistic deadline, rather than expecting everyone to work at your speed.",
+      "closing": "Different speeds can still move something forward together."
+    },
+    "retries": [],
+    "tokens": [
+      6323,
+      690
+    ],
+    "cost": 0.01132225
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "fact": "They are not matching my speed.",
+      "seems": "If they don't move as fast as I do, I must push them alone or give up on growth.",
+      "sees": "Their different pace is an invitation to discover what growth means to each of us, rather than a reason to leave them behind. We may find a way forward together.",
+      "hook": "Your team is not matching your speed, but growth need not look the same to everyone. Finding what matters to each person may open a path forward together.",
+      "expanded": "You may feel alone in wanting to move forward. Your colleagues may have hopes, doubts or pressures that you cannot yet see. Their different pace need not make them obstacles; getting to know what matters to them can make working together more human.",
+      "practise": "Invite one teammate to share what would make a task worthwhile or manageable. Then agree on one specific next step and deadline, making clear what you can take on without carrying the whole team's work yourself.",
+      "closing": "Different speeds can still move toward shared growth."
+    },
+    "retries": [],
+    "tokens": [
+      6323,
+      596
+    ],
+    "cost": 0.00341585
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "fact": "The men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home.",
+      "seems": "If I cannot help at home, I am letting my family down.",
+      "sees": "Their help is care reaching me, not a debt I must repay. Receiving their care is part of sharing a home, too.",
+      "hook": "The men at home are stepping up while you feel unable to support them. Their help can be love reaching you, not a debt you must repay.",
+      "expanded": "A home can be a place where care moves in different directions at different times. This week, the care coming your way is part of the life you share, not proof that you have failed it. You can enjoy receiving it, too.",
+      "practise": "Thank the men at home for what they are doing, and let yourself receive their help. If the workload remains too much, name one task you can put off or ask for support with.",
+      "closing": "Let their care reach you, too."
+    },
+    "retries": [],
+    "tokens": [
+      6325,
+      486
+    ],
+    "cost": 0.00292835
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "fact": "The men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home.",
+      "seems": "If I am not doing enough at home, I am letting my family down.",
+      "sees": "Their help is love reaching me, not proof that I have failed. I can let their care bring us closer without treating it as a debt.",
+      "hook": "The men at home are stepping up while you cannot do as much, and their help is not evidence of your failure; it is love reaching you.",
+      "expanded": "They may be glad to care for you, just as you care for them. Their help can be a moment of closeness, not a debt to settle. Your place in the family does not depend on how much you do each day.",
+      "practise": "Tonight, thank them for stepping up and let yourself receive their help. If the workload remains too much, talk together about what can wait at home, and speak with your manager about priorities at work.",
+      "closing": "Their help is love you can receive."
+    },
+    "retries": [],
+    "tokens": [
+      6325,
+      481
+    ],
+    "cost": 0.00284095
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "fact": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+      "seems": "His phone matters more to him than I do, and I cannot reach him.",
+      "sees": "The phone in his hand cannot tell me what is in his heart. I can invite the closeness I miss without treating him as an enemy, while still taking my need to be heard seriously.",
+      "hook": "Even the sight of his phone now makes you angry. Yet a phone in his hand cannot tell you what is in his heart or measure your worth.",
+      "expanded": "You may miss sharing his attention when you are together. What feels like a contest with his phone can become an invitation to make time you both enjoy. He may experience his phone differently, and hearing him need not mean setting your own feelings aside.",
+      "practise": "Invite him into a moment together. At a calm time, say, “I miss being with you when we’re home. Could we choose twenty phone-free minutes together? I’d like to hear how you feel, too.” If he declines, consider what you need next.",
+      "closing": "Let the phone prompt an invitation, not a verdict."
+    },
+    "retries": [],
+    "tokens": [
+      6315,
+      851
+    ],
+    "cost": 0.00473605
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "fact": "He never listens. Even the sight of him holding his phone makes me angry.",
+      "seems": "His phone matters more to him than I do, and he does not want to be close to me.",
+      "sees": "A phone in his hand has come to feel like distance between us, but it cannot tell me everything in his heart. I can reach for closeness without making the phone the measure of his love.",
+      "hook": "Even the sight of your husband's phone brings anger now. Yet a phone in his hand cannot tell you all that is in his heart.",
+      "expanded": "You miss being together, and it hurts to feel unheard. His phone may hold things that matter to him, too; it need not be the measure of his love for you. Your wish for his attention matters, even when you see him with it.",
+      "practise": "In a calm moment, tell him you miss being close. Say, “I feel unheard when I ask about your phone. Could we have a phone-free meal together?” If he declines, let him know this matters and discuss another time.",
+      "closing": "His phone need not measure your whole relationship."
+    },
+    "retries": [],
+    "tokens": [
+      6315,
+      795
+    ],
+    "cost": 0.00441045
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "fact": "Nobody needs me now. The days feel empty and long.",
+      "seems": "If nobody needs me, I no longer have a place in anyone’s life.",
+      "sees": "Even if nobody needs me in the way they once did, I can still reach toward others. Sharing time does not have to begin with being needed.",
+      "hook": "Since you retired, the days feel empty and long, and it seems nobody needs you. Yet connection need not begin with being needed; it can begin with sharing time.",
+      "expanded": "Retirement can leave an ache where familiar routines and contact used to be. You don’t have to earn your place by being useful. Someone else may welcome company too; neither of you has to need rescuing for time together to matter.",
+      "practise": "Think of someone you would enjoy hearing from and offer a little of your time: “I’d love to catch up. Would you like to meet?” If no one comes to mind, consider a local community group or volunteering opportunity.",
+      "closing": "You can share your days without earning your place."
+    },
+    "retries": [],
+    "tokens": [
+      6570,
+      792
+    ],
+    "cost": 0.0044334
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "fact": "Nobody needs me now. The days feel empty and long.",
+      "seems": "If nobody needs me, I no longer have a place in the world.",
+      "sees": "My days are no longer claimed by work. They can hold connection for its own sake, not only for what I do for someone.",
+      "hook": "Since retiring, the days feel empty and long. Yet time no longer claimed by work can become a place for connection that isn’t based on being needed.",
+      "expanded": "It can hurt to miss the place you once had in other people’s days. You do not have to earn a place in someone’s life by being useful. A conversation, a shared interest or simple companionship can matter for the pleasure of being together.",
+      "practise": "Reach out to someone whose company you enjoy, simply to say hello. You might also try one local group that interests you. If the emptiness continues to weigh on you, consider sharing it with a doctor or counsellor.",
+      "closing": "Your company matters beyond what you do."
+    },
+    "retries": [],
+    "tokens": [
+      6294,
+      709
+    ],
+    "cost": 0.0040046
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "fact": "My parents made me take engineering. I wanted to study design.",
+      "seems": "My future belongs to my parents, while my friends get to enjoy what they study.",
+      "sees": "A course chosen for me need not be the whole story of my education. My wish to study design can still help shape what I learn and where I go next.",
+      "hook": "Your parents made you take engineering, but your wish to study design still belongs to you. Even in your second year, it can have a place in what comes next.",
+      "expanded": "The part of you drawn to design has not disappeared inside an engineering classroom. Your friends’ happiness need not be a measure of how your life should look. There may be ways to bring design into your learning, or to change direction, even if neither is simple.",
+      "practise": "Spend a little time exploring a design project that interests you, without making it a test of your future. Then talk with an academic adviser about design courses, transfer options, credits and costs before deciding what to discuss with your parents.",
+      "closing": "Your course need not be your whole story."
+    },
+    "retries": [],
+    "tokens": [
+      6590,
+      799
+    ],
+    "cost": 0.0044934
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "fact": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class.",
+      "seems": "Everyone else belongs in their course, and I am stuck on a path that isn't mine.",
+      "sees": "My lack of interest in engineering does not mean I have no direction; design is still a possibility I can explore. My friends' apparent happiness need not decide what is right for me.",
+      "hook": "Your friends may look happy in their courses, while engineering holds little interest for you. That difference need not mean you are lost; design is still worth exploring.",
+      "expanded": "You did not get to choose the course you wanted, and that loss matters. Your friends’ happiness need not be a measure of your own path; you can be glad for them while giving your interest in design room to breathe. You do not have to know the outcome yet.",
+      "practise": "Make a little time this week to explore a piece of design that interests you. Then speak with an academic adviser about transfer options, deadlines, costs and whether your completed courses might count, before deciding what to discuss with your parents.",
+      "closing": "Your interest in design still has room to grow."
+    },
+    "retries": [],
+    "tokens": [
+      6314,
+      864
+    ],
+    "cost": 0.0048046
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "fact": "I eat lunch alone and act busy on my phone so nobody notices.",
+      "seems": "If people see me eating alone, they'll know I don't belong here.",
+      "sees": "The empty seat at my lunch table is not proof that I don't belong. It is also room for someone I haven't met yet.",
+      "hook": "Eating lunch alone in a new city can hurt. The empty seat beside you is not proof you don't belong; it is also room for someone you haven't met yet.",
+      "expanded": "Those groups may have had time to form before you arrived; you aren't seeing the whole story of how they began. Someone else may be glad of company too. You don't have to look busy to be worthy of a place here.",
+      "practise": "At your next lunch, give yourself a gentle break from your phone and offer someone a smile. If it feels comfortable, say, “Hi, I'm new here. May I join you?” A no isn't a verdict on you.",
+      "closing": "An empty seat can be a place to begin."
+    },
+    "retries": [],
+    "tokens": [
+      6311,
+      840
+    ],
+    "cost": 0.00467605
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "fact": "I eat lunch alone and act busy on my phone so nobody notices.",
+      "seems": "If people see me eating alone, they will know I don’t belong.",
+      "sees": "I don’t need to have a group before I belong in this room. Even at a table for one, I can make room for connection at my own pace.",
+      "hook": "Eating lunch alone in a new city can feel so exposing that your phone becomes a shield. You can belong in that room even before you have a group.",
+      "expanded": "The groups around you are not a measure of your place at college. Someone else may also be hoping for a friendly moment, even if they seem settled. You need not prove you belong before enjoying a small connection, or make it happen all at once.",
+      "practise": "At lunch, put your phone down for a moment and offer someone a smile. If it feels right, say, “Hi, I’m new here. Is this seat free?” If they say no, you can try another time without judging yourself.",
+      "closing": "You belong at the table, even while arriving."
+    },
+    "retries": [],
+    "tokens": [
+      6311,
+      680
+    ],
+    "cost": 0.00383525
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "fact": "All my friends got placed in campus interviews. I got rejected in five companies.",
+      "seems": "Everyone has found a place except me, and I no longer belong with them.",
+      "sees": "Five companies have said no; they have not decided my place among my friends or settled my future. Their joy and my disappointment can both belong in our friendship.",
+      "hook": "Five companies have said no while your friends are celebrating. That hurts, but their offers do not take away your place among them or decide your future.",
+      "expanded": "It hurts to watch your friends celebrate when you wanted the same news. You don’t have to match their mood or pretend the rejections were easy. Their happiness can still be part of your friendship, and your disappointment can have a place in it too.",
+      "practise": "Reach out to a friend you trust: “I’m finding it hard to celebrate after five rejections.” If college feels too hard, consider attending one class, then asking your placement office for feedback or help with your next application.",
+      "closing": "Their offers don’t cancel your place among friends."
+    },
+    "retries": [],
+    "tokens": [
+      6309,
+      972
+    ],
+    "cost": 0.00533835
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "fact": "I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+      "seems": "Everyone else has a place, and I no longer belong with them.",
+      "sees": "The friends I smile for may also be people I can turn to with my disappointment. I don't need a job offer to belong among them.",
+      "hook": "Five rejections can make your friends’ celebrations feel like proof that you no longer belong. But you need not hide your hurt behind a smile to be their friend.",
+      "expanded": "Your friends’ happiness does not make your disappointment any less real. They may be able to celebrate their news and care about what you are going through, too. You do not have to feel joyful for them right now or pretend the rejections did not hurt.",
+      "practise": "Tell a friend you trust, “The celebrations are hard for me after five rejections, and I don’t feel like coming to college.” You could also contact your college placement office for feedback and help finding the next opportunity.",
+      "closing": "You belong with your friends, offer or no offer."
+    },
+    "retries": [],
+    "tokens": [
+      6585,
+      810
+    ],
+    "cost": 0.00454215
+  }
+]

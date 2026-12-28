@@ -1,0 +1,104 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child attention every time he asks.",
+      "beauty": "Your child wants to spend time with you; his wish for your company is a connection you can cherish.",
+      "wisdom": "Love includes both you and your child equally and is nurturing and supportive. Joy can be found in meaningful moments together.",
+      "truth": "You can love your child and set a kind limit on your attention.",
+      "joy": "Enjoying a short, fully present moment together.",
+      "hook": "Your child’s wish to be with you holds a precious connection, even when you feel worn out. Loving him does not mean being available every moment.",
+      "expanded": "You can love your child and still set a kind limit on your attention. He may need help learning what to expect when you are busy, and that can take time. Small moments of undivided attention can be something you both enjoy, without filling every minute.",
+      "practise": "Enjoy a short playtime, then say, “I’ll play with you again after I finish this.” Gently repeat the limit and offer an activity nearby, suited to his age. If you shout, apologize and reconnect.",
+      "closing": "Love can be warm and have limits."
+    },
+    "retries": [],
+    "cost": 0.0045588
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving attention until my child is satisfied.",
+      "beauty": "Your child seeks closeness with you, and that connection is something to cherish.",
+      "wisdom": "Love nurtures and includes both you and your child. Joy can be found in meaningful moments together.",
+      "truth": "You can be a loving parent and still set a gentle limit on your attention.",
+      "joy": "Enjoying a small, unhurried moment of connection with your child.",
+      "hook": "Your child’s wish to be close is something to cherish, and your need for a pause matters too. You do not have to give endlessly to be loving.",
+      "expanded": "Love can be warm and clear at the same time. Constant requests can be exhausting, especially when gentle words seem not to work. Your child may need practice knowing what to expect when you are busy. A regular moment together can become something you both look forward to.",
+      "practise": "Choose a short, regular time for undivided attention. When you need a break, say warmly, “I need five minutes, then we’ll sit together,” and follow through. Gently repeat the limit. If you shout, apologise and reconnect.",
+      "closing": "Your love and your limits can live together."
+    },
+    "retries": [],
+    "cost": 0.012226
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means I have to make him put his phone away.",
+      "beauty": "You want to share time and closeness with your husband.",
+      "wisdom": "Love includes you both equally. Joy can be found in meaningful moments together.",
+      "truth": "Your wish for closeness matters, even though you cannot control his phone use.",
+      "joy": "Sharing a few undistracted minutes doing something you both enjoy, if he is willing.",
+      "hook": "Beneath your anger is a wish to share time with your husband. That wish for closeness is worth cherishing, even when his phone feels hard to bear.",
+      "expanded": "Your wish for closeness matters, even though you cannot decide how your husband uses his phone. His phone may serve needs you cannot see, while your wish for his attention matters too. If he is willing, a little time set aside for each other could be something you both enjoy.",
+      "practise": "At a calm moment, try saying, “I miss spending time with you without phones. Could we set aside 15 minutes to do something we both enjoy?” Let his answer guide an honest conversation, without having to settle everything at once.",
+      "closing": "Your wish for closeness deserves to be heard."
+    },
+    "retries": [],
+    "cost": 0.014341
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband must put his phone away for us to feel close.",
+      "beauty": "Your wish for his attention shows how much being together matters to you.",
+      "wisdom": "Love is nurturing and supportive. Joy can be found in meaningful moments together.",
+      "truth": "Your wish for connection deserves care, even when your husband chooses to use his phone.",
+      "joy": "Enjoying a few undistracted minutes together, if he is willing.",
+      "hook": "Your wish for more of his attention speaks of how much being together matters to you. It hurts to feel unheard, and that longing deserves care.",
+      "expanded": "Your wish for connection matters, even when your husband chooses to use his phone. He may not realise how much shared attention means to you, though being unheard after asking repeatedly is painful. A small moment of attention could be something you both enjoy, if he is willing.",
+      "practise": "At a calm moment, try: “I miss spending time with you. Could we set aside ten phone-free minutes together?” If he agrees, let yourselves simply enjoy that time.",
+      "closing": "Your longing for connection deserves tenderness."
+    },
+    "retries": [],
+    "cost": 0.0049132
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Your days now hold time that can be shared and enjoyed, without needing to serve a purpose for anyone else.",
+      "wisdom": "Love is unconditional. Joy can arise through meaningful relationships.",
+      "truth": "Your worth does not depend on someone needing you.",
+      "joy": "Enjoying an unhurried conversation just for the pleasure of being together.",
+      "hook": "The long days after retirement can feel lonely. Yet your time is still yours to share and enjoy; your worth has never depended on being needed.",
+      "expanded": "You matter even when no one is asking anything of you. Retirement can leave a real gap, and it may also make space to discover the simple pleasure of being with someone, without having a task to do for them.",
+      "practise": "This week, if you wish, invite someone for a walk or a cup of tea, simply to enjoy their company. If the emptiness stays heavy, consider talking with a trusted person or a counsellor.",
+      "closing": "You matter, beyond what you do for others."
+    },
+    "retries": [],
+    "cost": 0.00448255
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "The days that feel empty also hold time that can be your own.",
+      "wisdom": "Love is unconditional and includes you. Joy can arise in discovering new possibilities.",
+      "truth": "Your worth does not depend on being needed by others.",
+      "joy": "The pleasure of exploring something that interests you, at your own pace.",
+      "hook": "The days feel long now, and that can be painful. Within this time is space that belongs to you, not only to what others need from you.",
+      "expanded": "You are worthy of love and companionship even when no one is asking something of you. Retirement may leave room to discover what you enjoy for its own sake, not because it is useful. A small pleasure can be a place to begin.",
+      "practise": "This week, try one small thing that interests you, such as visiting a library or sitting outside. Consider telling someone you trust, or a counsellor, how empty the days have felt. You do not have to carry this alone.",
+      "closing": "Your life matters beyond what you do for others."
+    },
+    "retries": [],
+    "cost": 0.00468255
+  }
+]

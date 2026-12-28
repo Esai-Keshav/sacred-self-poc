@@ -1,0 +1,137 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your child’s wish to be with you is something beautiful: the closeness you share can be a joy for both of you, not something to measure.",
+      "expanded": "Your child may find joy in simply being near you, even when you are not playing together. A smile or a word can be a way of sharing that joy as you turn to what you need to do. Your love can be felt in these moments too.",
+      "practise": "Share a game or conversation you both enjoy. When you need to turn to something else, tell him when you can be together again, and return as promised. Keep him nearby if he needs supervision. If you shout, apologise.",
+      "closing": "Closeness is love to be enjoyed, not counted."
+    },
+    "route": "corrected",
+    "cost": 0.00631475,
+    "retries": []
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "[private]",
+      "meaning": "[private]",
+      "hook": "Even amid office politics, your work can be a way to offer something good. The spirit you bring to it remains yours, whatever others choose to do.",
+      "expanded": "People around you may be seeking recognition or trying to feel secure. You can meet them with kindness without joining the politics. Your work can express the care and honesty you value, and even make a colleague’s day easier.",
+      "practise": "In a task you share with a colleague, enjoy doing your part with care and noticing what you accomplish together. Keep a private record of specific incidents and explore other jobs discreetly when you can.",
+      "closing": "Kindness can find its way into your work."
+    },
+    "route": "corrected",
+    "cost": 0.0055785,
+    "retries": []
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "[private]",
+      "meaning": "[private]",
+      "hook": "Your wish to grow can be a gift to your team: it can help each person discover what they enjoy contributing and where they want to grow.",
+      "expanded": "Each person may have strengths or hopes that have yet to find a place in the work. When you take an interest in what they enjoy doing, your ambition can become an invitation. There is joy in seeing someone discover what they can do.",
+      "practise": "At your next team conversation, share what excites you about growing and invite each person to share a task they would enjoy taking on. Explore how their strengths could help, and enjoy the progress you make together.",
+      "closing": "Shared growth begins with the gifts each person brings."
+    },
+    "route": "corrected",
+    "cost": 0.00442935,
+    "retries": []
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "This full week is revealing a beautiful part of your family life: the men at home are expressing their love through care for the home you share.",
+      "expanded": "Their willingness to help is something you can enjoy, not a debt to repay. They may find happiness in caring for the home you share. Let their kindness reach you, and discover the joy of being surrounded by love that is already moving.",
+      "practise": "When you are together at home, tell them what their help has meant to you, and share in the warmth of caring for one another. Let their kindness be a gift, not a debt.",
+      "closing": "Family love flowers when care is gladly received."
+    },
+    "route": "corrected",
+    "cost": 0.00514935,
+    "retries": []
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "The beauty of the closeness she longs to share with her husband.",
+      "meaning": "This seemed to mean his phone was taking their time together; seen with love, it means their time at home is an invitation to enjoy each other’s company.",
+      "hook": "Your wish to be close to your husband can become an invitation to enjoy each other’s company, rather than only a request to put his phone away.",
+      "expanded": "At home, the pleasure of being together is something you can invite him into. He may welcome knowing what you would love to share with him. Let your wish for closeness open a moment for both of you to enjoy.",
+      "practise": "Invite him to share a conversation you both enjoy when you are at home. You could say, “I’d love some time with you. Could we put our phones away and talk for a while?”",
+      "closing": "Love finds joy in time shared together."
+    },
+    "route": "corrected",
+    "cost": 0.0069791,
+    "retries": []
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "The beauty is the time now available to share life and companionship.",
+      "meaning": "This seemed to mean there is no place for you; seen with love, it means there is room for belonging beyond being needed.",
+      "hook": "Your days now hold room for a kind of giving that does not wait to be needed: the simple joy of sharing your presence with someone.",
+      "expanded": "Someone you meet may enjoy your company simply for the pleasure of being together. Retirement offers room to discover what you enjoy sharing, and to let a day become a meeting of two lives, rather than a measure of usefulness.",
+      "practise": "Visit a local group that interests you and enjoy a conversation with someone there. If the emptiness persists, tell someone you trust or speak with a doctor or counsellor.",
+      "closing": "A shared day can be its own gift."
+    },
+    "route": "corrected",
+    "cost": 0.0043077,
+    "retries": []
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "missed": "—",
+      "meaning": "—",
+      "hook": "Your love of design is a way of seeing the world that is already yours. Even in an engineering classroom, that way of seeing can come alive.",
+      "expanded": "Engineering may offer you another way to understand how things work, while your eye for design asks what they could become. You can bring both ways of seeing to something you are learning, letting your own curiosity shape what you notice. Your interest has a place in this moment.",
+      "practise": "Enjoy exploring a design idea inspired by something in your engineering course. If you wish, ask an academic adviser about design options, including transfers, costs and credits.",
+      "closing": "Your eye for design can bring learning alive."
+    },
+    "route": "corrected",
+    "cost": 0.00585375,
+    "retries": []
+  },
+  {
+    "name": "friends",
+    "question": "I moved to a new city for college. Everyone already has their own group. I eat lunch alone and act busy on my phone so nobody notices.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your wish for company is already a way of making room for someone in your new city. A shared moment can be the start of something lovely.",
+      "expanded": "The groups you see began somewhere, too. Someone among them may be glad to meet a new person. A hello can open a little space for you both to enjoy each other's company, without knowing where it will lead.",
+      "practise": "At lunch, greet someone nearby and ask if you can join them. You might say, “I'm new here; may I sit with you?” Enjoy getting to know each other, one conversation at a time.",
+      "closing": "Friendship begins with room for one another."
+    },
+    "route": "corrected",
+    "cost": 0.00659385,
+    "retries": []
+  },
+  {
+    "name": "placement",
+    "question": "All my friends got placed in campus interviews. I got rejected in five companies. When they celebrate I smile, but I don't feel like going to college anymore.",
+    "card": {
+      "missed": "Not provided.",
+      "meaning": "Not provided.",
+      "hook": "Your friends’ celebrations are a glimpse of life beyond college. Your own hopes belong to this shared time too, and your friendships can help them grow.",
+      "expanded": "The friendships you have now can hold more than placement news. Your friends may be glad to hear what kind of work you hope to do. Sharing your hopes can make this time at college a place of discovery together.",
+      "practise": "When you next see a friend from college, share what kind of work excites you and ask what they are looking forward to. Ask your placement adviser for interview feedback and help preparing.",
+      "closing": "Friends can share hopes as well as celebrations."
+    },
+    "route": "corrected",
+    "cost": 0.0080636,
+    "retries": []
+  }
+]

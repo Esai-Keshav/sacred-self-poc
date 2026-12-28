@@ -1,0 +1,65 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means giving my child all the attention he asks for, until I have to shout to get space.",
+      "beauty": "Your child's requests for attention are chances for connection, even as you need space of your own.",
+      "wisdom": "Love includes both parent and child, nurturing connection without asking either to give up their needs.",
+      "truth": "A loving bond can make room for both your child's need for attention and your need for space.",
+      "joy": "You can enjoy moments of connection without feeling you must be available all the time.",
+      "hook": "Your child's wish for your attention is a chance for connection, and your need for space matters too. Love can make room for both of you.",
+      "expanded": "Being asked for attention again and again can be exhausting. Your child may need help learning when you are available, and that can take time. You need not give endless attention to be a loving parent. If you shout, you can return and apologise.",
+      "practise": "Next time you need space, say warmly, “I love being with you. I need to finish this, and then we can spend time together.” Gently repeat the limit and help him find a safe activity. Follow through when you can.",
+      "closing": "Love can hold closeness and space together."
+    },
+    "retries": [],
+    "tokens": [
+      6852,
+      908
+    ],
+    "cost": 0.0050623
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means having to compete with his phone for attention.",
+      "beauty": "The time you share at home holds the possibility of connection.",
+      "wisdom": "Look beyond the struggle over the phone to the connection you want to nurture, while giving your own need to be heard equal care.",
+      "truth": "A phone need not define all your time together, and your need for attention matters.",
+      "joy": "Inviting a small moment of undistracted companionship without setting aside your need to be heard.",
+      "hook": "The time you share at home can hold moments of closeness, even when a phone is nearby. Your wish for his attention deserves care, too.",
+      "expanded": "It hurts to feel unheard when you have asked more than once. His phone does not have to become the measure of your whole relationship, and wanting time together is reasonable. You can invite closeness without pretending your frustration isn't there or controlling his choices.",
+      "practise": "At a calm moment, invite him to share one meal without phones: “I miss being with you. Could we put our phones away for dinner?” Let his response guide a further conversation, without setting aside your own needs.",
+      "closing": "Make room for connection and for your needs."
+    },
+    "retries": [],
+    "tokens": [
+      6840,
+      736
+    ],
+    "cost": 0.0121985
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "The open hours after retirement are time that belongs to your life, beyond the role you held.",
+      "wisdom": "Move from doing to being: a person's worth is not limited to what they do for others, and joy can be discovered in connection and new possibilities.",
+      "truth": "Your life has value beyond being needed.",
+      "joy": "Discovering companionship and interests without having to earn a place through usefulness.",
+      "hook": "The open hours after retirement are still yours to live, not a test of whether others need you. Your life matters beyond any role you held.",
+      "expanded": "It can be painful when the work that shaped your days ends, and the emptiness deserves care. You are more than what you provide for others. In time, these hours can hold small discoveries and connections, without your having to prove your usefulness.",
+      "practise": "If you feel able, look for a local group around something that interests you. Let it be a chance to enjoy company, not a job you must do for anyone.",
+      "closing": "Your life has value beyond being needed."
+    },
+    "retries": [],
+    "tokens": [
+      6823,
+      873
+    ],
+    "cost": 0.01286225
+  }
+]

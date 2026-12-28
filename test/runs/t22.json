@@ -1,0 +1,40 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "experience": "Learning and growing through school, while sharing that journey with parents.",
+      "hidden": "The pleasure of understanding something new and seeing their own abilities grow, hidden by the pressure to come first.",
+      "celebrate": "Their good marks show how much they have already learned and how far their own efforts have brought them.",
+      "hook": "Those good marks show how much you have already learned, even while your parents are looking for first place. Your progress is something you can enjoy today.",
+      "expanded": "Learning brings the pleasure of understanding something that once seemed hard and seeing your own abilities grow. Your good marks show that growth is already happening. Your parents may hope for a bright future for you, but you deserve encouragement rather than shouting.",
+      "practise": "After your next study session, notice one thing you understand better and appreciate the effort you gave it. When things are calm, tell your parents that encouragement would help you enjoy learning. You could also talk with a trusted adult.",
+      "closing": "Let your learning be a joy to you."
+    },
+    "retries": [],
+    "tokens": [
+      5867,
+      542
+    ],
+    "cost": 0.00316985
+  },
+  {
+    "name": "topper",
+    "question": "My teacher compares me with the class topper in front of everyone. I work hard but I always feel behind.",
+    "card": {
+      "experience": "Learning and growing through their own effort alongside classmates.",
+      "hidden": "The satisfaction of understanding something new and seeing what their own effort makes possible, hidden by comparison.",
+      "celebrate": "The hard work they are already giving to their learning, which deserves to be seen on its own terms.",
+      "hook": "Your teacher compares you with the class topper, but there is another person worth noticing in that classroom: you, working hard and learning in your own way.",
+      "expanded": "Learning brings the pleasure of understanding something that once seemed difficult and seeing what your own effort makes possible. Your hard work deserves to be seen on its own terms, not measured against a classmate. You deserve encouragement, not public comparisons.",
+      "practise": "After your next class, notice one thing you worked on and appreciate the effort you gave it. If you feel comfortable, tell your teacher privately, “It would help me to hear what I can improve without being compared.” A trusted adult can support you.",
+      "closing": "Let your own learning be worth celebrating today."
+    },
+    "retries": [],
+    "tokens": [
+      5854,
+      554
+    ],
+    "cost": 0.010056
+  }
+]

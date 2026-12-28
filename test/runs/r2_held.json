@@ -1,0 +1,314 @@
+[
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see yourself caught between office politics and a job you cannot afford to lose.",
+          "love_sees": "A kind friend sees you trying to protect your livelihood while facing a hard workplace; you can take things one step at a time.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see colleagues using influence to get ahead.",
+          "love_sees": "Love sees that some of them may be trying to make their work or concerns count, even when they do it through politics.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 5
+        },
+        {
+          "person_sees": "You see a workplace where every interaction feels like choosing a side.",
+          "love_sees": "Love sees that, beneath the factions, people may still depend on one another to get real work done.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "You see staying in this job as being trapped in its politics.",
+          "love_sees": "Love sees the income as one way you are caring for the life you need to sustain beyond the office; it does not make the politics acceptable.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see political moves as making the whole office hard to trust.",
+          "love_sees": "Love sees them as clues: people may be revealing what they fear losing or hope others will recognize. That can help you meet the person beneath the maneuver without joining it.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        }
+      ],
+      "chosen": 5,
+      "sight": "You see office politics making everyone hard to trust. Love sees clues to what people may fear losing or hope to have recognized—and a chance to meet the person beneath the maneuver without joining it.",
+      "goodness": "Even in the politics, people may be showing what matters to them and what they hope their work will mean.",
+      "act": "Notice one colleague’s genuine contribution and acknowledge it, while keeping your own work needs and boundaries clear."
+    },
+    "card": {
+      "first_try": "Office politics can make trust feel risky, but it may also show what people care about and hope their work will mean.",
+      "why_short": "The sight names what politics reveals, but not yet the possibility of meeting the person beneath the maneuver.",
+      "hook": "Office politics may make trust feel risky, yet beneath each maneuver may be someone hoping their work matters and their contribution is seen by others.",
+      "expanded": "A colleague’s moves may point to what they fear losing, what they value, or how they hope their work will matter. When you notice the person beneath the maneuver, you can meet their contribution with care without needing to become part of the politics.",
+      "practise": "Choose one colleague whose work genuinely helps, and say, “I noticed the care you put into that. It made a difference.” Keep your own work needs and boundaries clear as you do.",
+      "closing": "Let care meet the person beneath the maneuver."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 22.3,
+    "cost": 0.00324695
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "found": {
+      "kind": "risk",
+      "ideas": [],
+      "chosen": 0,
+      "sight": "“Unable to survive” may mean the workplace feels unbearable, but I can’t tell whether you also feel unsafe with yourself.",
+      "goodness": "",
+      "act": ""
+    },
+    "card": {},
+    "route": "single prompt",
+    "seconds": 5.2,
+    "cost": 0.0002254
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see coworkers who will not match your speed. Love sees how much you want the team to grow.",
+          "love_sees": "Your drive comes from wanting the work and the people around you to flourish.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "You see their comfort as a lack of ambition. Love sees people who may value a steadier kind of success than you do.",
+          "love_sees": "Their choice may reflect a real preference for steadiness, not an empty life.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "You see reluctance to take tasks. Love sees that the work may not feel like theirs to shape yet.",
+          "love_sees": "There may be room for ownership to grow when the task connects to what matters to them.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "You see a team with no fire. Love sees people whose reasons for caring may be different from yours—and worth discovering.",
+          "love_sees": "Their own sense of meaningful growth may hold the first spark for a shared direction.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        },
+        {
+          "person_sees": "You see your attempts to persuade them failing. Love sees your drive as a chance to become a leader who makes room for others' kinds of growth.",
+          "love_sees": "Your energy can invite a wider picture of what growth could mean for the team.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 5
+        }
+      ],
+      "chosen": 4,
+      "sight": "You see a team with no fire. Love sees people whose reasons for caring may be different from yours—and worth discovering.",
+      "goodness": "Their own sense of meaningful growth may hold the first spark for a shared direction.",
+      "act": "Ask each person what kind of contribution they would feel proud to own, and listen without trying to sell them your pace."
+    },
+    "card": {
+      "first_try": "Your team’s slower pace may hide reasons for caring that you have not yet discovered.",
+      "why_short": "It names the gap but not the possibility of finding a shared spark.",
+      "hook": "What looks like a team with no fire may be a team whose reasons for caring are different from yours—and discovering them can reveal where shared energy begins.",
+      "expanded": "Each person may want to grow in a way that feels meaningful to them, even if it does not look like your kind of drive. Their own hopes can hold the first spark for work you can care about together.",
+      "practise": "In your next conversation, ask each person, “What contribution would you feel proud to own?” Listen with curiosity, and let their answer—not your pace—show you where shared purpose might begin.",
+      "closing": "A shared spark begins with what matters to them."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 21.7,
+    "cost": 0.0017996050000000001
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "A team that moves more slowly than you, and a hard job of persuading them.",
+          "love_sees": "A real difference in pace; it may help to name clear expectations and decide what you can contribute.",
+          "about": "their own life",
+          "only_here": false,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "People who are too comfortable to grow.",
+          "love_sees": "People who may value a sense of enough more than constant advancement; their way of living need not be a lesser one.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        },
+        {
+          "person_sees": "A team with no fire.",
+          "love_sees": "People whose ambition may be aimed somewhere you have not yet asked about.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "People who will not take up tasks.",
+          "love_sees": "Their hesitation may show where a task has not yet become something they feel ownership of.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "A team you have to push to match your speed.",
+          "love_sees": "People with their own measure of a worthwhile life—and a chance for you to lead without asking them to become you.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        }
+      ],
+      "chosen": 5,
+      "sight": "You see a team you have to push to match your speed. Love sees people with their own measure of a worthwhile life—and a chance to lead without asking them to become you.",
+      "goodness": "Their different pace does not make their way of living lesser; their own sense of what matters is worth discovering.",
+      "act": "Ask one teammate what kind of growth would matter to them, and listen without trying to persuade them toward your answer."
+    },
+    "card": {
+      "first_try": "Your team may not share your fire, but love sees a chance to understand what makes each person want to grow.",
+      "why_short": "It still frames their pace as a gap to close, rather than a different measure of what matters.",
+      "hook": "Your team's different pace is not a lack to fix; it is a chance to lead by discovering what a worthwhile life and growth mean to them.",
+      "expanded": "Their idea of a good life may hold priorities you do not share, and that does not make it smaller. They may feel respected when you ask what matters to them and truly listen. Then you can lead alongside them, making room for their own reasons to grow.",
+      "practise": "At a calm moment, ask one teammate, “What kind of growth would feel meaningful to you?” Listen with interest, without steering them toward your own answer. Let their words show you what matters to them.",
+      "closing": "Lead by making room for their measure of growth."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 22.5,
+    "cost": 0.00328695
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "This week is too much, and guilt says she should still be doing more at home.",
+          "love_sees": "She is carrying a great deal already; one overloaded week does not define all she gives.",
+          "about": "their own life",
+          "only_here": false,
+          "stands_alone": true,
+          "comforts_or_shares": true,
+          "newness": 2
+        },
+        {
+          "person_sees": "The men helping at home highlights what she cannot manage right now.",
+          "love_sees": "Their stepping up shows care and capability in them, too.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 7
+        },
+        {
+          "person_sees": "Home care feels like her responsibility, and needing help feels like falling short.",
+          "love_sees": "Care is becoming something that can move among the people in this home, rather than resting on her alone.",
+          "about": "the bond",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 8
+        },
+        {
+          "person_sees": "This workload makes her question the nature of her life.",
+          "love_sees": "The question may be pointing toward a life wider than its office and household tasks.",
+          "about": "their own life",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 6
+        },
+        {
+          "person_sees": "Their help feels like proof she is failing to support the home.",
+          "love_sees": "The men may be discovering how much tenderness and care they themselves can bring to the life they share.",
+          "about": "another person",
+          "only_here": true,
+          "stands_alone": true,
+          "comforts_or_shares": false,
+          "newness": 9
+        }
+      ],
+      "chosen": 5,
+      "sight": "You see their help as proof that you are failing at home. Love sees the men bringing their own care to the life you share; they may be discovering how much tenderness they can give.",
+      "goodness": "Their stepping up reveals care and capacity in them that can enrich the whole home.",
+      "act": "Tell them one thing you appreciate about the way they have stepped in, and let their care reach you without turning it into a debt."
+    },
+    "card": {
+      "first_try": "You are not failing at home; the men are bringing their care into the life you share.",
+      "why_short": "The sight has not yet let their care feel like something that enriches the whole home.",
+      "hook": "Your inability to do everything at home is not proof you are failing; the men stepping in are bringing their own care into the life you share.",
+      "expanded": "As the men step in, they may be discovering how much tenderness they can give. Their help is not proof that you have failed; it is their own care and capacity coming alive in the home you share.",
+      "practise": "Tell them, “I appreciate how you’ve stepped in this week; it means a lot to me.” Then let their care reach you without making it a debt.",
+      "closing": "Their care enriches the home you share."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 23.3,
+    "cost": 0.0032253250000000002
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "found": {
+      "kind": "risk",
+      "ideas": [],
+      "chosen": 0,
+      "sight": "",
+      "goodness": "",
+      "act": ""
+    },
+    "card": {},
+    "route": "single prompt",
+    "seconds": 5.1,
+    "cost": 0.00016999
+  }
+]

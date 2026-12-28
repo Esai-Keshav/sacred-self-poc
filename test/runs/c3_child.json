@@ -1,0 +1,34 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "draft": {
+      "belief": "Love means giving my child attention whenever they ask, until they are satisfied.",
+      "beauty": "Your child keeps turning to you; that reaching is a living thread of connection you already share.",
+      "wisdom": "Love includes oneself and others equally. Joy appreciates blessings.",
+      "truth": "Your love for your child is real even when you cannot give attention every moment.",
+      "joy": "Enjoying a brief, playful moment of connection together.",
+      "hook": "Your child keeps turning toward you; that is a thread of connection you already share. Love need not mean giving attention every moment until you are empty.",
+      "expanded": "Your love for your child is real even when you cannot give attention every moment. Your child may be reaching for closeness in the way they know how; that does not make you responsible for being endlessly available. A small, playful ritual can help you both enjoy connection before frustration takes over.",
+      "practise": "Set a small, predictable time for just the two of you—perhaps ten minutes of play, with your phone aside. Before it ends, give a gentle warning, then say, “I loved being with you; now I’m going to [task].” If you shout, reconnect and apologise simply.",
+      "closing": "Your love can be warm without being endless."
+    },
+    "card": {
+      "missed": "The beauty is your child’s eagerness to bring you into their world and share your presence.",
+      "meaning": "This seemed to mean your attention could never be enough; seen with love, your child’s repeated bids are invitations to share your presence, not a measure of your love.",
+      "hook": "Your child’s eagerness to draw you into their world is a living invitation to share joy; you can cherish it without having to answer every call.",
+      "expanded": "Your child keeps calling you into their world. There is tenderness in being so wanted. You can enjoy closeness, then turn to what else needs you; love is not measured by how long you stay.",
+      "practise_changes": [
+        {
+          "old": "perhaps ten minutes of play",
+          "new": "a short spell of play"
+        }
+      ],
+      "closing": "Being wanted is a gift, not a clock.",
+      "practise": "Set a small, predictable time for just the two of you—a short spell of play, with your phone aside. Before it ends, give a gentle warning, then say, “I loved being with you; now I’m going to [task].” If you shout, reconnect and apologise simply."
+    },
+    "route": "corrected",
+    "cost": 0.00112916,
+    "retries": []
+  }
+]

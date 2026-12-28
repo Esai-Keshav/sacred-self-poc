@@ -1,0 +1,40 @@
+[
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Working while wanting more engaging opportunities and a fairer share of projects.",
+      "hidden": "The wish to learn, contribute and use more of their abilities through work that interests them.",
+      "celebrate": "Their desire for more engaging projects shows an interest in growing and contributing in new ways.",
+      "hook": "Your wish for more engaging projects shows that you want to bring more of your abilities to work. That desire is worth taking seriously and making room for.",
+      "expanded": "There is joy in learning and contributing in ways that interest you. Your wish for better projects points towards that possibility. You can value what you want while asking for a fair chance to take on different work.",
+      "practise": "Before your next conversation with your manager, choose a project that interests you and note what you could contribute. Ask to be considered, and request clear criteria for future assignments. You can also discuss how to share routine work more fairly.",
+      "closing": "Make room for the work that interests you."
+    },
+    "retries": [],
+    "tokens": [
+      5542,
+      540
+    ],
+    "cost": 0.009596
+  },
+  {
+    "name": "boring",
+    "question": "My manager gives the good projects to others. I only get the boring work nobody wants.",
+    "card": {
+      "experience": "Contributing at work while wanting more interesting opportunities.",
+      "hidden": "The desire for engaging work reveals interests and contributions the person wants to explore.",
+      "celebrate": "Seeing others receive appealing projects helps the person recognise the kind of work they would like a chance to do.",
+      "hook": "Seeing colleagues receive the projects you want makes clear what you would like to contribute. That clarity can help you ask for work that interests you, too.",
+      "expanded": "Wanting work that interests you is a chance to notice what you would enjoy contributing. The projects others receive can help you name the opportunities you want, too. You can value their opportunities while asking for fair access yourself.",
+      "practise": "Choose a project that interests you and tell your manager what you would like to contribute. Ask how assignments are decided and request a chance on the next similar project. Discuss how to make room alongside your current work.",
+      "closing": "Give your own interests room to grow at work."
+    },
+    "retries": [],
+    "tokens": [
+      5542,
+      614
+    ],
+    "cost": 0.009966
+  }
+]

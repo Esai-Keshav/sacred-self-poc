@@ -1,0 +1,15 @@
+{
+ "child-A": "sonnet59#1",
+ "child-B": "CLIENT",
+ "child-C": "terra59#1",
+ "child-D": "sonnet51#1",
+ "child-E": "helium55#1",
+ "phone-A": "sonnet51#2",
+ "phone-B": "sonnet59#2",
+ "phone-C": "helium55#2",
+ "phone-D": "terra59#2",
+ "retired-A": "sonnet51#3",
+ "retired-B": "terra59#3",
+ "retired-C": "helium55#3",
+ "retired-D": "sonnet59#3"
+}

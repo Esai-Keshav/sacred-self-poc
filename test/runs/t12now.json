@@ -1,0 +1,109 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "belief": "Worth means coming first in class.",
+      "beauty": "Your parents may want good things for your future, even though their shouting hurts.",
+      "wisdom": "Love is unconditional, not transactional. Joy appreciates goodness in life beyond achievement.",
+      "truth": "Your worth does not depend on your marks or your rank.",
+      "joy": "Enjoying something you like after studying, for its own sake.",
+      "hook": "Your parents may want a bright future for you, but their shouting hurts. You do not have to come first to be loved or valued.",
+      "expanded": "Your worth does not rise or fall with a rank. Your parents may not realise how their words affect you, but their hopes for you do not make shouting okay. There is room in your life for things you enjoy, too.",
+      "practise": "After studying, spend a little time on something you enjoy, just for its own sake. If it feels safe, tell your parents their shouting hurts. If it keeps happening or scares you, tell a trusted adult, like a teacher or relative.",
+      "closing": "Your worth is greater than any class rank."
+    },
+    "retries": [],
+    "tokens": [
+      6894,
+      746
+    ],
+    "cost": 0.0042412
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "belief": "Love means being available to my child every moment.",
+      "beauty": "Your child's repeated requests may be his way of seeking closeness with you.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "You can love your child and still take time for yourself.",
+      "joy": "Enjoying a few playful, undivided moments together.",
+      "hook": "Your child may be reaching for the comfort of being close to you. Your own need for space matters too; love does not ask you to be available every moment.",
+      "expanded": "You can love your child and still take time for yourself. It is tiring when gentle words don't seem to reach him. He may find waiting hard; a small, predictable routine can make room for both closeness and a little breathing space.",
+      "practise": "Enjoy a few minutes of play together. Then say, “I need a short break; I’ll come back when the timer rings.” Choose a short wait he can manage, and stay nearby if needed for safety. If you shout, say, “I’m sorry I shouted. It wasn’t your fault.”",
+      "closing": "Your love can hold you both with kindness."
+    },
+    "retries": [
+      "practise has 50 words. Write it in 30-49 words, following the Practise rules of your perspective."
+    ],
+    "tokens": [
+      14907,
+      1319
+    ],
+    "cost": 0.00895615
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means my husband putting his phone away when I ask.",
+      "beauty": "Time close to your husband is something you cherish.",
+      "wisdom": "Love includes oneself and others equally. Joy arises in meaningful relationships.",
+      "truth": "Your wish for closeness matters, even when your husband makes a different choice.",
+      "joy": "Enjoying a moment of undistracted companionship, if he chooses it too.",
+      "hook": "You cherish being close to your husband, and that longing matters. His phone need not be the measure of all the love between you, even when you feel angry.",
+      "expanded": "Love makes room for your wish to be close and for your husband to have time of his own. He may experience time at home differently from you. You can share your longing and invite him into a moment together, without hiding your feelings.",
+      "practise": "At a calm moment, try saying, “I miss our time together. I’d love us to put our phones away for twenty minutes this evening.” If he agrees, enjoy being together without trying to settle everything at once. If he declines, your wish still matters.",
+      "closing": "Your longing for closeness deserves a loving voice."
+    },
+    "retries": [],
+    "tokens": [
+      6893,
+      1055
+    ],
+    "cost": 0.00578495
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "belief": "Joy means being happy with the course others chose for me.",
+      "beauty": "Your parents may have hoped engineering would give you security.",
+      "wisdom": "Love includes oneself and others equally. Joy grows through exploring new possibilities.",
+      "truth": "Your wish to study design matters, even if your parents want a different path for you.",
+      "joy": "Enjoying a small design activity of your choosing.",
+      "hook": "Your parents may have hoped engineering would give you security, but your wish to study design matters too. You need not feel happy just because your friends seem to.",
+      "expanded": "Your wish to study design matters, even if your parents hoped for a different path. There may be ways to bring design into your studies, or paths toward changing course. You need not decide today; your interest is still something you can explore and enjoy.",
+      "practise": "Choose a small design activity that draws you in, and spend a little time enjoying it. When you are ready, speak with a college adviser about design options, including a possible course change. Ask about costs, credits and timing before deciding.",
+      "closing": "Your own dreams deserve a place in your life."
+    },
+    "retries": [],
+    "tokens": [
+      6896,
+      852
+    ],
+    "cost": 0.0047737
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed by others.",
+      "beauty": "Your long days hold time that belongs to you.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise from exploring new possibilities.",
+      "truth": "Your worth does not depend on being needed by others.",
+      "joy": "Discovering a small pleasure or interest in your own time.",
+      "hook": "Your days now hold time that belongs to you, though their emptiness feels painful and long. You do not have to be needed to matter in this world.",
+      "expanded": "Your worth has not retired with your work. Your life is still yours to experience, not only to give away. Perhaps a new interest could bring you small moments of pleasure, and even people with whom to share them.",
+      "practise": "This week, choose one small thing that interests you, perhaps a walk or a visit to a local library or community group. Take your time and notice what you enjoy. If the emptiness stays, tell someone you trust or your doctor.",
+      "closing": "Your life matters, beyond what you give others."
+    },
+    "retries": [],
+    "tokens": [
+      6876,
+      850
+    ],
+    "cost": 0.0047387
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "house",
+    "question": "My sister bought a big new house. Everyone is praising her. I smile, but inside I feel jealous and small.",
+    "card": {
+      "belief": "Worth means having what others are praised for.",
+      "beauty": "Your sister’s new home has given your family a moment of shared happiness.",
+      "wisdom": "Love is unconditional, not transactional. Joy can arise through another person’s happiness.",
+      "truth": "1. Your sister’s success does not make you less worthy.\n2. Her house can be celebrated without turning it into a measure of your life.\n3. Her happiness is not using up the happiness available to you.\nChosen: Her house can be celebrated without turning it into a measure of your life.",
+      "joy": "Enjoy hearing which part of the house your sister loves most.",
+      "hook": "Your sister’s new house can be a joy in your family, not a scorecard for your life. Let her happiness be something you can share, too.",
+      "expanded": "Her new home can be celebrated without becoming a measure of your worth. The praise may simply be your family sharing her happiness. You can let one thing she loves about the house delight you, while also honoring the hopes that are yours.",
+      "practise": "When you next speak with her, ask which part of the house she loves most and enjoy seeing it through her eyes. Later, name one hope of your own without comparing timelines.",
+      "closing": "Her home is not your measure."
+    },
+    "retries": [],
+    "tokens": [
+      9590,
+      1833
+    ],
+    "cost": 0.00102696
+  },
+  {
+    "name": "sickness",
+    "question": "My discipline always is shaken by my sickness. When I pick the momentum, I suddenly fall sick and loose the practice for 2 weeks. after that it is again difficult to the rhythm",
+    "card": {
+      "belief": "Discipline means never missing a day.",
+      "beauty": "Your wish to practise is still here after each two-week pause.",
+      "wisdom": "Love includes oneself and is nurturing and supportive. Joy can arise through exploring new possibilities.",
+      "truth": "1. Sickness can interrupt your practice, and restarting can feel hard.\n2. Your practice can pause without disappearing; the wish to return is still here.\n3. After sickness, your practice can find a gentler rhythm instead of trying to copy the old one.\nChosen: After sickness, your practice can find a gentler rhythm instead of trying to copy the old one.",
+      "joy": "Enjoying a small, gentle version of your practice when you feel well enough.",
+      "hook": "Your practice is not erased by two weeks away; the wish that brings you back is still yours, and it can meet your body with gentleness.",
+      "expanded": "After sickness, your practice can find a gentler rhythm instead of trying to copy the old one. A small, pleasant step may help you reconnect while your body regains strength; there can be quiet satisfaction in enjoying that beginning, without demanding momentum all at once.",
+      "practise": "When you feel well enough, try the smallest enjoyable version of your practice for a few minutes, and let that count as a return. Build up slowly rather than chasing the old pace. If the sickness keeps recurring or lasts, check in with a healthcare professional.",
+      "closing": "A pause does not erase your practice."
+    },
+    "retries": [],
+    "tokens": [
+      9603,
+      1982
+    ],
+    "cost": 0.001103085
+  }
+]

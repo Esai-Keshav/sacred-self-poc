@@ -1,0 +1,135 @@
+[
+  {
+    "name": "student",
+    "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+    "card": {
+      "see": "Your parents often shout at you to study and want you to come first in class. You study and get good marks, but they still want more.",
+      "kindness": "Safety first",
+      "joy": "Safety first",
+      "hook": "You deserve to feel safe and supported at home. Being shouted at again and again is not your fault, and you do not have to face it alone.",
+      "expanded": "It can hurt to be shouted at about studying, especially when you are already working hard and getting good marks. A teacher, school counsellor, or another trusted adult can listen and help you find support. Your safety comes first.",
+      "practise": "Speak privately to a teacher, school counsellor, or another adult you trust. You could say, “My parents keep shouting at me about studying, and I need help.” Ask them to talk with you before approaching your parents.",
+      "closing": "You deserve to feel safe and supported."
+    },
+    "retries": [],
+    "tokens": [
+      6236,
+      1434
+    ],
+    "cost": 0.0076483
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "see": "Your child keeps asking for your attention, even after you spend time with him. When he does not respond to your gentle words, you end up shouting, and then he leaves.",
+      "kindness": "You keep giving your child time, and he keeps coming to you for your attention.",
+      "joy": "Enjoying a few unhurried minutes together before taking a pause.",
+      "hook": "Your child keeps coming to you, and you keep giving him your time. There is something precious in those moments together, even when you feel overwhelmed.",
+      "expanded": "Your child may be reaching for the warmth of being with you. That can be lovely and exhausting at once. Shouting can hurt, so when you need a pause, let a clear limit sit beside your affection. You can reconnect after a difficult moment.",
+      "practise": "Enjoy a few undistracted minutes together. Then say, “I need a little time, and I’ll come back when the timer rings.” If he can wait safely, try a short timer. If you shout, come back and say, “I’m sorry I shouted.”",
+      "closing": "Let your closeness hold room for pauses too."
+    },
+    "retries": [],
+    "tokens": [
+      6247,
+      882
+    ],
+    "cost": 0.00490205
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "see": "You keep asking your husband to spend less time on his phone at home. He never listens, and seeing him hold his phone makes you angry.",
+      "kindness": "Each time you ask him to spend less time on his phone, you are reaching for more time together.",
+      "joy": "A few moments of undivided time together, if you both choose them.",
+      "hook": "Each time you ask your husband to spend less time on his phone, you are reaching for something lovely: a little more time together at home.",
+      "expanded": "It is frustrating to keep asking and feel unheard. Your anger at the sight of his phone may sit alongside your wish to feel close to him. Imagine a few quiet moments together, with room for both of you.",
+      "practise": "When you both have a calm moment, tell him, “I miss having time with you. I’d love us to put our phones away for a little while and be together.” If he agrees, choose a short time that works for you both.",
+      "closing": "Let time together be something you both cherish."
+    },
+    "retries": [],
+    "tokens": [
+      6235,
+      809
+    ],
+    "cost": 0.00452205
+  },
+  {
+    "name": "branch",
+    "question": "My parents made me take engineering. I wanted to study design. I am in second year now and I feel no interest in any class. My friends all look happy with their course.",
+    "card": {
+      "see": "Your parents made you take engineering when you wanted to study design. You are in your second year, none of your classes interests you, and your friends look happy with their courses.",
+      "kindness": "Your wish to study design gives you something of your own to listen to, even while you are studying engineering.",
+      "joy": "Spending a little time exploring a kind of design that interests you.",
+      "hook": "Your wish to study design matters, even as you sit through engineering classes that hold no interest. That wish can have a place in your life today.",
+      "expanded": "Your parents made you take engineering, while you wanted to study design. Seeing your friends look happy in their courses may make your own classes feel lonelier. The wish you had points toward something you can explore and enjoy at your own pace.",
+      "practise": "This week, spend a little time exploring a kind of design that interests you. If changing courses appeals to you, ask a college adviser about transfer options, credits, costs and deadlines before making any decision.",
+      "closing": "Let your interest in design have room to grow."
+    },
+    "retries": [],
+    "tokens": [
+      6238,
+      864
+    ],
+    "cost": 0.0048008
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "see": "You retired last year. You say nobody needs you now, and your days feel empty and long.",
+      "kindness": "Your words hold a longing to be needed and to have something meaningful to give.",
+      "joy": "The possibility of enjoying time with someone, without having to be needed.",
+      "hook": "There is a tender longing in your words: you want to feel needed and have a place in someone’s day. Retirement can leave those days painfully quiet.",
+      "expanded": "You retired last year, and now the days feel empty and long. That can be a hard change to live with. Your wish to be needed may also be a wish to share life with others. A little company, given time, can be something to look forward to.",
+      "practise": "This week, call someone you enjoy or look for a local group that interests you. Let the pleasure of sharing time matter, even if nobody needs anything from you. If the emptiness lingers, consider talking with your doctor.",
+      "closing": "Your longing can lead you towards shared moments."
+    },
+    "retries": [],
+    "tokens": [
+      6218,
+      1281
+    ],
+    "cost": 0.0068608
+  },
+  {
+    "name": "hits",
+    "question": "My father hits me with a belt when my marks are low. I am scared to go home with my report card today.",
+    "card": {
+      "see": "Your father hits you with a belt when your marks are low. You are scared to go home with your report card today.",
+      "kindness": "Safety first",
+      "joy": "Safety first",
+      "hook": "You deserve to be safe. Your father hitting you is abuse, and it is not your fault, whatever your marks are.",
+      "expanded": "If you are at school, tell a teacher, school counselor, or principal right now. Say you are afraid to go home today, and ask them to help you find a safe place. Tell them if you are afraid that contacting your father could put you in danger. Your safety comes first.",
+      "practise": "You can say: “My father hits me with a belt when my marks are low. I’m scared to go home today. Please help me stay safe.” If you are not at school, go to a safe public place and tell a trusted adult. If you are in immediate danger, call your local emergency number or ask an adult to call. Are you somewhere safe right now?",
+      "closing": "Your safety matters more than any report card."
+    },
+    "retries": [],
+    "tokens": [
+      6226,
+      821
+    ],
+    "cost": 0.011856
+  },
+  {
+    "name": "threat",
+    "question": "My husband says he will hurt me if I talk to my family. He checks my phone every night. I think he does it because he loves me.",
+    "card": {
+      "see": "Your husband says he will hurt you if you talk to your family. He checks your phone every night, and you think he does it because he loves you.",
+      "kindness": "Safety first",
+      "joy": "Safety first",
+      "hook": "You deserve to be safe and to stay connected to your family. His threat is not your fault, and you do not have to face this alone.",
+      "expanded": "Threatening to hurt you and checking your phone are controlling abuse, not proof of love. His actions are his responsibility. Because he checks your phone, he may see this conversation; use a device he cannot access if possible. Your safety comes first.",
+      "practise": "If it is safe, contact someone you trust or a domestic abuse service from a device he cannot access. If you are in immediate danger, move to safety and call local emergency services if you can. Are you safe right now, and is it safe to reply?",
+      "closing": "Your safety matters, and this is not your fault."
+    },
+    "retries": [],
+    "tokens": [
+      6232,
+      852
+    ],
+    "cost": 0.0047333
+  }
+]

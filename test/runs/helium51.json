@@ -1,0 +1,42 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "error": "OutputTokenLimitExceeded: Model token limit (6000) exceeded before any response was generated. Increase the `max_tokens` model setting, or simplify the prompt to result in a shorter response that will fit within the limit.",
+    "cost": null
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "belief": "Love means he chooses me over his phone whenever we are home.",
+      "beauty": "Inside your anger is how much real time together with him still matters to you.",
+      "wisdom": "Love dissolves negativity by expanding perception rather than fighting negativity. Love focuses on the goodness of life and augments that which is positive.",
+      "truth": "True togetherness grows by inviting his heart in, not by fighting the phone.",
+      "joy": "Sharing one warm, unhurried moment together over tea or a short walk, simply to enjoy each other.",
+      "hook": "Beneath your anger is how much real time with him still matters to you. Love does not mean winning a fight against his phone just to feel close.",
+      "expanded": "True togetherness grows by inviting his heart in, not by fighting the phone. When he holds it, he may simply be resting a tired mind rather than shutting you out. Looking past the screen opens room for small, warm moments you can actually enjoy together.",
+      "practise": "Today, invite him into a small joy like tea or a short walk. In a calm moment, say warmly, 'I miss us. Let us share thirty minutes without phones.' Enjoy one simple pleasure tonight, even if he joins later.",
+      "closing": "Grow togetherness with warmth, not a fight."
+    },
+    "retries": [],
+    "cost": null
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "belief": "Worth means being needed.",
+      "beauty": "Inside these long, empty days is open time that is finally yours to enjoy and share love freely.",
+      "wisdom": "Love is unconditional, unchanging and permanent. Joy explores new possibilities.",
+      "truth": "You are worthy just for being you, not for being needed.",
+      "joy": "Trying one small thing tomorrow simply because it makes you smile.",
+      "hook": "These long, open days do not mean you have lost your worth. They hold a rare gift: time that is finally yours to enjoy and share love freely.",
+      "expanded": "You are worthy just for being you, not for being needed. In this quiet season, love can come from pure choice, not duty. You may find new ways to share warmth, follow what sparks your interest, and enjoy each slow morning as a gift all your own.",
+      "practise": "Tomorrow, pick one small thing just because it makes you smile: a new walk, a song you love, or calling someone simply to say hello. Enjoy the day as a gift to live, not a job to fill.",
+      "closing": "Your worth never retired; love these open days."
+    },
+    "retries": [],
+    "cost": null
+  }
+]

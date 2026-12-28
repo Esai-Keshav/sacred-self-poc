@@ -1,0 +1,40 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent alongside a son who is learning.",
+      "hidden": "The joy of discovering how her son learns and supporting his own curiosity, hidden by worry about his studies.",
+      "celebrate": "Their concern for their son's learning gives them a chance to connect with him and understand what support would help.",
+      "hook": "Your son's studies give you a chance to discover how he learns, not just how much he studies. Your care can make room for his own curiosity.",
+      "expanded": "Learning brings the pleasure of finding something out and seeing what you are able to do. Your son may have his own reasons for not studying. Listening to him gives you a way to support his learning without making it a struggle between you.",
+      "practise": "At a calm time, tell your son, “I want to understand what studying is like for you and how I could help.” Listen without rushing to correct him. Appreciate your own willingness to listen, then agree on one small, manageable step together.",
+      "closing": "Let learning become something you explore together."
+    },
+    "retries": [],
+    "tokens": [
+      5838,
+      600
+    ],
+    "cost": 0.0034116
+  },
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Supporting your son as he learns and grows.",
+      "hidden": "The joy of seeing him discover something for himself and getting to know how to support his learning, hidden by concern about studying.",
+      "celebrate": "Your care for your son's learning and the opportunity to understand what studying is like for him.",
+      "hook": "Your concern about your son's studying shows how much his learning matters to you. It also offers a chance to understand what learning feels like for him.",
+      "expanded": "There is joy in watching your son discover and understand something for himself. When he isn't studying, you have an opportunity to learn what studying is like for him. Your care for his learning can guide that conversation without turning it into pressure.",
+      "practise": "At a calm moment, invite your son to tell you what studying is like for him and what support would help. Listen without rushing to correct him, and choose one small next step together. Appreciate your own wish to support him.",
+      "closing": "Let curiosity bring you closer to his learning."
+    },
+    "retries": [],
+    "tokens": [
+      5838,
+      783
+    ],
+    "cost": 0.0043386
+  }
+]

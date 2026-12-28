@@ -1,0 +1,68 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "card": {
+      "missed": "Your child's constant return shows that your company is precious to him: you are someone he loves to be near.",
+      "hook": "Your child returns again and again because you may be his favourite place in the world. That is a gift to cherish, not a task to finish.",
+      "expanded": "You need not fill every wish for him to be loved well. Let one small moment together be wholly yours and his, for its own joy. He may come to feel that your love stays with him even when your hands are busy.",
+      "practise": "Today, before he asks, invite him warmly: “Ten minutes, just you and me. You choose.” Enjoy him fully. When it ends, say softly, “I loved this. Now I have work,” and hold that kindly.",
+      "closing": "Being wanted is something to treasure."
+    }
+  },
+  {
+    "name": "politics",
+    "question": "There is too much office politics. I am unable to survive. At the same time, I should stick around as I can't afford to lose my job.",
+    "card": {
+      "missed": "The job they stay for quietly holds up their life, and their own work in it is still theirs to enjoy.",
+      "hook": "The job you are staying for helps hold up your life. That is worth cherishing, and the politics around it need not fill your whole heart.",
+      "expanded": "Each day you work, something you need is being cared for. Let your own work be a place where you give your best, simply because it is yours. One honest, warm friendship there may help something good grow in the noise.",
+      "practise": "Tomorrow, do one piece of work you care about with your full heart. Share a kind moment with someone who feels safe. When gossip starts, gently return to the task. Keep a simple record of anything unfair that affects your job.",
+      "closing": "Joy grows where your heart chooses to give."
+    }
+  },
+  {
+    "name": "team",
+    "question": "None in my office team have the will to earn and grow. They are too comfortable to take up any task. They lack the fire to grow. I am finding it hard to persuade them; they are not matching my speed.",
+    "card": {
+      "missed": "Your fire is something you can give, and your team holds gifts still waiting to be discovered.",
+      "hook": "Your fire to grow is not only for running ahead. It can become a warm light in which others discover what they, too, are able to do.",
+      "expanded": "Imagine enjoying your team as people still unfolding, each with a gift waiting to be noticed. Your energy can help them flower at their own pace. Every small step someone takes can become something you celebrate together, and your own growth grows richer too.",
+      "practise": "At your next team moment, ask one colleague what kind of work makes them feel proud. Listen with real curiosity. Then offer one small task that grows from their answer, and celebrate what they bring, while staying clear about the work that must be done.",
+      "closing": "Helping another grow is a joy of its own."
+    }
+  },
+  {
+    "name": "guilt",
+    "question": "This week there is too much workload in the office and at home. But the men at home are beautifully stepping up to help. I feel guilty that I am unable to support at home. I feel like questioning the nature of my life.",
+    "card": {
+      "missed": "Love in this home is already flowing back to her, and she can enjoy receiving it.",
+      "hook": "There is something beautiful in your home this week: the men you love are stepping up for you. Their care is a gift to cherish, not a debt to repay.",
+      "expanded": "Your home may be showing you that love here flows both ways. You have room to receive it, and to delight in who these men are becoming beside you. Perhaps your life is not only what you carry, but also the love that can carry you.",
+      "practise": "Tonight, sit with them for a few minutes without apologising. Watch what they are doing and say, “I see you, and it warms my heart.” Let yourself receive their care, as you would want them to receive yours.",
+      "closing": "Being loved is part of loving."
+    }
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "card": {
+      "missed": "Her anger hides that she still wants her husband's company, and he is there at home to be enjoyed.",
+      "hook": "Your anger at that phone may be hiding something beautiful: you still want your husband's company. Let that love speak, without having to win the fight over his phone.",
+      "expanded": "To want someone near you is a lovely thing. He is there at home, and love can greet him before it corrects him. A shared laugh or a warm cup together may become something you both look forward to.",
+      "practise": "This evening, choose something you both enjoy, like tea or a short walk, and invite him with affection. You might say, \"I miss you. Can we have ten minutes together, without phones?\" Then simply enjoy whatever warmth comes.",
+      "closing": "Love invites more sweetly than it insists."
+    }
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "card": {
+      "missed": "The days are now their own, so love can be given by choice and delight rather than duty.",
+      "hook": "Your days now belong to you. Love that once had to follow duties is free to go wherever it finds delight, and that is a beautiful beginning.",
+      "expanded": "These open hours can be like a garden waiting for seeds. You may sit with someone without hurrying, share what life has taught you, or learn something just for pleasure. Joy does not ask whether you are needed. It asks what you would love.",
+      "practise": "Today, think of one person you enjoy. Call or visit them, with no need to be useful. Ask about their day, listen with your whole heart, and notice the warmth of simply being together.",
+      "closing": "Love given freely needs no job title."
+    }
+  }
+]

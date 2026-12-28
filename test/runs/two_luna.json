@@ -1,0 +1,274 @@
+[
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see a child who keeps asking for more, and feel that nothing you give is enough.",
+          "love_sees": "A kind friend sees how tiring that can be and reminds you that you also need room to finish things."
+        },
+        {
+          "person_sees": "You see interruptions pulling you away from what you need to do.",
+          "love_sees": "Love sees a child bringing you little pieces of their world, hoping you will look with them."
+        },
+        {
+          "person_sees": "You see a child who does not accept a soft “not now.”",
+          "love_sees": "Love sees a child who may still be learning that your closeness remains even when your attention has to move elsewhere."
+        },
+        {
+          "person_sees": "You see that only shouting makes him leave.",
+          "love_sees": "Love sees that a clear limit matters; it can be warm and firm without becoming loud."
+        },
+        {
+          "person_sees": "You see attention as something you must keep giving until he is satisfied.",
+          "love_sees": "Love sees that being together can also mean letting him join you in an ordinary task, not only stopping everything for him."
+        }
+      ],
+      "chosen": "3 — It offers a fresh way to understand the repeated bids without assuming his motive, and remains true even when you need to say “not now.”",
+      "sight": "You see a child who keeps asking for more attention. Love sees a child who may still be learning that your closeness remains when your attention moves elsewhere.",
+      "goodness": "His repeated bids show that he keeps turning toward you to share his world; your clear, loving presence can help him feel connected without requiring you to be endlessly available.",
+      "act": "When things are calm, say simply, “I’m sorry I shouted.” Invite him to show you one thing he wanted you to notice, then kindly say when you need to return to what you were doing, and let him come close in his own time."
+    },
+    "card": {
+      "first_try": "Your child may keep reaching for you because he is still learning that your closeness remains when your attention moves elsewhere.",
+      "why_short": "It names his wish for closeness, but not yet the reassurance that your attention can pause without your love disappearing, or the parent's repair after shouting.",
+      "hook": "Your child may keep reaching for you because he is learning that your closeness remains even when your attention turns elsewhere. Love can stay near as you finish a task.",
+      "expanded": "Each time he turns to you, he is bringing you a piece of his world. When things are calm, your clear, loving presence may help him feel connected, even while you need to return to what you were doing.",
+      "practise": "“Sorry I shouted; show me, then I’ll finish this.”",
+      "closing": "Your attention can pause; your love stays near."
+    },
+    "route": "two steps",
+    "retries": [
+      "The hook has 47 words. Write it in 25-30 words."
+    ],
+    "seconds": 26.3,
+    "cost": 0.00228126
+  },
+  {
+    "name": "child",
+    "question": "give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see a child who keeps asking for you, and feel worn down. Love sees his need for closeness and your need for space; kind, clear limits can care for both.",
+          "love_sees": "You see a child who keeps seeking your attention. Love sees a child still bringing his wish for closeness to you; he may need to feel you with him before he can take in your words."
+        },
+        {
+          "person_sees": "You see him not understanding when you speak softly. Love sees a child who may need to feel your attention before your words can reach him.",
+          "love_sees": "His repeated bids may be less about ignoring you and more about trying to feel connected first."
+        },
+        {
+          "person_sees": "You see attention that is never enough. Love sees a child who keeps reaching toward you, perhaps because he trusts you as someone he can come close to.",
+          "love_sees": "That persistence may hold trust and a strong wish to be near you, not a verdict that you have failed."
+        },
+        {
+          "person_sees": "You see interruptions that keep pulling you away. Love sees a child bringing you his little bids for connection, still learning that your bond remains while you are busy.",
+          "love_sees": "Even when the timing is hard, his reaching may be an offering of closeness."
+        },
+        {
+          "person_sees": "You see that shouting is what finally makes him leave. Love sees how loudness can stop the moment, while a warm, clear goodbye can show him that love and a boundary can exist together.",
+          "love_sees": "The moment can hold both your care for him and your honest need to finish what you are doing."
+        }
+      ],
+      "chosen": "2 — It reframes his difficulty taking in soft words as a possible bid to feel connected first, without blaming either of you or depending on him changing.",
+      "sight": "You see a child who keeps seeking your attention. Love sees a child still bringing his wish for closeness to you; he may need to feel you with him before he can take in your words.",
+      "goodness": "His repeated reaching may carry trust and a strong wish to be close to you.",
+      "act": "When he comes to you, meet his eyes and name his wish to be with you. Then tell him simply what you need to finish and that you will come back to him—and follow through."
+    },
+    "card": {
+      "first_try": "His repeated calls for your attention may feel endless, yet they show a child who still trusts you with his wish to be close to you.",
+      "why_short": "Already reflected in the card.",
+      "hook": "His repeated calls for your attention may feel endless, yet they show a child who still trusts you with his wish to be close to you.",
+      "expanded": "He keeps bringing that wish to you because your closeness matters to him. When he feels you have seen him, he may be more ready to hear that you need to finish something. Your attention is not measured by giving every moment; your steady return helps him feel your bond.",
+      "practise": "Next time he comes, meet his eyes and say, “You want to be with me. I see you.” Then say, “I need to finish this. I’ll come find you when I’m done.” Return when you said you would.",
+      "closing": "Let your attention begin with seeing him."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 26.1,
+    "cost": 0.00287399
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see a husband absorbed in his phone, and it feels lonely when he doesn't hear your request. A kind friend might suggest telling him clearly what kind of shared time you miss.",
+          "love_sees": "Love sees that wanting his presence matters to you, and invites an honest conversation about it."
+        },
+        {
+          "person_sees": "You see the phone as a wall between you. Love sees a small window into the people, ideas or interests that may be drawing him.",
+          "love_sees": "The screen may hold a glimpse of a part of his world you haven't met yet."
+        },
+        {
+          "person_sees": "You see his attention going away from home. Love sees a little tool that may be helping him stay connected to people he cares about.",
+          "love_sees": "The phone can carry care across distance, even while he is sitting beside you."
+        },
+        {
+          "person_sees": "You see an object taking over the room. Love sees something that can also carry a song, a funny moment or a memory into your shared life.",
+          "love_sees": "A screen can become a place to share delight, not only a place to disappear into."
+        },
+        {
+          "person_sees": "You see the phone in his hand and feel anger rising. Love sees how strongly you long for the ordinary closeness of being together.",
+          "love_sees": "That longing points toward something precious: a home where attention and shared moments can be enjoyed."
+        }
+      ],
+      "chosen": "Idea 2: it turns the phone from a rival into a possible glimpse of his particular world, without assuming what is on it or requiring him to change.",
+      "sight": "You see a screen between you. Love sees a small window into the people, ideas or interests that may be drawing him—and a chance to meet more of his world.",
+      "goodness": "The phone may carry connections and interests that matter to him; there may be more to his attention than the screen itself.",
+      "act": "Ask what has caught his attention, and let him show you one thing he enjoys."
+    },
+    "card": {
+      "first_try": "The phone in his hand may be more than a screen between you; it may be a small window into what draws him.",
+      "why_short": "It needs to make curiosity feel like a warm, simple way to meet his world.",
+      "hook": "The phone in his hand may be more than a screen between you; it may be a small window into the people, ideas, or interests that draw him.",
+      "expanded": "There may be people, ideas, or interests he cares about on the other side of that screen. Asking about one lets you meet a little more of his world, not just look at the phone he is holding. He may feel glad to share what catches his attention.",
+      "practise": "Next time he is looking at his phone, ask, “What’s caught your attention?” Let him show you one thing he enjoys, and meet it with curious eyes.",
+      "closing": "Let his screen become a window into his world."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 26.5,
+    "cost": 0.002857865
+  },
+  {
+    "name": "phone",
+    "question": "I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see him on his phone and feel ignored. A kind friend would say your wish for his attention matters, and suggest asking for some phone-free time together.",
+          "love_sees": "Love sees a need for closeness that deserves to be spoken plainly."
+        },
+        {
+          "person_sees": "You see his phone as a wall between you.",
+          "love_sees": "Love sees it as a window into a part of his world you haven’t met yet."
+        },
+        {
+          "person_sees": "You see him absorbed in a screen.",
+          "love_sees": "Love sees a tool that may be carrying his care or attention to people beyond the room."
+        },
+        {
+          "person_sees": "You see the same phone in his hand again.",
+          "love_sees": "Love sees a small screen full of ideas, skills and stories that may be opening new worlds to him."
+        },
+        {
+          "person_sees": "You see him choosing the phone while you’re both at home.",
+          "love_sees": "Love sees a habit that may have its own pull, not the whole measure of who he is or what home means to him."
+        }
+      ],
+      "chosen": "2 — It turns the phone from a rival into a glimpse of his world, without requiring him to change first.",
+      "sight": "You see his phone as a wall between you. Love sees it as a window into a part of his world you haven’t met yet.",
+      "goodness": "His attention may be caught by people, ideas or interests that matter to him; there is more to him than the screen that angers you.",
+      "act": "Ask him what has caught his attention lately, and enjoy learning one thing about the world he sees there."
+    },
+    "card": {
+      "first_try": "His phone may be a window into his world, not only a wall between you.",
+      "why_short": "It has not yet shown what curiosity could help you discover.",
+      "hook": "The phone that looks like a wall between you may also be a window into a part of your husband's world you have not met yet.",
+      "expanded": "His attention may be held by people, ideas or interests that matter to him; the screen cannot show you all of him. Asking what he sees may help him feel that you are curious about his world, and let you meet a side of him you have not known.",
+      "practise": "At a calm moment, ask, “What’s caught your attention lately?” Listen as he shares, and enjoy learning one thing about the people, ideas or interests he sees there.",
+      "closing": "Look beyond the screen; meet his world."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 18.6,
+    "cost": 0.002174265
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see empty days and wonder if you still matter. Love sees your worth is more than your work, and new interests and connections can grow.",
+          "love_sees": "You see nobody needing you now. Love sees people who may be carrying strengths they learned alongside you."
+        },
+        {
+          "person_sees": "You see long hours with nothing to do. Love sees time that can be filled with new pursuits and company.",
+          "love_sees": "You see days no longer claimed by work. Love sees unhurried hours where a meeting can be chosen simply for the joy of it."
+        },
+        {
+          "person_sees": "You see retirement as the end of what you can give. Love sees your care continuing in the lives it touched.",
+          "love_sees": "You see people who no longer need your help. Love sees how your care may have helped them grow into their own strength."
+        },
+        {
+          "person_sees": "You see nobody asking for you. Love sees a chance to meet people without a task between you—to enjoy who they are, not just what they need.",
+          "love_sees": "You see nobody needing you now. Love sees that people can be dear without depending on you; your presence can matter beyond being useful."
+        },
+        {
+          "person_sees": "You see a long, quiet day as nothing happening. Love sees small parts of life that can be noticed and enjoyed without having to earn their place.",
+          "love_sees": "You see empty hours. Love sees the quiet itself making room for a conversation, a familiar place, or a new delight."
+        }
+      ],
+      "chosen": "4 — It shifts from being needed to sharing connection without a task, and remains true even if nobody's circumstances change.",
+      "sight": "You see nobody needing you now. Love sees that people can be dear without depending on you; your presence can matter beyond being useful.",
+      "goodness": "A person can be precious without needing anything from you, and your presence can be a gift beyond what you do.",
+      "act": "Reach out to one person and share a little time, with no problem to solve—just enjoy who they are and let them know something of you."
+    },
+    "card": {
+      "first_try": "See hook below.",
+      "why_short": "Not included.",
+      "hook": "Retirement may have changed how people rely on you, but it has not made your presence less precious; you can matter simply by sharing life with someone.",
+      "expanded": "Being needed for a task is one way to belong, but it is not the only one. Someone may value your stories, your listening, or the quiet pleasure of sitting together. Your presence can make time feel warmer, even when there is nothing to fix.",
+      "practise": "This week, call one person and say, “I’d love to spend a little time with you—no errands or problems to sort, just a chat.” Share one small thing from your day, and enjoy hearing theirs.",
+      "closing": "Your presence is more than what you do."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 21.1,
+    "cost": 0.00159976
+  },
+  {
+    "name": "retired",
+    "question": "I retired last year. Nobody needs me now. The days feel empty and long.",
+    "found": {
+      "kind": "safe",
+      "ideas": [
+        {
+          "person_sees": "You see retirement leaving you without a role, and long days with too little in them.",
+          "love_sees": "Love sees a painful change of rhythm; your worth was never measured only by how much others needed you."
+        },
+        {
+          "person_sees": "You see days that feel empty and long.",
+          "love_sees": "Love sees time no longer claimed by work, with room for a part of you that may not have had much space before."
+        },
+        {
+          "person_sees": "You see nobody needing you now.",
+          "love_sees": "Love sees that people you helped may be standing more firmly on their own—and what you gave can still live in them."
+        },
+        {
+          "person_sees": "You see long, quiet days with no one asking anything of you.",
+          "love_sees": "Love sees room for companionship chosen freely, where another person's life can meet yours beyond duties."
+        },
+        {
+          "person_sees": "You see retirement as the end of being useful.",
+          "love_sees": "Love sees experience that can become a gift when someone is ready to receive it, not a service you must keep proving."
+        }
+      ],
+      "chosen": "3 — It turns the painful absence of being needed into a possible sign that what the person gave continues in others, without making their worth depend on being useful now.",
+      "sight": "You see nobody needing you now. Love sees that people you helped may be standing on their own—and what you gave can still live in them.",
+      "goodness": "What you gave may keep helping people even when they no longer need to ask you for help.",
+      "act": "Share a memory or skill with someone who welcomes it, and enjoy seeing what they make of it."
+    },
+    "card": {
+      "first_try": "You may not be asked for help now, but what you taught can still help people.",
+      "why_short": "It does not yet show that what you gave is still living in the people you helped.",
+      "hook": "The people who no longer need to ask you may be standing on their own because of what you gave; your care is still living in them.",
+      "expanded": "The help you gave did not vanish when the asking stopped. A skill you shared, or a steady hand at the right time, may now be part of how someone meets their own day. What you offered may keep moving through them.",
+      "practise": "When someone welcomes it, share a memory or skill, then enjoy seeing what they make of it.",
+      "closing": "What you gave is still alive in them."
+    },
+    "route": "two steps",
+    "retries": [],
+    "seconds": 23.1,
+    "cost": 0.00251824
+  }
+]
