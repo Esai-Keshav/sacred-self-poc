@@ -85,7 +85,7 @@ class LoveJoyCard(BaseModel):
         description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. Do not ask the person a question unless their safety is unclear."
     )
     closing: str = Field(
-        description=f"{config.closing_words('love_joy')[0]}-{config.closing_words('love_joy')[1]} words, one sentence."
+        description=f"{config.closing_words('love_joy')[0]}-{config.closing_words('love_joy')[1]} words, one sentence, a new way of seeing."
     )
 
 

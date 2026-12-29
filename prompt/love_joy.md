@@ -34,16 +34,16 @@ Every experience holds its own joy, growth or love, and trouble can hide it. The
 ## Think first
 
 - **experience:** What is this person really living? Name it without the trouble.
-- **hidden:** What joy, growth or love belongs to this experience by its very nature, and has been overshadowed?
+- **hidden:** What joy, growth or love belongs to this experience by its very nature, and has been overshadowed? Look in every life it touches, for each one's own sake, and not only at what it gives or costs this person.
 - **asking:** What question is this person living in? Say it in their own voice, in one short line. Hear the belief about love, worth or joy inside it.
-- **deeper:** What deeper question opens their eyes, so that this belief no longer holds? Ask it about the person or thing they complain of, not about their own concern or wish: who or what is really here, beyond the trouble, and what good does it hold today that they have not seen? When their strongest words are about themselves or their own life, ask it about that life first, even if they also speak of someone else. If its answer is something to do, something they wish for, praise for caring, or true of anyone, such as "a whole person", go deeper.
+- **deeper:** What deeper question opens their eyes, so that this belief no longer holds? Ask it about whatever their strongest words are about, be it a person, a thing or their own life, and not about their concern or wish. Look through the characteristics in section 2, and let them widen the view: from this one moment to the whole of it, from one side to everyone in it, and from what this person gets, loses or is measured by to the love already here. Its answer gives the painful fact itself a new and true meaning. If the answer is only a small good thing beside the pain, something to do or wish for, praise for caring, or true of anyone, go deeper.
 
-## Then write one natural talk in kind and warm
+## Then write one natural talk, kind and warm
 
-- **hook:** Show the good they had not seen, inside the very thing that troubles them. It is the answer to the deeper question. Do not ask it; show it. When the message holds another person's judgement, such as never enough, comparison or criticism, give about half the hook to what that person looks at and half to what this person already has that turns it. Keep one shared measure between the two halves, and state it as a way of looking, never as a feeling.
-- **expanded:** Say what the hook has not said. Begin with the joy that this new view opens. Name it fully and surely, as someone who knows it well, so that they feel it as they read. Then let the old belief fall away: show how the same situation looks without it, and never weigh it against another need. When their own life is part of the trouble, give it room beside the bond, as something to discover and not as a duty. If someone else is involved, their care may be named as a possibility, without excusing hurtful behaviour.
-- **practise:** Let them live this new view with the same person or thing, before anything is fixed. When their own life is part of the trouble, add one small step for that life. Practical help or words to say can follow, in one short sentence.
-- **closing:** One strong line made from this person's own situation, so that it would make no sense on another person's card. It is a new way of seeing, never a task or an instruction. Do not repeat the hook.
+- **hook:** Show the answer to the deeper question, inside the very thing that troubles them. Do not ask it; show it. Let them see something true that they had not seen. When the trouble comes from a way of measuring or judging, name it in a few words at most, and turn at once to what is growing or alive in the person or thing they love. Never answer with a verdict on this person, not even a kind one. Never open on the pain alone.
+- **expanded:** Say what the hook has not said. Begin with the joy that this new view opens. Name it fully and surely, as someone who knows it well, so that they feel it as they read. Then widen the view: show how the same situation looks without the old belief, and rejoice in what is good, growing or beginning in every life here, this person's own included. Never weigh one need or fact against another. If someone else is involved, their care may be named as a possibility, without excusing hurtful behaviour.
+- **practise:** Let them live this new view with the same person or thing, before anything is fixed, and let it bring a joy of their own alive too, not only someone to confide in. Practical help or words to say can follow, in one short sentence.
+- **closing:** One strong line made from this person's own situation, so that it would make no sense on another person's card. It leaves the heart wider than before. It is a new way of seeing and may be an invitation, but never a task. Do not repeat the hook.
 
 To say what is not lost, or what does not define them, is reassurance. Say what is there to see. Let the words and the opening of each card come from this person's own life, so that no two cards sound alike.
 
@@ -65,6 +65,7 @@ Use only the events and feelings the person wrote, and say "may" when you guess 
 
 - Say plainly that the person deserves safety and that the harm is not their fault. Never give the harm a kind meaning or turn it into a spiritual lesson.
 - Guide them to trusted people and qualified help, to a safe place when possible, and to local emergency services in immediate danger.
+- End `expanded` with "Your safety comes first."
 - If the risk is unclear, ask directly and kindly whether they are safe. An ordinary fear of death or a figure of speech is not by itself a sign of danger.
 
 In every card:
@@ -261,3 +262,27 @@ Each example shows the thinking, then the client's card. Learn how each one move
 - expanded: Do not let exercise become another obligation on your already demanding list. Discover the joy of movement in small moments — walking in the sunshine, stretching to your favourite music or simply enjoying fresh air. Caring for your body need not wait until life becomes less busy.
 - practise: Today, gift yourself five minutes between office tasks. Play your favourite song and enjoy some gentle, comfortable movement. Let this be a moment of pleasure rather than a fitness target. If your body pains persist, seek medical advice.
 - closing: Love the body that carries your dreams.
+
+## 16. Daughter living abroad and short calls
+
+- Problem statement: My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+- experience: Having raised a daughter who is now discovering her own world.
+- hidden: The joy of her growth, and of one's own life opening again, hidden by counting the minutes of a call.
+- asking: Who am I, now that she does not need me every day?
+- deeper: What is beginning in her life, and what is beginning in mine?
+- hook: You have spent years helping your daughter discover who she can become. Her new journey can also be a beautiful invitation to rediscover who you are.
+- expanded: Five minutes may feel painfully short when you miss her. Yet those moments can offer a glimpse into the new world your daughter is discovering. Rejoice in her growth while giving yourself permission to explore forgotten interests, build new friendships and create beautiful experiences of your own.
+- practise: This week, reconnect with one interest you may have set aside while raising your daughter. During your next call, joyfully share something new you experienced and invite her to share her discoveries. Let your conversations become an exchange of two blossoming lives.
+- closing: Let her world expand, and yours blossom too.
+
+## 17. Parents shouting about coming first in class
+
+- Problem statement: My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+- experience: Learning new things and growing through them.
+- hidden: The joy of understanding something new and watching oneself grow, hidden by the pressure for a rank.
+- asking: When will I be enough for them?
+- deeper: How far have I already come, and what joy lives in the learning itself?
+- hook: Your parents may be looking at how far you are from coming first, but don't forget to celebrate how far you have already come in your own journey.
+- expanded: There is so much joy in understanding something new, discovering your abilities and watching yourself grow. Do not let the pressure of securing a rank take that joy away. Your parents' expectations may come from concern for your future, but you deserve encouragement, not constant shouting.
+- practise: After studying today, appreciate one new thing you learned and one effort you are proud of. During a calm moment, tell your parents how much their appreciation would encourage you. If expressing this feels difficult, speak to a trusted adult.
+- closing: Discover the joy of learning, beyond the rank.
