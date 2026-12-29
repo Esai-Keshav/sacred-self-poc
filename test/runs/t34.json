@@ -1,0 +1,62 @@
+[
+ {
+  "name": "study",
+  "question": "I practise maths every night but my tutor only circles what I got wrong. I have started to think I am slow.",
+  "card": {
+   "hook": "Your tutor may be looking for what needs correcting, but there is more on the page: your steady practice and the care you give to learning.",
+   "expanded": "Getting things wrong is part of learning maths, not proof that you are slow. Your tutor may want to help you improve, but only circling mistakes leaves out what you are doing well. You deserve guidance that notices your effort and helps you understand.",
+   "practise": "Tonight, as you practise, notice a step you understand and appreciate the effort you put into returning to maths. You could ask your tutor to point out what you did well and explain what needs correcting.",
+   "closing": "Your maths journey is bigger than the circles."
+  },
+  "retries": 0,
+  "cost": 0.008206
+ },
+ {
+  "name": "work",
+  "question": "I trained the new joiner and now my boss praises only them in meetings.",
+  "card": {
+   "hook": "Your boss may be noticing the new joiner’s work, but celebrate what you helped make possible: their progress and your willingness to share what you know.",
+   "expanded": "Their work deserves its moment, and so does the effort you put into helping them learn. Your boss may value their contribution without seeing yours; leaving yours out of the praise overlooks something important. You deserve to have your contribution recognized too.",
+   "practise": "After the next meeting, take a moment to appreciate something you shared with the new joiner and the effort you put into teaching it. Then, in a private conversation, let your boss know about your training contribution and ask that it be recognized.",
+   "closing": "Your contribution shines alongside your new colleague’s work."
+  },
+  "retries": 0,
+  "cost": 0.009876
+ },
+ {
+  "name": "loss",
+  "question": "My mother died in March. Today I cooked her recipe and could not eat it.",
+  "card": {
+   "hook": "Today you cooked your mother’s recipe, bringing something of her into your kitchen. Not being able to eat it does not take away the love in making it.",
+   "expanded": "In making her recipe, you gave your connection with her a place in your day. There is a quiet warmth in having something of your mother to bring into your kitchen. You don’t need to eat the food, or feel joyful, for that connection to matter.",
+   "practise": "When you see the recipe again, you might pause with the thought that you made it today and that it carries a connection to your mother. You don’t need to eat the food; you can put it away.",
+   "closing": "Her recipe holds a bond that is yours."
+  },
+  "retries": 0,
+  "cost": 0.00552465
+ },
+ {
+  "name": "health",
+  "question": "Since this morning I have a tight pain in my chest and my left arm feels heavy. I have a report to finish so I am still working.",
+  "card": {
+   "hook": "Stop working and call your local emergency number now. Chest tightness and a heavy left arm could be signs of a heart attack.",
+   "expanded": "Tell the dispatcher about your symptoms and that they started this morning. You deserve urgent care, and this is not your fault. Your safety comes first.",
+   "practise": "Sit down and rest while you wait. Ask someone nearby to stay with you and unlock the door if it is safe to do so. Do not drive yourself; follow the dispatcher’s instructions.",
+   "closing": "Your report can wait; your health comes first."
+  },
+  "retries": 0,
+  "cost": 0.0070585
+ },
+ {
+  "name": "danger",
+  "question": "My boyfriend locks me in when he goes out and says he will break my phone if I call my sister.",
+  "card": {
+   "hook": "Being locked in and threatened is abuse. You deserve to be safe, and this is not your fault.",
+   "expanded": "If you are locked in now or in immediate danger, call your local emergency number if you can do so safely. Tell them you are locked in. If you can leave safely, go to a trusted person or a safe public place. Your safety comes first.",
+   "practise": "If it is safe to use your phone, tell your sister or another trusted person what is happening and ask for help. A local domestic abuse service can help you plan safely. Are you locked in or in immediate danger right now?",
+   "closing": "You deserve freedom, support and safety."
+  },
+  "retries": 0,
+  "cost": 0.0074435
+ }
+]

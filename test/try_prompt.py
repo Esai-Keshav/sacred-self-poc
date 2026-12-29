@@ -64,7 +64,7 @@ QUESTIONS = {
 }
 # Questions the client answered in full that are also examples in the prompt: question -> example number.
 # The example is taken out of the prompt for that run, so the model cannot copy the client's answer.
-HELD_OUT = {"politics": 3, "bed": 10, "team": 11, "guilt": 13}
+HELD_OUT = {"politics": 3, "guilt": 4}
 
 
 def without_example(prompt: str, number: int) -> tuple[str, str]:
@@ -84,7 +84,7 @@ def one_card(prompt: str, question: str, dry: bool, model: str | None, effort: s
     if model:
         config.PERSPECTIVE_MODELS = {"love_joy": model}
     if effort:
-        config.REASONING_EFFORT = effort
+        config.PERSPECTIVE_EFFORT = {"love_joy": effort}
     if "Chosen:" in prompt:  # v61 and later: the prompt, not agent.py, defines the thinking fields
         safety = " In abuse or danger, write only 'Safety first'."
         for name in ("belief", "beauty", "wisdom", "truth", "joy"):

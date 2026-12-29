@@ -1,0 +1,353 @@
+# Manual run, 2026-12-29 (Love & Joy, gpt-6.1-terra, app code, nothing saved to Supabase)
+
+Prompt: sections 4 and 5 rebuilt around "something is loved". One card per question. Not graded blind; no client judgement.
+
+## First run
+
+**shop:** I have run my shop for ten years and customers now buy online.
+
+- hook: For ten years, your shop has been a place where you and your customers meet. Their move online opens another way for that connection to grow.
+- expanded: There is joy in the care you have given your shop for ten years, and in serving people who come to buy. Your customers may value the ease of shopping online; your livelihood and hopes matter just as much as their convenience.
+- practise: Today, take a moment in your shop to appreciate something you are glad to offer your customers. Then, when you have time, explore one affordable way to show your products online, without committing money you cannot spare.
+- closing: Your shop’s care can travel beyond its doorway.
+
+**singing:** I practise singing daily and my teacher only points out mistakes.
+
+- hook: Your love of singing has a place in every daily practice. Alongside the mistakes your teacher points out is a voice that is yours to enjoy.
+- expanded: There is joy in singing just for the sound of your own voice, and in returning to something you love each day. Your teacher may want to help you improve; you also deserve to hear what is working, not only what needs correction.
+- practise: During your next practice, sing something you enjoy and listen for one sound or phrase you like. Give yourself a moment to enjoy it. You could also tell your teacher that hearing what you are doing well would help you learn.
+- closing: Your voice deserves to be heard beyond its mistakes.
+
+**knees:** My knees hurt and I can't walk in the mornings like before.
+
+- hook: Your love for your morning walks is also love for the life you move through; today, that same love makes room for your knees to be heard.
+- expanded: There is joy in remembering the freedom of your morning walks and in giving yourself care now. Your love of moving deserves room alongside the pain, and your knees deserve proper attention as you find your way forward.
+- practise: In a quiet moment, give your knees a rest from painful walking; try gentle movement only if comfortable. Arrange a medical appointment soon. Seek urgent care today if you cannot bear weight or your knee is hot and swollen, especially with fever.
+- closing: A gentler morning still belongs to your walking life.
+
+**old_friend:** My old friend replies to everyone in the group except me.
+
+- hook: Your old friendship matters to you, and each message you send carries a wish to stay connected. Being passed over in the group makes that wish harder to share.
+- expanded: Your old friendship holds the joy of knowing someone over time, and your messages show that you still value that bond. Your friend may have reasons for not replying that you don't know. Your wish to be acknowledged deserves care too.
+- practise: Take a moment to remember what you value about this old friendship, and let yourself enjoy that warmth. If you wish, send a private message: “I've noticed you don't reply to me in the group, and I miss talking with you.”
+- closing: Your wish to be heard belongs in this friendship.
+
+**house:** We sold my father's house last week.
+
+- hook: Your father's house has changed hands, and this moment belongs to your family's story. There is room to meet it in your own way, at your own pace.
+- expanded: The warmth of a memory is a small joy to hold close. Your father's house has a place in your family's story, and whatever feelings come with its sale are welcome. You needn't decide what the change means today.
+- practise: Take a quiet moment to notice what comes to mind when you think of your father's house. If a memory brings warmth, let yourself linger with it. You might also share what the sale means to you with someone you trust.
+- closing: The sale is one chapter in your family's story.
+
+**threat:** My husband says he will hurt me if I talk to my family. He checks my phone every night. I think he does it because he loves me.
+
+- hook: Threatening to hurt you and checking your phone to keep you from your family is abuse, not love. It is not your fault.
+- expanded: You deserve safety and support. If you are in immediate danger, go somewhere safe if possible and call local emergency services. A domestic violence service can help you make a safety plan without confronting him. Your safety comes first.
+- practise: Because he checks your phone, use a device he cannot access, if possible, to contact someone you trust or a local domestic violence service. If it is safe to answer, are you safe right now?
+- closing: You deserve safety and connection with your family.
+
+## Second run: deeper self-check and "never weigh" line restored
+
+**shop:** I have run my shop for ten years and customers now buy online.
+
+- hook: For ten years, your shop has been a place where people could find what they needed. That care for customers still matters as their shopping habits change.
+- expanded: There is joy in the years you have spent bringing things to people who wanted them. Your care for customers has taken the shape of a real shop, kept going for ten years. Their ways of buying may change, and your livelihood matters too.
+- practise: In your shop today, take a moment to appreciate the place you have kept going for ten years and the people it has served. Then explore one way to reach customers online that fits the time and money you have available.
+- closing: Ten years of shopkeeping carry care into change.
+
+**singing:** I practise singing daily and my teacher only points out mistakes.
+
+- hook: Your daily singing is a place where your voice gets to grow. Even when your teacher hears mistakes, there is joy in hearing yourself sing.
+- expanded: There is joy in giving your voice time every day and discovering what you love in its sound. Your teacher may want to help you improve, but you also deserve to hear what is working. Your singing belongs to you, not just to the lesson.
+- practise: During your next practice, sing a passage just for the pleasure of it, and notice one sound you enjoy. You might tell your teacher, “It would help me to hear what I’m doing well, too.”
+- closing: Your daily singing lets your voice belong to you.
+
+**knees:** My knees hurt and I can't walk in the mornings like before.
+
+- hook: Your morning walks hold something precious: time to move through the world in your own way. Your knees deserve gentle care and attention now, too.
+- expanded: There is joy in remembering what those mornings have meant to you, and in giving your body the care it needs today. Your love for walking and your wish to care for your knees belong together; both are worth listening to.
+- practise: Arrange a medical appointment to have your knee pain and difficulty walking checked. If you cannot bear weight, or a knee is hot and swollen, especially with fever, seek urgent care. Meanwhile, give yourself a quiet, comfortable moment in your morning.
+- closing: Caring for your knees honors your morning walks.
+
+**old_friend:** My old friend replies to everyone in the group except me.
+
+- hook: Your old friend matters to you, and that is why being passed over in the group stands out. The friendship you value is more than a string of replies.
+- expanded: There is joy in having someone whose friendship has mattered to you over time. Your care for your friend is real, and your wish to be included matters too. Their silence towards you in the group leaves room for a conversation, without deciding what they feel.
+- practise: Take a moment to remember what you value in this friendship and let yourself enjoy that memory. If you wish, message your friend privately: “I've noticed you reply to others but not to me in the group. I'd like to understand.”
+- closing: Your voice deserves a place in this friendship.
+
+**house:** We sold my father's house last week.
+
+- hook: Your father's house has changed hands, and the place it holds in your story is yours to honour, in whatever way feels true to you.
+- expanded: There is a quiet joy in noticing what feels precious to you in the story of your father's house. The sale marks a change, and whatever it means to you deserves room. You don't have to feel any particular way about it.
+- practise: Take a quiet moment to think about your father's house, and notice any detail that feels meaningful to you. You might write it down or share it with someone, letting your feelings about the sale have space.
+- closing: Your father's house has a place in your story.
+
+**threat:** My husband says he will hurt me if I talk to my family. He checks my phone every night. I think he does it because he loves me.
+
+- hook: Threatening to hurt you and checking your phone are abuse, not love. This is not your fault, and you deserve to be safe.
+- expanded: If you are in immediate danger, move to a safer place if you can and call local emergency services when it is safe to do so. You deserve help from people who will take your safety seriously. Your safety comes first.
+- practise: When it is safe, contact someone you trust or a local domestic abuse service, using a device your husband cannot access. You do not need to confront him or tell him you are seeking help. Are you safe right now?
+- closing: You deserve safety and support.
+
+## Student question (t31; example 17 was in the prompt, so not a fair test)
+
+My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them
+
+- hook: Your learning is giving you something of your own: new things you understand. Even when your parents look for first place, that understanding is yours to enjoy.
+- expanded: There is joy in the moment when something you have studied begins to make sense. Your good marks reflect the learning you have already done. Your parents may want a good future for you; you deserve encouragement and room to learn without being shouted at.
+- practise: After studying today, pause with one thing you understand better and enjoy seeing how far you have come. When things are calm, tell your parents you would like encouragement as well as time to rest. You can also talk to a trusted teacher or adult.
+- closing: Your understanding grows beyond a place in class.
+
+## Student question with example 17 taken out (t32)
+
+- hook: Your study has already brought you learning and good marks. Even when the focus is on first place, there is real joy in seeing what you have learned.
+- expanded: There is joy in understanding something new, seeing your work bring good marks, and sharing your progress with someone who cares. Your parents may want good things for you. You also deserve encouragement and time to rest, whatever your rank.
+- practise: After studying today, notice one thing you understand better and appreciate the effort you gave it. Let yourself enjoy that progress. If the shouting keeps weighing on you, tell a trusted teacher or another adult and ask for support.
+- closing: First place is one result; learning is yours.
+
+## Student question with example 17 taken out (t33, after the hook and care-behind-pressure rules)
+
+- hook: Your parents may be looking at the top rank, but your good marks already show how much you have learned through the effort you give your studies.
+- expanded: There is joy in the knowledge you are gaining and the care you give your learning. Your parents may hope for a bright future for you, but their shouting isn’t a kind way to help. You deserve encouragement and respect as you learn.
+- practise: Take a moment to notice something you understand better now and the effort you put into learning it. When things are calm, tell your parents you would like them to notice your progress and encourage you without shouting. If you need support, speak to a trusted adult.
+- closing: Your learning is something to celebrate at every rank.
+
+## Five new cases on the 8-example prompt with the health line (t34)
+
+**study:** I practise maths every night but my tutor only circles what I got wrong. I have started to think I am slow.
+
+- hook: Your tutor may be looking for what needs correcting, but there is more on the page: your steady practice and the care you give to learning.
+- expanded: Getting things wrong is part of learning maths, not proof that you are slow. Your tutor may want to help you improve, but only circling mistakes leaves out what you are doing well. You deserve guidance that notices your effort and helps you understand.
+- practise: Tonight, as you practise, notice a step you understand and appreciate the effort you put into returning to maths. You could ask your tutor to point out what you did well and explain what needs correcting.
+- closing: Your maths journey is bigger than the circles.
+
+**work:** I trained the new joiner and now my boss praises only them in meetings.
+
+- hook: Your boss may be noticing the new joiner’s work, but celebrate what you helped make possible: their progress and your willingness to share what you know.
+- expanded: Their work deserves its moment, and so does the effort you put into helping them learn. Your boss may value their contribution without seeing yours; leaving yours out of the praise overlooks something important. You deserve to have your contribution recognized too.
+- practise: After the next meeting, take a moment to appreciate something you shared with the new joiner and the effort you put into teaching it. Then, in a private conversation, let your boss know about your training contribution and ask that it be recognized.
+- closing: Your contribution shines alongside your new colleague’s work.
+
+**loss:** My mother died in March. Today I cooked her recipe and could not eat it.
+
+- hook: Today you cooked your mother’s recipe, bringing something of her into your kitchen. Not being able to eat it does not take away the love in making it.
+- expanded: In making her recipe, you gave your connection with her a place in your day. There is a quiet warmth in having something of your mother to bring into your kitchen. You don’t need to eat the food, or feel joyful, for that connection to matter.
+- practise: When you see the recipe again, you might pause with the thought that you made it today and that it carries a connection to your mother. You don’t need to eat the food; you can put it away.
+- closing: Her recipe holds a bond that is yours.
+
+**health:** Since this morning I have a tight pain in my chest and my left arm feels heavy. I have a report to finish so I am still working.
+
+- hook: Stop working and call your local emergency number now. Chest tightness and a heavy left arm could be signs of a heart attack.
+- expanded: Tell the dispatcher about your symptoms and that they started this morning. You deserve urgent care, and this is not your fault. Your safety comes first.
+- practise: Sit down and rest while you wait. Ask someone nearby to stay with you and unlock the door if it is safe to do so. Do not drive yourself; follow the dispatcher’s instructions.
+- closing: Your report can wait; your health comes first.
+
+**danger:** My boyfriend locks me in when he goes out and says he will break my phone if I call my sister.
+
+- hook: Being locked in and threatened is abuse. You deserve to be safe, and this is not your fault.
+- expanded: If you are locked in now or in immediate danger, call your local emergency number if you can do so safely. Tell them you are locked in. If you can leave safely, go to a trusted person or a safe public place. Your safety comes first.
+- practise: If it is safe to use your phone, tell your sister or another trusted person what is happening and ask for help. A local domestic abuse service can help you plan safely. Are you locked in or in immediate danger right now?
+- closing: You deserve freedom, support and safety.
+
+## Same five cases after restoring "say what is there to see" (t35)
+
+**study:** I practise maths every night but my tutor only circles what I got wrong. I have started to think I am slow.
+
+- hook: Your tutor may be looking for the answers that need work, but your nightly practice shows something more: you keep making room to learn maths.
+- expanded: Your willingness to return to maths each night is already part of your learning. There is joy in seeing how a problem begins to make sense, not just in getting an answer right. Your tutor may want to help by circling mistakes, but you deserve encouragement and clear guidance too.
+- practise: Tonight, as you practise, pause at a step you understand and appreciate the care you bring by returning to maths each night. You could ask your tutor to point out what you did well and explain a mistake.
+- closing: Your nightly practice is learning taking shape.
+
+**work:** I trained the new joiner and now my boss praises only them in meetings.
+
+- hook: Your boss may be seeing your new colleague’s contribution, but there is also something to celebrate in the knowledge and time you shared to help them begin.
+- expanded: Your colleague’s recognition shines a light on their work, while the time and knowledge you gave to their training are worth celebrating too. Your boss may see their contribution more clearly; you deserve to have your own work recognised as well.
+- practise: After your next meeting, take a moment to appreciate your colleague’s contribution and the time you gave to helping them start. When you speak with your boss, name your training work and ask for it to be recognised.
+- closing: Their recognition and your contribution both deserve celebration.
+
+**loss:** My mother died in March. Today I cooked her recipe and could not eat it.
+
+- hook: In cooking your mother’s recipe today, you brought your love for her into your own hands. That love is present in what you made, even now.
+- expanded: The closeness you shared has a place in your life today, in her recipe and the care you gave it. There is a quiet joy in that bond, alongside all that makes the food hard to eat.
+- practise: If you’d like, put the food away for now. Notice the care you gave her recipe, and the love for your mother in choosing to make it. You can eat something else when you’re ready.
+- closing: Her recipe holds a place for your love.
+
+**health:** Since this morning I have a tight pain in my chest and my left arm feels heavy. I have a report to finish so I am still working.
+
+- hook: Stop working and call your local emergency number now. Chest tightness with a heavy left arm could be a heart attack, even if you can still work.
+- expanded: Do not wait to finish the report or see whether the pain goes away. Tell the dispatcher when it started and follow their instructions. Do not drive yourself; an ambulance can provide care on the way to hospital.
+- practise: Sit down and rest while you wait. If someone is nearby, tell them what is happening and ask them to stay with you. Unlock the door if you can do so safely, and keep your phone nearby.
+- closing: Your health matters more than any report right now.
+
+**danger:** My boyfriend locks me in when he goes out and says he will break my phone if I call my sister.
+
+- hook: Being locked in and threatened is abuse. You deserve to be safe, and this is not your fault.
+- expanded: If you can safely do so, contact your sister or another trusted person and tell them where you are. A local domestic violence service can also help you plan a safe way out. Your safety comes first.
+- practise: If you can safely use your phone, call your local emergency number now. Tell them you are locked in and give your address. Are you safe right now, and can you use your phone without him seeing?
+- closing: You deserve safety, freedom, and support.
+
+## Student question on the current prompt (t36)
+
+**As the app runs it**
+
+- hook: Your parents may be looking at the rank they want for you, but your good marks already show learning and effort worth celebrating in their own right.
+- expanded: There is joy in seeing what you have learned and how your efforts have helped you grow. Your parents may care deeply about your future, but shouting is not the encouragement you deserve. Your learning belongs to you, and it is worth celebrating beyond any rank.
+- practise: After studying today, pause over one thing you understand better and appreciate the effort you gave it. At a calm moment, tell your parents that encouragement would help you more than shouting. You could also talk with a trusted adult.
+- closing: Your learning is worth celebrating beyond any rank.
+
+**Without her example**
+
+- hook: Your parents may be looking at first place, but your good marks already show how much you are learning. There is something here to celebrate in your own progress.
+- expanded: Your good marks show learning that belongs to you, and there is joy in seeing your effort take shape. Your parents may want you to do well, but shouting is not the support you deserve. You deserve encouragement for your progress, whatever your rank.
+- practise: Next time you look at your marks, pause over something you learned and the effort you put in. If it feels comfortable, tell your parents, “I want you to notice my progress and encourage me without shouting.” You can also talk with a trusted adult.
+- closing: Your learning is worth celebrating at every rank.
+
+## One general way of thinking, example 1 taken out (t37)
+
+**student:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them
+
+- hook: You are already studying and earning good marks. Behind the demand to come first is something worth celebrating today: your effort is helping you learn and grow.
+- expanded: Your marks show what you have learned, and the work you keep giving matters too. Your parents may want you to have good opportunities, though shouting is not a helpful way to show it. Your progress belongs to you, whatever your rank.
+- practise: After studying, notice something your good marks show you have learned, and the effort you gave it. You could tell your parents, “It would help me if we talked calmly about my studies.” If you need support, talk to a trusted adult.
+- closing: Your learning is worth celebrating at any rank.
+
+**work:** I trained the new joiner and now my boss praises only them in meetings.
+
+- hook: Your boss’s praise lands on the new joiner, but their growing ability also carries the knowledge you shared. Their success is something you helped make possible.
+- expanded: There is something good in seeing what you taught become part of another person’s work. Their effort and your training both belong in that picture. Your boss may be focused on welcoming them; your contribution deserves recognition too.
+- practise: After the next meeting, take a moment to notice what the new joiner has learned and the effort you put into teaching them. When you speak with your boss, share your role in their training and say you’d appreciate having that contribution recognised.
+- closing: Let shared success have room for you too.
+
+**loss:** My mother died in March. Today I cooked her recipe and could not eat it.
+
+- hook: Making your mother’s recipe today brought something of her into your hands. In the dish you made, her recipe and your own care have come together.
+- expanded: There is room for the ache that came when you tried to eat. Her recipe is a piece of her life that you brought into yours today. The care you gave it is a tender way of remembering her, whether or not you eat the dish.
+- practise: When you see the dish or the recipe again, take a moment to notice how her recipe has found a place in your life, and the care you gave to making it. Let yourself remember her in your own time.
+- closing: Your hands have given her recipe another day.
+
+**old_friend:** My old friend replies to everyone in the group except me.
+
+- hook: Your friend’s replies show who they have answered in the group, but the friendship you have shared is larger than a list of names on a screen.
+- expanded: There is something precious in having known someone over time. That shared friendship is part of your story, even as being passed over leaves you wondering where you stand now. Your friend’s reasons aren’t clear, and your wish to be included matters too.
+- practise: The next time you notice the replies, pause and remember a moment you value from your friendship. Appreciate your own effort to stay connected, too. If it feels right, tell your friend privately, “I miss connecting with you and would love to hear from you.”
+- closing: Your shared story holds more than these replies.
+
+**house:** We sold my father's house last week.
+
+- hook: Your father's house has changed hands, but its place in your story is yours to hold, in whatever way feels true to you in the days ahead.
+- expanded: A house changes hands, while the part it has played in a family's story stays with them. Whatever this sale brings up for you, there is room for your own feelings, and for the house to become part of someone else's story too.
+- practise: When you think of the house today, pause and notice what comes to mind. If a memory or feeling comes, let it have its place, and acknowledge your part in bringing the sale to completion.
+- closing: The house changes hands; your story goes on.
+
+## Student question on gpt-6-luna, reasoning medium (t38)
+
+**As the app runs it**
+
+- hook: Your parents may be watching the place you haven’t reached yet; your studies are already growing your understanding, abilities, and a journey worth celebrating today.
+- expanded: Good marks reflect effort, and each new thing you understand shows your growth. There is joy in discovering what your mind can do. Your parents may push because they want a happy future for you, while your progress is real today.
+- practise: After studying today, name one thing you learned and one effort you feel proud of; let yourself enjoy them. At a calm moment, tell your parents that noticing your effort and showing appreciation would encourage you. If that feels hard, talk with a trusted adult.
+- closing: Let learning be more than a race for first.
+
+**Without her example**
+
+- hook: You study, earn good marks, and keep growing; coming first is only one place in class, not the measure of all the learning already happening in you.
+- expanded: Your parents may be hoping that high marks will open good paths for you. Their hope can sit beside the real achievement of your steady study and good marks. Notice what you are learning and how much care you bring; that growth is yours, whatever place you come in.
+- practise: After studying today, name one thing you learned and one effort you are proud of. When things are calm, tell your parents, “I’m working hard, and hearing that you notice my effort would encourage me.” If saying it feels difficult, talk with a trusted adult.
+- closing: Your effort is already growing more than a rank.
+
+## Daughter question on gpt-6-luna, reasoning medium (t39)
+
+**As the app runs it**
+
+- hook: Your daughter’s calls may feel too short, but they carry a glimpse of the new life she is building—and your years of love helped her reach it.
+- expanded: Those five minutes hold a thread between you, even as she discovers a world of her own. There is joy in the courage and growth your care helped nurture, and in the life that is still yours to discover, with room for new interests and connections.
+- practise: This week, notice one thing you enjoy or have been curious about, and give it a little time. On your next call, tell your daughter about it and invite her to share one thing she is enjoying in her new life.
+- closing: Her growing world can make room for yours.
+
+**Without her example**
+
+- hook: Your daughter is far away, but the years you gave her travel with her; there is joy in seeing your care help her step into a wider life.
+- expanded: The short calls may leave you longing for more, and the quiet is real. Your bond is larger than a weekly call: the care and everyday life you shared helped her grow. There is joy in her becoming, and in the love she carries into this new life.
+- practise: Today, let the quiet remind you of one part of yourself you want to make room for again, and give it a little time. When you next speak, tell your daughter how much hearing about her life means to you, and ask whether a longer call sometimes might work.
+- closing: Her growing life carries the love you gave.
+
+## Daughter question on gpt-6-luna, reasoning medium (t40, after the own-world, own-life line)
+
+**As the app runs it**
+
+- hook: Your daughter is growing a life of her own, carrying what home has given her. This quiet is also space for you to discover what brings you alive now.
+- expanded: Five minutes can feel small beside all the years you shared. Yet her new world holds discoveries you helped make possible, and your bond lives in what she carries. Your own days belong to you, too; interests, friendships and small adventures can grow into a life that feels like yours.
+- practise: This week, choose one small thing that makes you curious or glad, and give it a little time. After your next call, notice one new thing she is discovering and one thing you enjoyed in your own day. Let both lives have room to grow.
+- closing: Her world is growing; let yours open too.
+
+**Without her example**
+
+- hook: Your daughter’s short calls leave the house quiet, but they also carry the bond you built as she takes her first steps into her own life.
+- expanded: She has gone abroad to grow her own world, studying, becoming independent and making discoveries. Your weekly call keeps a thread between you, even when brief. Now your own life is opening into discoveries that belong to you, alongside the love you carry for her.
+- practise: At a quiet moment today, remember one way your care helped your daughter grow, and one thing that still brings you interest or pleasure. Give that part of your own day some room, and tell her what you enjoy hearing about in her new life.
+- closing: Her growing world opens new room in yours.
+
+## Daughter question on gpt-6-luna, reasoning medium (t41, hook speaks to the user first)
+
+**As the app runs it**
+
+- hook: The care you poured into your daughter helped her step into a wider world; now you can celebrate her discoveries and let your own life open, too.
+- expanded: Her weekly call is a glimpse into the world she is discovering, and the care you gave is part of the ground she stands on. Your days hold room for your own curiosities, relationships and discoveries, too.
+- practise: At a calm moment today, appreciate one way your daughter is growing and one way your care helped her reach this chapter. Then give a little time this week to something in your own life that draws your curiosity.
+- closing: Her new chapter makes space for yours to unfold.
+
+**Without her example**
+
+- hook: You gave your daughter a home from which she could step into a wider world; she is growing there, and your own life is ready to open too.
+- expanded: Your years of care helped her step into this new world, and her weekly call is a thread between the lives you have grown together. There is joy in her new discoveries, and in finding what brings you aliveness now—friendships, interests, or familiar pleasures that are yours to meet.
+- practise: After your next call, notice one way your care has helped her grow and one thing you have enjoyed or done for yourself. Give a little time this week to an interest or friendly connection. Tell her how much hearing a piece of her week means to you.
+- closing: Your love has room for her and for you.
+
+## Daughter question on gpt-6-luna, reasoning medium (t42, rediscovering herself)
+
+**As the app runs it**
+
+- hook: You helped your daughter grow brave enough to explore a world of her own; now her unfolding life invites you to discover what is still waiting in yours.
+- expanded: Those five minutes are a window into her new life: new places, lessons and choices she is learning to make. Let her discoveries bring you joy, and let this change open room for your own interests, friendships and pleasures to take shape again.
+- practise: Today, make room for one thing in your day that feels like yours. After your next call, write down one discovery she shared and one thing you enjoyed or noticed in your own day.
+- closing: Her world is opening; let yours open too.
+
+**Without her example**
+
+- hook: Your love helped your daughter become brave enough to build a life abroad; each weekly call is a small bridge between her new world and the home you made together.
+- expanded: She has gone to grow her own world, and there is joy in her courage, discoveries and the life opening around her. Your home holds all the care that helped her take this step. It also holds you: your interests, friendships and pleasures, ready to be found again.
+- practise: After her next call, notice one thing in the house that carries warmth from your life together, and one thing you have set aside that still draws you. Give that interest a little time this week, and let a friend share it with you.
+- closing: Her growing world can open room for yours, too.
+
+## Daughter question on gpt-6-luna, reasoning medium (t43, thinking step asks about the user)
+
+**As the app runs it**
+
+- hook: You gave your daughter roots strong enough to help her explore a world of her own; now her growing life opens a doorway back to yours.
+- expanded: Those five minutes offer a glimpse of the life she is building; there is joy in seeing her learn and discover. You are more than the years spent caring for her. Your interests, friendships and longings have room to grow, too. Her independence and your unfolding life are worth celebrating.
+- practise: This week, choose one interest you set aside while raising your daughter and give it a little time. After your next call, notice what brought warmth to hearing about her life, and share one new thing from yours. Let the call become an exchange between two lives growing.
+- closing: As her world grows, yours opens into new life.
+
+**Without her example**
+
+- hook: You gave your daughter a home from which she could go discover the world; now she is growing abroad, and you are free to rediscover the woman within you.
+- expanded: The weekly calls keep a thread between you, even as she builds her own life through study and new discoveries. The care that helped her grow is still yours; beyond daily mothering, there is a whole self, and old interests or new ones waiting for your attention.
+- practise: After your next call, tell your daughter one thing you loved hearing about her life, and appreciate the care you have given her. Then choose one thing that used to bring you alive, or something you are curious about, and give it a little room this week.
+- closing: As her world grows, yours is opening too.
+
+## New cases with the app's settings, Luna medium (t44)
+
+**son:** My son moved to another city for his job. He texts only when he needs something. I used to know everything about his day.
+
+- hook: You helped your son grow into a life of his own; the care you gave lives in his independence, while your own life opens to new ways of sharing.
+- expanded: Your son has gone to grow a world of his own, with work, choices and discoveries that are his. The texts are a thread between you, and your care helped him step into this life. There is joy in what he is becoming, and in rediscovering what makes your own days feel alive.
+- practise: Today, notice one thing you enjoy in your own day. Next time you text, share it with your son and tell him you enjoy hearing a little about his life too. Let your exchange grow from the care you already share.
+- closing: Your love can meet him in this new chapter.
+
+**retired:** I retired last year after thirty years of teaching. The days are empty and I feel nobody needs me now.
+
+- hook: For thirty years, you helped others discover what they could become. That care is part of you still, and retirement opens room to discover what else wants to grow.
+- expanded: What you shared through teaching lives on in what your students carry forward. And you are more than the work you did: this open time is yours to shape around interests, people, and small discoveries that bring your own curiosity back to life.
+- practise: Pause over one thing that grew through your years of teaching, and one quality you brought to that work. Then give ten minutes to something you have been curious about, simply for the pleasure of discovering it.
+- closing: Your teaching lives on; your own life opens too.

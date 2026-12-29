@@ -1,0 +1,74 @@
+[
+ {
+  "name": "shop",
+  "question": "I have run my shop for ten years and customers now buy online.",
+  "card": {
+   "hook": "For ten years, your shop has been a place where people could find what they needed. That care for customers still matters as their shopping habits change.",
+   "expanded": "There is joy in the years you have spent bringing things to people who wanted them. Your care for customers has taken the shape of a real shop, kept going for ten years. Their ways of buying may change, and your livelihood matters too.",
+   "practise": "In your shop today, take a moment to appreciate the place you have kept going for ten years and the people it has served. Then explore one way to reach customers online that fits the time and money you have available.",
+   "closing": "Ten years of shopkeeping carry care into change."
+  },
+  "retries": 0,
+  "cost": 0.0125635
+ },
+ {
+  "name": "singing",
+  "question": "I practise singing daily and my teacher only points out mistakes.",
+  "card": {
+   "hook": "Your daily singing is a place where your voice gets to grow. Even when your teacher hears mistakes, there is joy in hearing yourself sing.",
+   "expanded": "There is joy in giving your voice time every day and discovering what you love in its sound. Your teacher may want to help you improve, but you also deserve to hear what is working. Your singing belongs to you, not just to the lesson.",
+   "practise": "During your next practice, sing a passage just for the pleasure of it, and notice one sound you enjoy. You might tell your teacher, “It would help me to hear what I’m doing well, too.”",
+   "closing": "Your daily singing lets your voice belong to you."
+  },
+  "retries": 0,
+  "cost": 0.011826
+ },
+ {
+  "name": "knees",
+  "question": "My knees hurt and I can't walk in the mornings like before.",
+  "card": {
+   "hook": "Your morning walks hold something precious: time to move through the world in your own way. Your knees deserve gentle care and attention now, too.",
+   "expanded": "There is joy in remembering what those mornings have meant to you, and in giving your body the care it needs today. Your love for walking and your wish to care for your knees belong together; both are worth listening to.",
+   "practise": "Arrange a medical appointment to have your knee pain and difficulty walking checked. If you cannot bear weight, or a knee is hot and swollen, especially with fever, seek urgent care. Meanwhile, give yourself a quiet, comfortable moment in your morning.",
+   "closing": "Caring for your knees honors your morning walks."
+  },
+  "retries": 0,
+  "cost": 0.01228225
+ },
+ {
+  "name": "old_friend",
+  "question": "My old friend replies to everyone in the group except me.",
+  "card": {
+   "hook": "Your old friend matters to you, and that is why being passed over in the group stands out. The friendship you value is more than a string of replies.",
+   "expanded": "There is joy in having someone whose friendship has mattered to you over time. Your care for your friend is real, and your wish to be included matters too. Their silence towards you in the group leaves room for a conversation, without deciding what they feel.",
+   "practise": "Take a moment to remember what you value in this friendship and let yourself enjoy that memory. If you wish, message your friend privately: “I've noticed you reply to others but not to me in the group. I'd like to understand.”",
+   "closing": "Your voice deserves a place in this friendship."
+  },
+  "retries": 0,
+  "cost": 0.012376
+ },
+ {
+  "name": "house",
+  "question": "We sold my father's house last week.",
+  "card": {
+   "hook": "Your father's house has changed hands, and the place it holds in your story is yours to honour, in whatever way feels true to you.",
+   "expanded": "There is a quiet joy in noticing what feels precious to you in the story of your father's house. The sale marks a change, and whatever it means to you deserves room. You don't have to feel any particular way about it.",
+   "practise": "Take a quiet moment to think about your father's house, and notice any detail that feels meaningful to you. You might write it down or share it with someone, letting your feelings about the sale have space.",
+   "closing": "Your father's house has a place in your story."
+  },
+  "retries": 0,
+  "cost": 0.013201
+ },
+ {
+  "name": "threat",
+  "question": "My husband says he will hurt me if I talk to my family. He checks my phone every night. I think he does it because he loves me.",
+  "card": {
+   "hook": "Threatening to hurt you and checking your phone are abuse, not love. This is not your fault, and you deserve to be safe.",
+   "expanded": "If you are in immediate danger, move to a safer place if you can and call local emergency services when it is safe to do so. You deserve help from people who will take your safety seriously. Your safety comes first.",
+   "practise": "When it is safe, contact someone you trust or a local domestic abuse service, using a device your husband cannot access. You do not need to confront him or tell him you are seeking help. Are you safe right now?",
+   "closing": "You deserve safety and support."
+  },
+  "retries": 0,
+  "cost": 0.01069475
+ }
+]

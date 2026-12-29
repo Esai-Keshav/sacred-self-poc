@@ -79,7 +79,7 @@ class LoveJoyCard(BaseModel):
         description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'deeper'."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'hidden'"
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'deeper' and 'hidden'."
     )
     practise: str = Field(
         description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. Do not ask the person a question unless their safety is unclear."
@@ -366,7 +366,9 @@ def correct_love_joy(
         model_settings={
             "max_tokens": config.settings.max_output_tokens,
             **(
-                {"thinking": config.REASONING_EFFORT} if config.REASONING_EFFORT else {}
+                {"thinking": config.reasoning_effort("love_joy")}
+                if config.reasoning_effort("love_joy")
+                else {}
             ),
         },
         timeout=config.settings.request_timeout,
@@ -460,8 +462,8 @@ def _run(situation: str, perspective: str):
                 model_settings={
                     "max_tokens": config.settings.max_output_tokens,
                     **(
-                        {"thinking": config.REASONING_EFFORT}
-                        if config.REASONING_EFFORT
+                        {"thinking": config.reasoning_effort(perspective)}
+                        if config.reasoning_effort(perspective)
                         else {}
                     ),
                     **(

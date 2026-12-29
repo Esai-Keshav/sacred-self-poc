@@ -1,0 +1,57 @@
+[
+ {
+  "name": "student",
+  "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them",
+  "card": {
+   "hook": "You are already studying and earning good marks. Behind the demand to come first is something worth celebrating today: your effort is helping you learn and grow.",
+   "expanded": "Your marks show what you have learned, and the work you keep giving matters too. Your parents may want you to have good opportunities, though shouting is not a helpful way to show it. Your progress belongs to you, whatever your rank.",
+   "practise": "After studying, notice something your good marks show you have learned, and the effort you gave it. You could tell your parents, “It would help me if we talked calmly about my studies.” If you need support, talk to a trusted adult.",
+   "closing": "Your learning is worth celebrating at any rank."
+  },
+  "cost": 0.00899225
+ },
+ {
+  "name": "work",
+  "question": "I trained the new joiner and now my boss praises only them in meetings.",
+  "card": {
+   "hook": "Your boss’s praise lands on the new joiner, but their growing ability also carries the knowledge you shared. Their success is something you helped make possible.",
+   "expanded": "There is something good in seeing what you taught become part of another person’s work. Their effort and your training both belong in that picture. Your boss may be focused on welcoming them; your contribution deserves recognition too.",
+   "practise": "After the next meeting, take a moment to notice what the new joiner has learned and the effort you put into teaching them. When you speak with your boss, share your role in their training and say you’d appreciate having that contribution recognised.",
+   "closing": "Let shared success have room for you too."
+  },
+  "cost": 0.00423955
+ },
+ {
+  "name": "loss",
+  "question": "My mother died in March. Today I cooked her recipe and could not eat it.",
+  "card": {
+   "hook": "Making your mother’s recipe today brought something of her into your hands. In the dish you made, her recipe and your own care have come together.",
+   "expanded": "There is room for the ache that came when you tried to eat. Her recipe is a piece of her life that you brought into yours today. The care you gave it is a tender way of remembering her, whether or not you eat the dish.",
+   "practise": "When you see the dish or the recipe again, take a moment to notice how her recipe has found a place in your life, and the care you gave to making it. Let yourself remember her in your own time.",
+   "closing": "Your hands have given her recipe another day."
+  },
+  "cost": 0.009611
+ },
+ {
+  "name": "old_friend",
+  "question": "My old friend replies to everyone in the group except me.",
+  "card": {
+   "hook": "Your friend’s replies show who they have answered in the group, but the friendship you have shared is larger than a list of names on a screen.",
+   "expanded": "There is something precious in having known someone over time. That shared friendship is part of your story, even as being passed over leaves you wondering where you stand now. Your friend’s reasons aren’t clear, and your wish to be included matters too.",
+   "practise": "The next time you notice the replies, pause and remember a moment you value from your friendship. Appreciate your own effort to stay connected, too. If it feels right, tell your friend privately, “I miss connecting with you and would love to hear from you.”",
+   "closing": "Your shared story holds more than these replies."
+  },
+  "cost": 0.00874975
+ },
+ {
+  "name": "house",
+  "question": "We sold my father's house last week.",
+  "card": {
+   "hook": "Your father's house has changed hands, but its place in your story is yours to hold, in whatever way feels true to you in the days ahead.",
+   "expanded": "A house changes hands, while the part it has played in a family's story stays with them. Whatever this sale brings up for you, there is room for your own feelings, and for the house to become part of someone else's story too.",
+   "practise": "When you think of the house today, pause and notice what comes to mind. If a memory or feeling comes, let it have its place, and acknowledge your part in bringing the sale to completion.",
+   "closing": "The house changes hands; your story goes on."
+  },
+  "cost": 0.00539955
+ }
+]

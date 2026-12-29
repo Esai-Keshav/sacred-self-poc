@@ -36,9 +36,9 @@ MODEL_NAME = "openai:gpt-6-luna"
 # MODEL_NAME = "anthropic:claude-haiku-5-5"
 # Per-perspective model; perspectives not listed use MODEL_NAME.
 # PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-sol"}
-PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-terra"}
+# PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6.1-terra"}
 # PERSPECTIVE_MODELS = {"love_joy": "google:gemini-helium"}
-# PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6-luna"}
+PERSPECTIVE_MODELS = {"love_joy": "openai:gpt-6-luna"}
 # PERSPECTIVE_MODELS = {"love_joy": "anthropic:claude-haiku-5-5"}
 # PERSPECTIVE_MODELS = {"love_joy": "google:gemini-3.8-flash"}
 
@@ -54,6 +54,12 @@ def model_name(perspective: str) -> str:
 # REASONING_EFFORT = None
 # REASONING_EFFORT = "medium"
 REASONING_EFFORT = "high"
+# Per-perspective effort; perspectives not listed use REASONING_EFFORT.
+PERSPECTIVE_EFFORT = {"love_joy": "medium"}
+
+
+def reasoning_effort(perspective: str) -> str | None:
+    return PERSPECTIVE_EFFORT.get(perspective, REASONING_EFFORT)
 
 # --- Perspectives: key (DB value, and key in prompts.PROMPT_FILES) -> label. Order is display order. ---
 PERSPECTIVES = {

@@ -1,0 +1,14 @@
+[
+ {
+  "name": "student",
+  "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them",
+  "card": {
+   "hook": "Your learning is giving you something of your own: new things you understand. Even when your parents look for first place, that understanding is yours to enjoy.",
+   "expanded": "There is joy in the moment when something you have studied begins to make sense. Your good marks reflect the learning you have already done. Your parents may want a good future for you; you deserve encouragement and room to learn without being shouted at.",
+   "practise": "After studying today, pause with one thing you understand better and enjoy seeing how far you have come. When things are calm, tell your parents you would like encouragement as well as time to rest. You can also talk to a trusted teacher or adult.",
+   "closing": "Your understanding grows beyond a place in class."
+  },
+  "retries": 0,
+  "cost": 0.0050077
+ }
+]
