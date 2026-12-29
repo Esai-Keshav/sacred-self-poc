@@ -65,17 +65,18 @@ THINK_FIRST = "Always write this in full, because the card is built from it. As 
 
 
 class LoveJoyCard(BaseModel):
-    """The Love & Joy card helps the person discover the joy that their trouble has overshadowed within the experience itself."""
+    """The Love & Joy card shows the person what is really here in their own situation, and the joy already within it."""
 
     # The writing rules live in sections 4 to 6 of the prompt. Here: field order, word limits and safety only.
     # Written first; the card is built from them. exclude=True keeps them out of model_dump() and model_dump_json().
     experience: str = Field(exclude=True, description=THINK_FIRST.format("experience"))
     hidden: str = Field(exclude=True, description=THINK_FIRST.format("hidden"))
-    celebrate: str = Field(exclude=True, description=THINK_FIRST.format("celebrate"))
+    asking: str = Field(exclude=True, description=THINK_FIRST.format("asking"))
+    deeper: str = Field(exclude=True, description=THINK_FIRST.format("deeper"))
 
     # The card the person sees.
     hook: str = Field(
-        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'celebrate'."
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'deeper'. When another person judges them, answer that judgement as the hook line in section 4 says."
     )
     expanded: str = Field(
         description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'hidden'. In danger, end with 'Your safety comes first.'"
@@ -157,9 +158,7 @@ def check_practise(practise: str, perspective: str | None = None) -> None:
     low, high = config.practise_words(perspective)
     n = word_count(practise)
     if not low <= n <= high + config.word_slack(perspective):
-        raise ModelRetry(
-            f"practise has {n} words. Write it in {low}-{high} words."
-        )
+        raise ModelRetry(f"practise has {n} words. Write it in {low}-{high} words.")
 
 
 def check_closing(closing: str, perspective: str | None = None) -> None:
@@ -225,7 +224,9 @@ PLAN_STEPS = ("Reality", "Beneath", "Teaching", "Shift", "Willingness", "Action"
 
 def check_plan(reflection: str) -> None:
     """The card is built from the plan, and some models skip it ("Not provided.")."""
-    missing = [step for step in PLAN_STEPS if f"{step}:" not in reflection.replace("*", "")]
+    missing = [
+        step for step in PLAN_STEPS if f"{step}:" not in reflection.replace("*", "")
+    ]
     if missing:
         raise ModelRetry(
             f"The reflection is missing: {', '.join(missing)}. Write the whole plan as in 'Think first', "
@@ -338,11 +339,15 @@ def check_corrected(card: CorrectedCard) -> CorrectedCard:
         raise ModelRetry("expanded is too short. Write 35 to 50 words.")
     check_practise(card.practise, "love_joy")
     if word_count(card.practise) < 20:
-        raise ModelRetry("practise is too short. Write 25 to 45 words in full sentences.")
+        raise ModelRetry(
+            "practise is too short. Write 25 to 45 words in full sentences."
+        )
     return card
 
 
-def correct_love_joy(text: str, draft: LoveJoyCard, prompt: str | None = None, model=None):
+def correct_love_joy(
+    text: str, draft: LoveJoyCard, prompt: str | None = None, model=None
+):
     """The second call: rewrite the draft the way the client does. Returns the run result."""
     corrector = Agent(
         model or config.model_name("love_joy"),
@@ -360,7 +365,9 @@ def correct_love_joy(text: str, draft: LoveJoyCard, prompt: str | None = None, m
         f"The person's message:\n{text}\n\nThe draft:\n{parts}",
         model_settings={
             "max_tokens": config.settings.max_output_tokens,
-            **({"thinking": config.REASONING_EFFORT} if config.REASONING_EFFORT else {}),
+            **(
+                {"thinking": config.REASONING_EFFORT} if config.REASONING_EFFORT else {}
+            ),
         },
         timeout=config.settings.request_timeout,
     )
@@ -397,7 +404,10 @@ def _run_card(situation: str, perspective: str):
         else:
             new = second.output
             output = output.model_copy(
-                update={f: getattr(new, f) for f in ("hook", "expanded", "practise", "closing")}
+                update={
+                    f: getattr(new, f)
+                    for f in ("hook", "expanded", "practise", "closing")
+                }
             )
             tokens = [
                 tokens[0] + second.usage.input_tokens,
@@ -406,7 +416,9 @@ def _run_card(situation: str, perspective: str):
             extra = run_cost(second)
             cost = None if cost is None or extra is None else cost + extra
             print(f"[love_joy] [corrected] {output}")
-            print(f"[love_joy] [usage, both calls] in={tokens[0]} out={tokens[1]} est_cost={cost}")
+            print(
+                f"[love_joy] [usage, both calls] in={tokens[0]} out={tokens[1]} est_cost={cost}"
+            )
     return text, output, *tokens, cost
 
 

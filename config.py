@@ -65,6 +65,7 @@ PERSPECTIVES = {
 # SHOW_WILLINGNESS = True  # False: no Willingness card, and no model call for it
 SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
+# SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
 
 LOCAL_DB = (
     True  # True: show the live card only; nothing is saved to or read from Supabase

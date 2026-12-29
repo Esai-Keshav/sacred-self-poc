@@ -1,0 +1,22 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent to a son who is growing and learning.",
+      "hidden": "The pleasure of getting to know your son as a person, including his own thoughts and interests, hidden by worry about his studies.",
+      "asking": "How do I make my son study?",
+      "deeper": "Who is my son beyond his studies, and what interests him?",
+      "hook": "Your son is more than the studying you wish he would do. He is a person with his own thoughts and interests, and getting to know them is a joy.",
+      "expanded": "There is joy in knowing how your son sees the world and what interests him. Worry about his studies can make it hard to notice these things. His reasons for not studying may be different from what you expect; listening opens space to understand him and support his learning.",
+      "practise": "Spend a little time with your son, paying attention to what interests him. Appreciate your own wish to support him, too. In a calm moment, invite him to tell you what studying is like for him, then consider a small plan together.",
+      "closing": "Your son is a whole person, always growing."
+    },
+    "retries": [],
+    "tokens": [
+      6164,
+      789
+    ],
+    "cost": 0.0043729
+  }
+]

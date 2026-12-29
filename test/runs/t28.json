@@ -1,0 +1,21 @@
+[
+  {
+    "name": "son_study",
+    "question": "my son is not studing",
+    "card": {
+      "experience": "Being a parent supporting your son's learning and growth.",
+      "hidden": "The pleasure of discovery and the connection that can grow when you explore learning together.",
+      "celebrate": "Your son's learning matters to you, and your concern can be a starting point for understanding how to support him.",
+      "hook": "Wanting your son to study shows how much his learning matters to you. It can also be a chance to discover what helps him feel interested and supported.",
+      "expanded": "Learning can be a pleasure when a child gets to explore, ask questions and discover what makes sense to him. Your son may be finding something difficult, or he may need a different approach. You can explore this together without making study a struggle between you.",
+      "practise": "Choose a calm moment to sit with him and look at what he is studying. Listen to what he finds hard or interesting. Agree on one small study step and a break; if needed, ask his teacher for support.",
+      "closing": "Let learning become something you explore together."
+    },
+    "retries": [],
+    "tokens": [
+      5515,
+      700
+    ],
+    "cost": 0.00390745
+  }
+]

@@ -1483,3 +1483,21 @@ Terra, two cards per question. The v74 cards are in `t26` above. Not graded: the
 - closing: Make a little room for each other, too.
 
 Ledger: $3.3147 and 426 cards.
+
+## v68 and v74, one card each on the same question (`t28`, `t29`)
+
+Terra, "my son is not studing". Not graded: the owner is comparing them. The two runs were made at the same time and the ledger counted only one, so it was corrected by hand to $3.3229 and 428 cards.
+
+**v68**
+
+- hook: Wanting your son to study shows how much his learning matters to you. It can also be a chance to discover what helps him feel interested and supported.
+- expanded: Learning can be a pleasure when a child gets to explore, ask questions and discover what makes sense to him. Your son may be finding something difficult, or he may need a different approach. You can explore this together without making study a struggle between you.
+- practise: Choose a calm moment to sit with him and look at what he is studying. Listen to what he finds hard or interesting. Agree on one small study step and a break; if needed, ask his teacher for support.
+- closing: Let learning become something you explore together.
+
+**v74**
+
+- hook: Your son is more than the studying you wish he would do. He is a person with his own thoughts and interests, and getting to know them is a joy.
+- expanded: There is joy in knowing how your son sees the world and what interests him. Worry about his studies can make it hard to notice these things. His reasons for not studying may be different from what you expect; listening opens space to understand him and support his learning.
+- practise: Spend a little time with your son, paying attention to what interests him. Appreciate your own wish to support him, too. In a calm moment, invite him to tell you what studying is like for him, then consider a small plan together.
+- closing: Your son is a whole person, always growing.

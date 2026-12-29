@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 RUNS = ROOT / "test" / "runs"
 MAX_SPEND = 3.40  # US dollars, across all runs
-MAX_CARDS = 426
+MAX_CARDS = 428
 # US dollars per 1M input and output tokens (thinking included), for models the library has no price for.
 PRICES = {"google:gemini-helium": (1.50, 7.50)}
 PROMPT_TOKENS = 8000  # rough input size, used only to price a failed call at its maximum
@@ -105,6 +105,8 @@ def one_card(prompt: str, question: str, dry: bool, model: str | None, effort: s
         from shift_card import ShiftCard
 
         agent.LoveJoyCard, agent.CARDS = ShiftCard, (agent.Card, ShiftCard)
+    elif "- truth:" in prompt and "- now:" in prompt:
+        pass  # v76: the app's own LoveJoyCard
     elif "- deeper:" in prompt:
         from question_card import QuestionCard
 
