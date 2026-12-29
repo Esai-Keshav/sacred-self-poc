@@ -399,3 +399,26 @@ My parents shout at me to study all the time. They want me to come first in clas
 - expanded: Your parents may be focused on first place because they want you to have a strong future. Still, good marks and the care you put into learning are real signs of growth. There is joy in what you understand and can do now, beyond any class ranking.
 - practise: After your next study session, notice one thing you understand better and the effort you gave it. When things are calm, tell your parents that hearing them notice your effort would encourage you. If saying it feels hard, share this with a trusted adult.
 - closing: Your growth is bigger than first place.
+
+## Celebrate wording, used only where it fits (t48)
+
+**Student, as the app runs it**
+
+- hook: Your parents may be looking at the rank they hope for, but celebrate how far you have come, the effort you give, and all you are learning.
+- expanded: There is joy in understanding new things, seeing your abilities grow, and earning good marks through your effort. Your parents may hope for a good future for you. That wish and your own steady growth can both be seen, even when their hopes keep moving further ahead.
+- practise: After studying today, name one thing you learned and one effort you feel good about. During a calm moment, tell your parents that noticing your progress would encourage you. If that feels hard, speak with a trusted adult.
+- closing: Let learning grow beyond the race for first.
+
+**Student, without her example**
+
+- hook: Your parents may be looking at the future they want you to have, but celebrate how far you’ve come: you study, work hard, and earn good marks.
+- expanded: Your parents may want you to have a bright future, but that hope can get tangled up with first place. Your effort and good marks are real, and learning is helping you grow. There is joy in what you are discovering, not only in a rank.
+- practise: After studying today, take a moment to notice one thing you understand better and the effort you gave. You could tell your parents, “I work hard, and hearing what I’m doing well would encourage me.” If it feels hard, talk with a trusted adult.
+- closing: Your effort is already growing beyond a class rank.
+
+**Loss**
+
+- hook: That recipe holds more than ingredients; it carries the care and time you shared with your mother. The love you learned there is still part of you.
+- expanded: The recipe brings her close in a very real way: in its familiar steps, its taste, and the care you gave while making it. Today, the memory filled the meal, and eating was too much. You can let the food rest and stay gently with what it stirred.
+- practise: When it feels right, set the recipe aside or write down what you remember about it. Let yourself name one thing you loved about making or sharing it with her; there is no need to eat it today.
+- closing: Her recipe carries care into your hands.
