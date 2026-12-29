@@ -1,0 +1,57 @@
+[
+ {
+  "n": 1,
+  "question": "My daughter got married last month and moved to her husband's home. I keep going to her empty room.",
+  "card": {
+   "hook": "You have loved your daughter as she grew; now she is building a home of her own, and this change opens a new part of your life to discover.",
+   "expanded": "You keep returning to her room because you miss having her close in your everyday life. Her new home is a beginning she can grow into, and the bond you share goes with her. Your days are opening too, with room to rediscover what brings you alive.",
+   "practise": "When you next visit her room, pause with one warm memory of her, then carry that love into something you enjoy in your own day. Tell her about it when you next speak.",
+   "closing": "Her new home blooms, and your own life opens."
+  },
+  "cost": 0.001220225
+ },
+ {
+  "n": 6,
+  "question": "My neighbour bought a new car and I keep comparing it with our old scooter.",
+  "card": {
+   "hook": "Your neighbour’s new car brings them a bright new joy, and you can share in that happiness while finding the good that is already yours to enjoy.",
+   "expanded": "A new car may mark something they have worked toward or simply be a welcome pleasure; their delight is theirs to enjoy. Your scooter has its own place in your life. You can share their happiness and notice what feels good in your day.",
+   "practise": "The next time the comparison comes up, pause to wish your neighbour joy in their new car. Then notice one thing in your own day that feels good to you, letting their happiness and your own have room together.",
+   "closing": "Their joy can brighten your own day, too."
+  },
+  "cost": 0.00089172
+ },
+ {
+  "n": 8,
+  "question": "My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.",
+  "card": {
+   "hook": "Your care for your son's future is love in action; beside it is his hope of making music, and the chance to hear what matters to you both.",
+   "expanded": "Your fear comes from love for his wellbeing, and his wish may hold the joy of shaping a life around music. These hopes meet in your bond, even while you see the future differently. The care beneath the arguments is real, giving you something human to hear in each other.",
+   "practise": "At a calm moment, tell him what music seems to give him and what security means to you. Then invite him to tell you what he hopes a musician's life could look like, and listen for the care in both answers.",
+   "closing": "Your different hopes belong to one loving future."
+  },
+  "cost": 0.00096272
+ },
+ {
+  "n": 12,
+  "question": "One person in my team makes the same mistake again and again, and I lose my patience.",
+  "card": {
+   "hook": "You care about work being done well, and your teammate may too; looking together at where the process breaks down can turn this pattern into shared learning.",
+   "expanded": "A mistake repeated can point to a step that is unclear, a check that is missing, or practice that would help. It is something to discover together, not a verdict on either of you. Finding the missing piece brings the relief of clearer work and the pleasure of learning as a team.",
+   "practise": "At a calm moment, sit with them and walk through one recent example together. Ask which step feels unclear, then agree on one simple check for next time. Keep the focus on making the work easier to get right, and notice what you learn together.",
+   "closing": "Together, you can turn repetition into understanding."
+  },
+  "cost": 0.000682095
+ },
+ {
+  "n": 17,
+  "question": "My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.",
+  "card": {
+   "hook": "You have spent years helping your daughter grow; now she is discovering her own world, and this tender turning invites you to rediscover what makes your own heart come alive.",
+   "expanded": "The house feels silent because her presence filled so much of your days. Each weekly call brings a glimpse of the person she is becoming, and the love between you grows alongside both your lives. Your days are opening too, with space for interests and experiences that belong to you.",
+   "practise": "Choose one thing you used to enjoy and give it a place in your day this week. On your next call, share one small discovery from your own life and invite your daughter to tell you about hers.",
+   "closing": "Two lives are unfolding, still joined by love."
+  },
+  "cost": 0.000762095
+ }
+]
