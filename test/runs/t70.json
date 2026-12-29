@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "question": "My daughter got married last month and moved to her husband's home. I keep going to her empty room.",
+  "card": {
+   "hook": "Your daughter is beginning a home of her own, carrying the bond you share into it. You are also free to rediscover what brings your own days alive.",
+   "expanded": "You keep going to her room because you miss having your daughter nearby. Her marriage marks the beginning of a home she is building with her husband, and your bond is part of the life she carries forward.",
+   "practise": "When you next visit her room, notice one thing you would enjoy bringing into your own days. Then tell your daughter about it in a warm conversation the next time you speak.",
+   "closing": "Her new home carries your bond into new days."
+  },
+  "cost": 0.00227136
+ },
+ {
+  "n": 17,
+  "question": "My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.",
+  "card": {
+   "hook": "You spent years helping your daughter grow. Now she is discovering a wider world, inviting you to rediscover who you are beyond the role that filled your days.",
+   "expanded": "The house feels silent because your days were woven around her. In five minutes, you hear her voice and glimpse the life she is building. Her discoveries add to your bond. Your days are yours to fill with people and interests that feel like you.",
+   "practise": "Today, choose one small thing you would like your day to hold, and do it for yourself. On your next call, tell your daughter about it and invite her to share something new she is discovering.",
+   "closing": "Her discoveries meet the stories growing in you."
+  },
+  "cost": 0.0018031
+ },
+ {
+  "n": 10,
+  "question": "My best friend is getting married and is busy all the time. I miss her and feel left out.",
+  "card": {
+   "hook": "Your friendship has brought real closeness into both your lives, and now she is stepping into marriage. There is joy in witnessing the life she is building.",
+   "expanded": "You miss her because her attention is so much elsewhere, and feeling left out comes with that change. Her marriage is a new chapter in her life. Your friendship belongs to the story she is carrying into it, and your care for her holds joy in seeing it begin.",
+   "practise": "When you next message her, tell her you miss her and ask when she might have a little time to catch up. Add one warm wish for her wedding, in your own words.",
+   "closing": "Your friendship blesses the life she is building."
+  },
+  "cost": 0.00142185
+ }
+]

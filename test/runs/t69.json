@@ -1,0 +1,189 @@
+[
+ {
+  "n": 1,
+  "question": "My daughter got married last month and moved to her husband's home. I keep going to her empty room.",
+  "card": {
+   "hook": "You helped your daughter grow into her own life; now her home is taking shape, and this quiet room invites you to rediscover yourself again.",
+   "expanded": "That room holds the nearness of your shared days. Your daughter is making a home of her own, carrying the life you have shared into this new chapter. The quiet turns your attention toward your own life too, and toward joys and interests that belong to you beyond caring for her.",
+   "practise": "When you next visit her room, choose one memory from your life together and send it to her with warmth. Then tell her one thing you are looking forward to in your own day, so your lives keep meeting as they grow.",
+   "closing": "Her new home carries your years of love forward."
+  },
+  "cost": 0.0008547
+ },
+ {
+  "n": 2,
+  "question": "I have been painting for a year. My family says it is a waste of time and I should do something useful.",
+  "card": {
+   "hook": "Your family may be looking for something they can call useful, but you have kept painting for a year. Enjoy the world your attention is shaping.",
+   "expanded": "Each painting gives your attention a place to settle and lets colour and form carry something from you into the world. A year of returning to it matters. Your family's wish for something useful may come from wanting your time to lead somewhere secure.",
+   "practise": "When you next paint, notice one choice you are proud of and the effort behind it. At a calm moment, tell your family how much their appreciation of that effort would encourage you.",
+   "closing": "A year of painting gives your eye a voice."
+  },
+  "cost": 0.00107223
+ },
+ {
+  "n": 3,
+  "question": "I cook for the whole family every day and nobody says a word, but they complain when there is less salt.",
+  "card": {
+   "hook": "When they notice the salt, they may focus on one detail, but every day you bring food to your family; let yourself feel the care in that steady giving.",
+   "expanded": "A meal you make each day carries your time and attention into your family’s ordinary life. There is a quiet fullness in having fed everyone again. Their words about salt are one part of the meal’s story; your steady care belongs in it too.",
+   "practise": "At a calm moment, tell your family that you cook for everyone each day and that hearing what they appreciate, alongside any feedback, would encourage you. You deserve recognition for the care you bring to the table.",
+   "closing": "Your everyday cooking carries care to the whole table."
+  },
+  "cost": 0.00083472
+ },
+ {
+  "n": 4,
+  "question": "My younger colleague got an award for a project that I also worked very hard on.",
+  "card": {
+   "hook": "You gave this project real effort, and your colleague’s award marks the work being recognized; your own contribution has a place in the story of what you built together.",
+   "expanded": "The project receiving an award means its work has been recognized. You helped carry that work, and your colleague is receiving a moment of appreciation. The achievement holds both their recognition and the effort you brought to making the project real.",
+   "practise": "At your next check-in, name the part of the project you worked hard on and ask how your contribution will be recorded or recognized. Seeing your own effort clearly gives you a grounded way to honor both your work and your colleague’s moment.",
+   "closing": "Your effort remains part of what this project achieved."
+  },
+  "cost": 0.00107566
+ },
+ {
+  "n": 5,
+  "question": "I retired from the army last month. At home nobody follows a routine and I keep correcting everyone.",
+  "card": {
+   "hook": "Your years in the army shaped your steadiness, but retirement also invites you to rediscover yourself beyond service and enjoy what you want in your days.",
+   "expanded": "At home, each person’s own pace is part of the life you now share. Your steady eye for routine comes from a life of discipline; it can sit beside the pleasure of learning how each person moves through a day, and choosing what you want this next chapter to hold.",
+   "practise": "In an easy moment, tell your family what you value about routine and invite them to share what makes their days work. Let the conversation show you a rhythm you can share, while you notice what you want your own days to include.",
+   "closing": "Discover a home rhythm that holds your own life."
+  },
+  "cost": 0.00101619
+ },
+ {
+  "n": 6,
+  "question": "My neighbour bought a new car and I keep comparing it with our old scooter.",
+  "card": {
+   "hook": "Your neighbour has something new to enjoy, and your scooter carries you through your own days. Welcome their happiness, and notice the life moving alongside it.",
+   "expanded": "Your neighbour's car may be a source of real excitement for them. Their happiness is worth sharing, while your scooter is part of how you move through your days. There is joy in seeing another person's good news without measuring your life against it.",
+   "practise": "When you next see your neighbour, offer a warm congratulations. On a ride in your scooter, notice one place or person it helps you reach, and enjoy that part of your own day.",
+   "closing": "Their new car brings a neighbour's joy into view."
+  },
+  "cost": 0.00075315
+ },
+ {
+  "n": 7,
+  "question": "My mother-in-law keeps telling me how to raise my baby. I feel that nothing I do is right.",
+  "card": {
+   "hook": "Your mother-in-law may be watching how your baby is cared for, but you are learning your baby's cues each day; let that growing bond delight you.",
+   "expanded": "Your baby is learning your voice and touch, while you learn the little signs that tell you what they need. Those moments build a bond through ordinary care. Your mother-in-law may be hoping the baby is well cared for, and your attentive care already belongs in that picture.",
+   "practise": "At a calm moment, name one thing you've learned about your baby and tell your mother-in-law that hearing what she appreciates in your care would encourage you. Let the conversation include what you are noticing as you and your baby get to know each other.",
+   "closing": "Your growing knowledge belongs in this family too."
+  },
+  "cost": 0.00089771
+ },
+ {
+  "n": 8,
+  "question": "My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.",
+  "card": {
+   "hook": "Your care for your son's future is real, and his wish to make music shows what matters to him. There is joy in seeing what matters to him.",
+   "expanded": "Your son's wish to make music gives you a glimpse of what matters to him. Your hope that he can earn enough carries care for his future. Seeing the person behind the dream, while holding your wish for his security, brings more of him into the picture you share.",
+   "practise": "At a calm moment, tell your son, “I want to understand what making music means to you, and I want you to know my fear is about your security. Tell me what you picture for your future.” Listen to his answer before discussing earning.",
+   "closing": "His music dream and your care share one future."
+  },
+  "cost": 0.00151523
+ },
+ {
+  "n": 9,
+  "question": "I started learning to swim at 40 and the children in my class learn faster than me.",
+  "card": {
+   "hook": "Your eye is on how quickly the children learn, but you chose to begin swimming at 40. Enjoy being a beginner in a world you chose to enter.",
+   "expanded": "In the pool, you get to feel the water, learn what your body can do, and find your way through a new skill. The children have their own pace; yours belongs to you. There is joy in choosing something unfamiliar and staying curious as you learn.",
+   "practise": "After your next lesson, tell your instructor one thing that felt new in the water, and enjoy hearing yourself name it. Let that discovery be your measure of learning today.",
+   "closing": "The water is meeting you at your own pace."
+  },
+  "cost": 0.00117818
+ },
+ {
+  "n": 10,
+  "question": "My best friend is getting married and is busy all the time. I miss her and feel left out.",
+  "card": {
+   "hook": "Your friendship has grown through the life you share, and her wedding is a new beginning she carries with that bond beside her. Share in her happiness.",
+   "expanded": "Her wedding marks a beautiful new chapter, and your friendship is part of the life she carries into it. The closeness you have built lives in the memories and care you share, even as her days fill with preparations. Her happiness belongs in your heart too.",
+   "practise": "At a quiet moment, send her a warm note saying you miss her and are happy for her wedding. Suggest one simple way you would love to spend time together when she has space.",
+   "closing": "Her new chapter carries your friendship forward."
+  },
+  "cost": 0.0006182
+ },
+ {
+  "n": 11,
+  "question": "My father wants me to join his shop, but I want to try working in another city first.",
+  "card": {
+   "hook": "Your wish to work in another city carries the spark of discovering what you can do; your father's shop may matter too, as you shape your own story.",
+   "expanded": "A new city holds unfamiliar streets, people and work, and the thrill of finding out what you can do there. Your father's wish may come from wanting to share his shop with you. The bond between you matters deeply as your own working life takes shape.",
+   "practise": "At a calm moment, tell your father what draws you to working in another city, then invite him to tell you what joining the shop means to him. Let each of you hear the hope underneath the other's wish.",
+   "closing": "Your own path grows beside the bond you share."
+  },
+  "cost": 0.00080569
+ },
+ {
+  "n": 12,
+  "question": "One person in my team makes the same mistake again and again, and I lose my patience.",
+  "card": {
+   "hook": "You care about work the team can trust, and your teammate may want to get it right too; that shared care gives you something real to build on.",
+   "expanded": "There is something valuable in how much you care about the team's work. You notice what needs attention, and this repeated mistake brings that care into sharp focus. Your teammate may want to contribute well too; you are both part of a team trying to make the work dependable.",
+   "practise": "When you next discuss the task, calmly point to the step that keeps repeating and invite your teammate to walk through it with you, so you can find a clear way to make the work reliable.",
+   "closing": "Each repeat can show your team where clarity grows."
+  },
+  "cost": 0.00074318
+ },
+ {
+  "n": 13,
+  "question": "I look after my grandmother every day while my cousins only visit on festivals. It feels unfair.",
+  "card": {
+   "hook": "Your daily care is part of the love your grandmother may have given over many years, and the bond you share is something real to treasure.",
+   "expanded": "Your grandmother may have cared for others through many years. The everyday moments you share hold a tenderness of their own. The work still falls unevenly, and your time and effort matter too. Caring for her can include finding a fairer way for the family to help.",
+   "practise": "When you speak with your cousins next, name one task and ask them to take a regular turn, so care for your grandmother is shared across the family. Explain what would make the arrangement manageable for you.",
+   "closing": "Tenderness for your grandmother belongs beside fairness for you."
+  },
+  "cost": 0.00117236
+ },
+ {
+  "n": 14,
+  "question": "We moved to a new house and my five-year-old cries to go back to the old one.",
+  "card": {
+   "hook": "You gave your child a home they loved; the closeness you shared there has come with you, as your family begins to make this new house familiar.",
+   "expanded": "The old house was part of your child’s little world, and missing it shows how much those familiar days mattered. Now this new house is becoming part of your family’s story too. Each shared moment there gives your child another piece of life with you to know and love.",
+   "practise": "When you spend time together in the new house, invite your child to choose one familiar thing to place in a favorite corner. Sit there together and make that small spot part of your shared home.",
+   "closing": "The home your child loves is growing with you."
+  },
+  "cost": 0.00073519
+ },
+ {
+  "n": 15,
+  "question": "My husband works late every day and our dinners have become silent.",
+  "card": {
+   "hook": "You are still sharing the table, and your wish for conversation shows how much you want to know your husband's days and let him know yours.",
+   "expanded": "Your dinners still bring you to the same table at day's end. His work may be asking much of his time, while your wish for conversation carries the tenderness of wanting to know his days and let him know yours.",
+   "practise": "At a gentle moment, tell him one thing from your day and invite him to share one thing from his. Your ordinary stories can give each of you a small glimpse of the other's world.",
+   "closing": "Your days belong at the same table."
+  },
+  "cost": 0.00134662
+ },
+ {
+  "n": 16,
+  "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+  "card": {
+   "hook": "Your parents may be looking toward first place, but your good marks and steady study show how far you have come; take in the pride of that growth.",
+   "expanded": "Each time you understand something new, your world grows a little larger. Your marks carry the hours you have already given, and your learning is building abilities that belong to you. Your parents may want a bright future for you, even as their words press on you.",
+   "practise": "After studying today, notice one thing you learned and one effort you feel good about, and let yourself enjoy them for a moment. During a calm time, tell your parents that hearing what they appreciate would encourage you. If saying it feels hard, talk with a trusted adult.",
+   "closing": "Find joy in each new thing you understand."
+  },
+  "cost": 0.00062884
+ },
+ {
+  "n": 17,
+  "question": "My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.",
+  "card": {
+   "hook": "You have given so much of your life to being her parent; now her growing world invites you to discover who you are beyond that loving role.",
+   "expanded": "Those five minutes carry a glimpse of the life she is building abroad, and the bond between you travels with her. The quiet at home also leaves your own days waiting to be shaped by things that have belonged to you, beyond caring for her.",
+   "practise": "At a quiet point today, return to one small thing you enjoyed before your days centered on her, and give it your attention. On your next call, share what it brought back and invite her to tell you one thing she is discovering.",
+   "closing": "Her new world can lead you back to yours."
+  },
+  "cost": 0.00054342
+ }
+]

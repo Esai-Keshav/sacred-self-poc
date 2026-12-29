@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "question": "My daughter got married last month and moved to her husband's home. I keep going to her empty room.",
+  "card": {
+   "hook": "Your daughter's new home is the next part of a bond you still carry; this change also invites you to rediscover what brings you alive.",
+   "expanded": "You keep going into her room because it holds the familiar shape of sharing a home. She is beginning a home of her own, and your bond travels with her in all you have shared. Your own days are yours to rediscover, with old interests and new joys finding their place.",
+   "practise": "The next time you find yourself in her room, let a memory of your life together come to mind, then choose something you have been curious to do for yourself and make a small beginning today.",
+   "closing": "Her room holds memories; your own days await discovery."
+  },
+  "cost": 0.000713655
+ },
+ {
+  "n": 6,
+  "question": "My neighbour bought a new car and I keep comparing it with our old scooter.",
+  "card": {
+   "hook": "Your neighbour may be enjoying their new car, and that happiness takes nothing from yours; your old scooter remains part of your own everyday life.",
+   "expanded": "Each time you compare, the car becomes the measure, and the scooter seems to tell a story of having less. Your neighbour's new car may be a source of delight for them. Their delight is theirs to enjoy, while your life has its own value beyond the things you own.",
+   "practise": "When you notice the comparison, pause and wish your neighbour well in their new car. Then name one thing you genuinely value about your own life today, letting their happiness and your own life both come into view.",
+   "closing": "Your scooter marks a life of your own."
+  },
+  "cost": 0.001530725
+ },
+ {
+  "n": 12,
+  "question": "One person in my team makes the same mistake again and again, and I lose my patience.",
+  "card": {
+   "hook": "Your care for the work shows in how closely you notice what needs attention; seeing the pattern clearly can help you and your teammate discover what the work needs.",
+   "expanded": "A repeated mistake may point to a step that is unclear, a missing check, or training that would help. Your teammate may also want to do the work well. Your attention to the pattern can become a shared chance to understand it and make the work clearer for both of you.",
+   "practise": "At a calm moment, name one specific mistake without blame and ask your teammate which part of the process is proving difficult. Listen together for a check or clearer step that would help the next time.",
+   "closing": "A clearer step can bring the whole team forward."
+  },
+  "cost": 0.0010096
+ },
+ {
+  "n": 16,
+  "question": "My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.",
+  "card": {
+   "hook": "Your parents may be looking at the place you come in, but your steady study and good marks show how far you have already come. Take pride in that growth.",
+   "expanded": "Every lesson you study adds to what you know, and your good marks show that effort taking shape. There is real satisfaction in seeing yourself learn and grow. Your parents may want a secure, happy future for you, while you are already building your own abilities today.",
+   "practise": "After your next study session, name one thing you learned and one effort you feel proud of. At a calm moment, tell your parents that hearing them notice your effort would encourage you. If saying this feels difficult, share it with a trusted adult.",
+   "closing": "Your learning is growing beyond the class rank."
+  },
+  "cost": 0.000540905
+ }
+]

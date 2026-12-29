@@ -1291,3 +1291,698 @@ Since this morning I have a tight pain in my chest and my left arm feels heavy. 
 - expanded: At sixteen, he is finding more of his own thoughts and space, and that unfolding is part of the life your care has helped nurture. Your bond holds the years you have shared; there is joy in seeing the person he is becoming, even as closeness changes shape.
 - practise: At a calm moment, tell him you care about him and are ready to listen whenever he wants to talk; then let those words rest without pressing for an answer. Notice one caring thing you have offered him today.
 - closing: Your care keeps growing as his own world opens.
+
+## Run t68, 30 December 2026: the same 17 questions after the review changes
+
+Changes: joy shown through the person's own life instead of announced, no ready sentence frames, one practise action, new life adds to the bond.
+Model: gpt-6-luna, reasoning medium, one run per question.
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** You helped your daughter grow toward a life of her own; now her marriage begins a new chapter, while you discover what you want to grow in yours.
+- **Explanation:** Her marriage begins a new chapter, and the love between you is part of the life she carries into her husband's home. The room you visit holds the imprint of your shared life. Your bond belongs in her new story, and your own life continues to be yours to shape.
+- **Practise:** When you next speak with her, tell her one thing you miss about having her nearby, and invite her to tell you something new about married life. Let the conversation carry your affection into both homes.
+- **Closing:** Her new home carries your bond beyond that room.
+
+### 2
+
+**Question:** I have been painting for a year. My family says it is a waste of time and I should do something useful.
+
+- **Hook:** Your family may be looking for something useful, but a year of painting has brought you the joy of making something with your own hands. Enjoy what is growing.
+- **Explanation:** A painting starts as a blank surface, then your choices of color and shape turn it into something only you could make. A year of returning to that work is a real part of your life. Your family may want your time to lead somewhere secure; art has its own value, too.
+- **Practise:** At a calm moment, show your family one painting and tell them what you have learned through making it. Share that their appreciation of your effort would encourage you, too.
+- **Closing:** Your year of painting has made something real.
+
+### 3
+
+**Question:** I cook for the whole family every day and nobody says a word, but they complain when there is less salt.
+
+- **Hook:** You feed the whole family every day, and that care reaches them, even when the words they offer are about salt rather than the meal you made.
+- **Explanation:** The food you make nourishes the whole family day after day. A comment about salt points to one taste, while each meal carries the care and effort you put into feeding them. That daily care is real at the table, even when thanks are quiet.
+- **Practise:** At a calm moment, tell your family, “I cook for everyone each day, and I’d love for us to notice what we enjoy, not only what needs adjusting. I’d also like us to share the cooking.”
+- **Closing:** Your daily cooking carries care into the family.
+
+### 4
+
+**Question:** My younger colleague got an award for a project that I also worked very hard on.
+
+- **Hook:** Your hard work helped shape this project, and your colleague’s award reflects something meaningful in the work you shared. Take in the achievement you helped make possible.
+- **Explanation:** You know the effort you put into this project, and that work belongs to its story. Your colleague’s award marks a moment of recognition for a project you helped carry forward. Their good news can matter while you also see your contribution and take pride in what you helped make.
+- **Practise:** At a quiet moment, write down one part of the project you helped bring to life and the effort it took. See your contribution with the same honesty you would use to recognize your colleague’s.
+- **Closing:** Your effort is part of what this award celebrates.
+
+### 5
+
+**Question:** I retired from the army last month. At home nobody follows a routine and I keep correcting everyone.
+
+- **Hook:** Your army years gave you discipline and a strong sense of duty, but this new chapter invites you to discover who you are beyond the role.
+- **Explanation:** At home, each person has a different rhythm, and there is joy in getting to know those ways. Your steady care still belongs here. Retirement gives you days to shape around what interests you, as you discover a self larger than the work you have done.
+- **Practise:** At a calm moment, ask everyone which parts of their daily rhythm work for them. Then choose one activity of your own to build into the day, and enjoy having something that is yours to look forward to.
+- **Closing:** Your next chapter has rhythms only you can choose.
+
+### 6
+
+**Question:** My neighbour bought a new car and I keep comparing it with our old scooter.
+
+- **Hook:** Your neighbour has a new car to enjoy, and your old scooter belongs to your own daily life; both stories have their own kind of happiness.
+- **Explanation:** A new car is a happy arrival for your neighbour. Your scooter is the familiar ride in your household. Seeing them side by side can help you share your neighbour’s pleasure and appreciate the place your own scooter holds in your days.
+- **Practise:** Next time you see your neighbour, offer a warm congratulations on the new car and share in their pleasure. Then notice one way your scooter serves your household, and enjoy that familiar part of your own day.
+- **Closing:** Their new car and your scooter each carry joy.
+
+### 7
+
+**Question:** My mother-in-law keeps telling me how to raise my baby. I feel that nothing I do is right.
+
+- **Hook:** Your mother-in-law may be watching for ways to guide you, but your own understanding of your baby is growing; take joy in finding your way.
+- **Explanation:** Your care is already at work as you learn your baby's needs. Your mother-in-law may be offering advice because she wants the baby to be well, while daily care is building your own understanding. You may both want the baby's good, even when your ways differ.
+- **Practise:** At a calm moment, appreciate one thing you have learned about your baby and one effort of your own, then tell your mother-in-law how much her appreciation of your care would encourage you.
+- **Closing:** Your own way of knowing your baby is growing.
+
+### 8
+
+**Question:** My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.
+
+- **Hook:** Your son is showing you what calls to him, and your care is reaching toward the life he will have; both are part of loving him well.
+- **Explanation:** His wish to make music carries the excitement of a life he wants to shape. Your concern about earning enough carries a wish for that life to be steady. Both hopes are reaching toward your son, even while your conversations keep turning into fights.
+- **Practise:** At a calmer moment, tell him what you hear in his wish to make music, then share what earning enough means to you. Ask what kind of life he hopes music could support, and listen for the hopes beneath his answer.
+- **Closing:** Your care and his music both shape the future.
+
+### 9
+
+**Question:** I started learning to swim at 40 and the children in my class learn faster than me.
+
+- **Hook:** You are watching the children learn faster, but you have already begun an adventure at 40. Enjoy discovering what your body can learn, one swim lesson at a time.
+- **Explanation:** The children’s quicker progress is one part of the pool; your beginning at 40 is another. Each lesson brings you face to face with a skill that is new to you, and with what you can learn. That growing possibility belongs to you, at your pace.
+- **Practise:** At your next lesson, notice one thing you understand about swimming now, and enjoy that moment. Tell your instructor what you are finding hard or enjoying, so they can help you learn at a pace that works for you.
+- **Closing:** Every lesson lets your own swimming story grow.
+
+### 10
+
+**Question:** My best friend is getting married and is busy all the time. I miss her and feel left out.
+
+- **Hook:** Your friendship has been part of each other’s lives, and now she is beginning married life with that bond woven into the story she carries forward.
+- **Explanation:** The wedding is a joyful beginning for her, and your friendship remains part of the life she carries into it. The closeness you share has meaning beyond how often you can be together right now.
+- **Practise:** When a calm moment comes, send her a warm note saying you miss her and are glad for this new chapter in her life. Share one thing you cherish about your friendship, and leave space for her reply when she can.
+- **Closing:** Her new beginning still holds your friendship’s warmth.
+
+### 11
+
+**Question:** My father wants me to join his shop, but I want to try working in another city first.
+
+- **Hook:** Your wish to work in another city speaks to your eagerness to learn through your own choices, while your father may hope to build a future with you.
+- **Explanation:** Your father may see his shop as work, family, and a future to share. You are drawn to finding out what you can make of yourself in another city. There is joy in your curiosity about new work, while the bond between you still matters.
+- **Practise:** At a quiet moment, tell your father what you hope to learn by working in another city, then listen for what he hopes the shop could offer you. Talk together about practical needs, such as money and timing, while keeping your own wish clearly in the conversation.
+- **Closing:** Your working life is yours to discover with care.
+
+### 12
+
+**Question:** One person in my team makes the same mistake again and again, and I lose my patience.
+
+- **Hook:** Your care for dependable work matters. Your teammate may want to contribute well too, and finding a shared understanding can help the team move forward.
+- **Explanation:** The repeated mistake gives you a specific place to look at together: how that part of the work is understood. Each of you brings a view of it. Seeing where those views differ can turn a recurring snag into a shared point of understanding, with both contributions visible.
+- **Practise:** At a calm moment, ask your teammate to walk you through how they handle that part of the work. Then agree on one clear check they can use, so your care for the result becomes support the team can act on.
+- **Closing:** A clear handoff can turn frustration into shared progress.
+
+### 13
+
+**Question:** I look after my grandmother every day while my cousins only visit on festivals. It feels unfair.
+
+- **Hook:** Your grandmother may have cared for you over the years; your daily presence now gives her steady care, and your own life matters in how that care is shared.
+- **Explanation:** Festival visits and daily care are very different shares, so the imbalance stands out. Your grandmother may have cared for others over many years. Your steady care shapes her everyday life, and your own time and needs matter just as much.
+- **Practise:** At a calm moment, tell your cousins one part of the daily care you carry and ask which regular task they can take on. Let the conversation include your grandmother’s comfort and your own time, so care becomes something the family can share.
+- **Closing:** Daily care deserves to be shared across family.
+
+### 14
+
+**Question:** We moved to a new house and my five-year-old cries to go back to the old one.
+
+- **Hook:** Your child’s tears show how much love and familiar life filled the old house, and you have brought that gift of making a home with you.
+- **Explanation:** The old house holds the familiar things and days your child knew. Now, in this new house, your presence and the little things you share are becoming familiar too. Each time you settle in together, your child gets to discover what home feels like here.
+- **Practise:** When your child asks to go back, sit together with one familiar thing from the old house and let them tell you what they miss. Then choose a small way to make that memory part of your new home.
+- **Closing:** Home grows wherever your shared days take root.
+
+### 15
+
+**Question:** My husband works late every day and our dinners have become silent.
+
+- **Hook:** Your wish to hear about his day shows how much you cherish sharing ordinary life; the table is still where your two days meet, even after his long workday.
+- **Explanation:** There is tenderness in wanting to hear what filled his long day. The ordinary details of your days hold so much of who you each are, and sharing them lets you discover each other in fresh ways. Your wish for that exchange shows how precious this everyday bond is.
+- **Practise:** At a calm moment, tell him, “I miss hearing about your day at dinner.” Then invite one small story from his late workday and share a detail from yours, letting the conversation begin gently.
+- **Closing:** Your table can gather the stories of both days.
+
+### 16
+
+**Question:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- **Hook:** Your parents may be watching for first place, but your good marks already show how far your effort has carried you. Take pride in that growing journey.
+- **Explanation:** Each lesson you understand and each good mark comes from your steady effort. There is real pleasure in seeing what you can learn and how your skills are growing. Your parents may want your future to be bright.
+- **Practise:** After studying today, notice one thing you understand better and one effort you are glad you made. At a calm moment, tell your parents that hearing what they appreciate would encourage you. If saying this feels hard, talk with a trusted adult.
+- **Closing:** Your learning is growing beyond the race for first.
+
+### 17
+
+**Question:** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- **Hook:** You spent years helping your daughter feel at home in the world. As she builds a life abroad, this is time to find what calls you back to yourself.
+- **Explanation:** Each weekly call is a little bridge between your home and the life she is learning to build abroad. Her studies and new discoveries are part of the care you helped grow. The quiet evenings bring your own wishes into view, and there is a whole self beyond being needed each day.
+- **Practise:** During a quiet evening, return to one small thing you once enjoyed, and notice what it wakes in you. On your next call, share that moment with your daughter; your lives can meet through what each is discovering.
+- **Closing:** Your evenings are yours to fill with discovery again.
+
+## Run t69, 30 December 2026: the same 17 questions after the refinement changes
+
+Correction: the refinement edits had not been applied when this ran. This is a second run of the same prompt as t68.
+Model: gpt-6-luna, reasoning medium, one run per question.
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** You helped your daughter grow into her own life; now her home is taking shape, and this quiet room invites you to rediscover yourself again.
+- **Explanation:** That room holds the nearness of your shared days. Your daughter is making a home of her own, carrying the life you have shared into this new chapter. The quiet turns your attention toward your own life too, and toward joys and interests that belong to you beyond caring for her.
+- **Practise:** When you next visit her room, choose one memory from your life together and send it to her with warmth. Then tell her one thing you are looking forward to in your own day, so your lives keep meeting as they grow.
+- **Closing:** Her new home carries your years of love forward.
+
+### 2
+
+**Question:** I have been painting for a year. My family says it is a waste of time and I should do something useful.
+
+- **Hook:** Your family may be looking for something they can call useful, but you have kept painting for a year. Enjoy the world your attention is shaping.
+- **Explanation:** Each painting gives your attention a place to settle and lets colour and form carry something from you into the world. A year of returning to it matters. Your family's wish for something useful may come from wanting your time to lead somewhere secure.
+- **Practise:** When you next paint, notice one choice you are proud of and the effort behind it. At a calm moment, tell your family how much their appreciation of that effort would encourage you.
+- **Closing:** A year of painting gives your eye a voice.
+
+### 3
+
+**Question:** I cook for the whole family every day and nobody says a word, but they complain when there is less salt.
+
+- **Hook:** When they notice the salt, they may focus on one detail, but every day you bring food to your family; let yourself feel the care in that steady giving.
+- **Explanation:** A meal you make each day carries your time and attention into your family’s ordinary life. There is a quiet fullness in having fed everyone again. Their words about salt are one part of the meal’s story; your steady care belongs in it too.
+- **Practise:** At a calm moment, tell your family that you cook for everyone each day and that hearing what they appreciate, alongside any feedback, would encourage you. You deserve recognition for the care you bring to the table.
+- **Closing:** Your everyday cooking carries care to the whole table.
+
+### 4
+
+**Question:** My younger colleague got an award for a project that I also worked very hard on.
+
+- **Hook:** You gave this project real effort, and your colleague’s award marks the work being recognized; your own contribution has a place in the story of what you built together.
+- **Explanation:** The project receiving an award means its work has been recognized. You helped carry that work, and your colleague is receiving a moment of appreciation. The achievement holds both their recognition and the effort you brought to making the project real.
+- **Practise:** At your next check-in, name the part of the project you worked hard on and ask how your contribution will be recorded or recognized. Seeing your own effort clearly gives you a grounded way to honor both your work and your colleague’s moment.
+- **Closing:** Your effort remains part of what this project achieved.
+
+### 5
+
+**Question:** I retired from the army last month. At home nobody follows a routine and I keep correcting everyone.
+
+- **Hook:** Your years in the army shaped your steadiness, but retirement also invites you to rediscover yourself beyond service and enjoy what you want in your days.
+- **Explanation:** At home, each person’s own pace is part of the life you now share. Your steady eye for routine comes from a life of discipline; it can sit beside the pleasure of learning how each person moves through a day, and choosing what you want this next chapter to hold.
+- **Practise:** In an easy moment, tell your family what you value about routine and invite them to share what makes their days work. Let the conversation show you a rhythm you can share, while you notice what you want your own days to include.
+- **Closing:** Discover a home rhythm that holds your own life.
+
+### 6
+
+**Question:** My neighbour bought a new car and I keep comparing it with our old scooter.
+
+- **Hook:** Your neighbour has something new to enjoy, and your scooter carries you through your own days. Welcome their happiness, and notice the life moving alongside it.
+- **Explanation:** Your neighbour's car may be a source of real excitement for them. Their happiness is worth sharing, while your scooter is part of how you move through your days. There is joy in seeing another person's good news without measuring your life against it.
+- **Practise:** When you next see your neighbour, offer a warm congratulations. On a ride in your scooter, notice one place or person it helps you reach, and enjoy that part of your own day.
+- **Closing:** Their new car brings a neighbour's joy into view.
+
+### 7
+
+**Question:** My mother-in-law keeps telling me how to raise my baby. I feel that nothing I do is right.
+
+- **Hook:** Your mother-in-law may be watching how your baby is cared for, but you are learning your baby's cues each day; let that growing bond delight you.
+- **Explanation:** Your baby is learning your voice and touch, while you learn the little signs that tell you what they need. Those moments build a bond through ordinary care. Your mother-in-law may be hoping the baby is well cared for, and your attentive care already belongs in that picture.
+- **Practise:** At a calm moment, name one thing you've learned about your baby and tell your mother-in-law that hearing what she appreciates in your care would encourage you. Let the conversation include what you are noticing as you and your baby get to know each other.
+- **Closing:** Your growing knowledge belongs in this family too.
+
+### 8
+
+**Question:** My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.
+
+- **Hook:** Your care for your son's future is real, and his wish to make music shows what matters to him. There is joy in seeing what matters to him.
+- **Explanation:** Your son's wish to make music gives you a glimpse of what matters to him. Your hope that he can earn enough carries care for his future. Seeing the person behind the dream, while holding your wish for his security, brings more of him into the picture you share.
+- **Practise:** At a calm moment, tell your son, “I want to understand what making music means to you, and I want you to know my fear is about your security. Tell me what you picture for your future.” Listen to his answer before discussing earning.
+- **Closing:** His music dream and your care share one future.
+
+### 9
+
+**Question:** I started learning to swim at 40 and the children in my class learn faster than me.
+
+- **Hook:** Your eye is on how quickly the children learn, but you chose to begin swimming at 40. Enjoy being a beginner in a world you chose to enter.
+- **Explanation:** In the pool, you get to feel the water, learn what your body can do, and find your way through a new skill. The children have their own pace; yours belongs to you. There is joy in choosing something unfamiliar and staying curious as you learn.
+- **Practise:** After your next lesson, tell your instructor one thing that felt new in the water, and enjoy hearing yourself name it. Let that discovery be your measure of learning today.
+- **Closing:** The water is meeting you at your own pace.
+
+### 10
+
+**Question:** My best friend is getting married and is busy all the time. I miss her and feel left out.
+
+- **Hook:** Your friendship has grown through the life you share, and her wedding is a new beginning she carries with that bond beside her. Share in her happiness.
+- **Explanation:** Her wedding marks a beautiful new chapter, and your friendship is part of the life she carries into it. The closeness you have built lives in the memories and care you share, even as her days fill with preparations. Her happiness belongs in your heart too.
+- **Practise:** At a quiet moment, send her a warm note saying you miss her and are happy for her wedding. Suggest one simple way you would love to spend time together when she has space.
+- **Closing:** Her new chapter carries your friendship forward.
+
+### 11
+
+**Question:** My father wants me to join his shop, but I want to try working in another city first.
+
+- **Hook:** Your wish to work in another city carries the spark of discovering what you can do; your father's shop may matter too, as you shape your own story.
+- **Explanation:** A new city holds unfamiliar streets, people and work, and the thrill of finding out what you can do there. Your father's wish may come from wanting to share his shop with you. The bond between you matters deeply as your own working life takes shape.
+- **Practise:** At a calm moment, tell your father what draws you to working in another city, then invite him to tell you what joining the shop means to him. Let each of you hear the hope underneath the other's wish.
+- **Closing:** Your own path grows beside the bond you share.
+
+### 12
+
+**Question:** One person in my team makes the same mistake again and again, and I lose my patience.
+
+- **Hook:** You care about work the team can trust, and your teammate may want to get it right too; that shared care gives you something real to build on.
+- **Explanation:** There is something valuable in how much you care about the team's work. You notice what needs attention, and this repeated mistake brings that care into sharp focus. Your teammate may want to contribute well too; you are both part of a team trying to make the work dependable.
+- **Practise:** When you next discuss the task, calmly point to the step that keeps repeating and invite your teammate to walk through it with you, so you can find a clear way to make the work reliable.
+- **Closing:** Each repeat can show your team where clarity grows.
+
+### 13
+
+**Question:** I look after my grandmother every day while my cousins only visit on festivals. It feels unfair.
+
+- **Hook:** Your daily care is part of the love your grandmother may have given over many years, and the bond you share is something real to treasure.
+- **Explanation:** Your grandmother may have cared for others through many years. The everyday moments you share hold a tenderness of their own. The work still falls unevenly, and your time and effort matter too. Caring for her can include finding a fairer way for the family to help.
+- **Practise:** When you speak with your cousins next, name one task and ask them to take a regular turn, so care for your grandmother is shared across the family. Explain what would make the arrangement manageable for you.
+- **Closing:** Tenderness for your grandmother belongs beside fairness for you.
+
+### 14
+
+**Question:** We moved to a new house and my five-year-old cries to go back to the old one.
+
+- **Hook:** You gave your child a home they loved; the closeness you shared there has come with you, as your family begins to make this new house familiar.
+- **Explanation:** The old house was part of your child’s little world, and missing it shows how much those familiar days mattered. Now this new house is becoming part of your family’s story too. Each shared moment there gives your child another piece of life with you to know and love.
+- **Practise:** When you spend time together in the new house, invite your child to choose one familiar thing to place in a favorite corner. Sit there together and make that small spot part of your shared home.
+- **Closing:** The home your child loves is growing with you.
+
+### 15
+
+**Question:** My husband works late every day and our dinners have become silent.
+
+- **Hook:** You are still sharing the table, and your wish for conversation shows how much you want to know your husband's days and let him know yours.
+- **Explanation:** Your dinners still bring you to the same table at day's end. His work may be asking much of his time, while your wish for conversation carries the tenderness of wanting to know his days and let him know yours.
+- **Practise:** At a gentle moment, tell him one thing from your day and invite him to share one thing from his. Your ordinary stories can give each of you a small glimpse of the other's world.
+- **Closing:** Your days belong at the same table.
+
+### 16
+
+**Question:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- **Hook:** Your parents may be looking toward first place, but your good marks and steady study show how far you have come; take in the pride of that growth.
+- **Explanation:** Each time you understand something new, your world grows a little larger. Your marks carry the hours you have already given, and your learning is building abilities that belong to you. Your parents may want a bright future for you, even as their words press on you.
+- **Practise:** After studying today, notice one thing you learned and one effort you feel good about, and let yourself enjoy them for a moment. During a calm time, tell your parents that hearing what they appreciate would encourage you. If saying it feels hard, talk with a trusted adult.
+- **Closing:** Find joy in each new thing you understand.
+
+### 17
+
+**Question:** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- **Hook:** You have given so much of your life to being her parent; now her growing world invites you to discover who you are beyond that loving role.
+- **Explanation:** Those five minutes carry a glimpse of the life she is building abroad, and the bond between you travels with her. The quiet at home also leaves your own days waiting to be shaped by things that have belonged to you, beyond caring for her.
+- **Practise:** At a quiet point today, return to one small thing you enjoyed before your days centered on her, and give it your attention. On your next call, share what it brought back and invite her to tell you one thing she is discovering.
+- **Closing:** Her new world can lead you back to yours.
+
+## Run t70, 30 December 2026: three questions after the first-sentence fix
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** Your daughter is beginning a home of her own, carrying the bond you share into it. You are also free to rediscover what brings your own days alive.
+- **Explanation:** You keep going to her room because you miss having your daughter nearby. Her marriage marks the beginning of a home she is building with her husband, and your bond is part of the life she carries forward.
+- **Practise:** When you next visit her room, notice one thing you would enjoy bringing into your own days. Then tell your daughter about it in a warm conversation the next time you speak.
+- **Closing:** Her new home carries your bond into new days.
+
+### 17
+
+**Question:** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- **Hook:** You spent years helping your daughter grow. Now she is discovering a wider world, inviting you to rediscover who you are beyond the role that filled your days.
+- **Explanation:** The house feels silent because your days were woven around her. In five minutes, you hear her voice and glimpse the life she is building. Her discoveries add to your bond. Your days are yours to fill with people and interests that feel like you.
+- **Practise:** Today, choose one small thing you would like your day to hold, and do it for yourself. On your next call, tell your daughter about it and invite her to share something new she is discovering.
+- **Closing:** Her discoveries meet the stories growing in you.
+
+### 10
+
+**Question:** My best friend is getting married and is busy all the time. I miss her and feel left out.
+
+- **Hook:** Your friendship has brought real closeness into both your lives, and now she is stepping into marriage. There is joy in witnessing the life she is building.
+- **Explanation:** You miss her because her attention is so much elsewhere, and feeling left out comes with that change. Her marriage is a new chapter in her life. Your friendship belongs to the story she is carrying into it, and your care for her holds joy in seeing it begin.
+- **Practise:** When you next message her, tell her you miss her and ask when she might have a little time to catch up. Add one warm wish for her wedding, in your own words.
+- **Closing:** Your friendship blesses the life she is building.
+
+## Run t71, 30 December 2026: the same 17 questions with all edits applied
+Model: gpt-6-luna, reasoning medium, one run per question.
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** Your daughter's new home begins with all she carries from you, and this quieter room invites you to meet the parts of yourself ready to live again.
+- **Explanation:** You keep going into her room because you miss her in your everyday home. Her married life brings new routines and discoveries, adding to your bond. Beyond being her parent, you are still a person with loves and interests of your own, ready to rediscover them.
+- **Practise:** When you next go into her room, pause with tenderness for the bond you share, then name one interest or pleasure of your own that you would like to welcome into this new season.
+- **Closing:** Her new home carries your bond into tomorrow.
+
+### 2
+
+**Question:** I have been painting for a year. My family says it is a waste of time and I should do something useful.
+
+- **Hook:** Your family may be looking for something practical, but look how much your year of painting has grown your eye and your own way of bringing beauty to life.
+- **Explanation:** Each time you paint, colors and shapes become a way to give your ideas form. A year of practice holds discoveries you have made through your own attention. Your family may value practical work; your painting is also growing a part of you that brings beauty into the world.
+- **Practise:** At a calm moment, show them one painting. Name one thing you have learned and one effort you value, then tell them how much their appreciation would encourage you as you keep painting.
+- **Closing:** Your brush is making a useful life visible.
+
+### 3
+
+**Question:** I cook for the whole family every day and nobody says a word, but they complain when there is less salt.
+
+- **Hook:** Every day, you feed your family through steady care. Their salt comment is one moment at the table; your daily effort is part of what sustains everyone there.
+- **Explanation:** You prepare food for the whole family day after day, and each meal carries your care into their lives. When their response is a salt complaint, the work behind that meal goes unnamed. Wanting them to notice and appreciate what you give is a real part of this picture too.
+- **Practise:** At the next meal, tell your family, “I cook for all of us every day, and it would mean a lot to hear what you enjoy as well as what needs more salt.” This lets your care and your wish for appreciation both be spoken plainly.
+- **Closing:** Each meal carries your care beyond the kitchen.
+
+### 4
+
+**Question:** My younger colleague got an award for a project that I also worked very hard on.
+
+- **Hook:** Your colleague’s award shines on a project you worked hard to build. Their recognition and your effort both belong in what the project achieved, a shared success worth savoring.
+- **Explanation:** You put real effort into this project, and your colleague is the one receiving the award. That difference matters. The award also points to work you helped bring into the world. Their proud moment and your contribution both belong in the story of what this project achieved.
+- **Practise:** At a natural moment, describe one part you worked hard on and how it helped the project, in a conversation with your manager. Congratulate your colleague too, and let both the achievement and your contribution be seen.
+- **Closing:** This award marks the work you helped bring forward.
+
+### 5
+
+**Question:** I retired from the army last month. At home nobody follows a routine and I keep correcting everyone.
+
+- **Hook:** Your years in the army gave discipline a strong place in your life. Now you can discover who you are beyond the uniform, and share home in a new way.
+- **Explanation:** After a month at home, different rhythms naturally stand out to you. Your discipline and care for things being done well still belong to you. Home also lets you discover each person's ways in ordinary moments, and share your days with them as a family member.
+- **Practise:** At home today, when a correction rises, notice one thing someone is handling well and say so. Then share one routine that helps you feel grounded, as something you want to keep in your day.
+- **Closing:** Your discipline now has new ways to care.
+
+### 6
+
+**Question:** My neighbour bought a new car and I keep comparing it with our old scooter.
+
+- **Hook:** You notice your neighbour's new car, but your scooter is part of your own everyday life, with journeys and use worth appreciating and celebrating too.
+- **Explanation:** A new car may bring your neighbour pleasure, and you can be glad for that. Your scooter is part of your own life, with familiar journeys and the use it gives you. Seeing both widens the view: another person's good news can sit alongside what you already value.
+- **Practise:** When you notice the comparison, take a ride on your scooter and notice one thing it makes possible for you; then wish your neighbour well with the car. Appreciation can hold their good fortune and the everyday life you share with your scooter.
+- **Closing:** Another person's new car can widen what you celebrate.
+
+### 7
+
+**Question:** My mother-in-law keeps telling me how to raise my baby. I feel that nothing I do is right.
+
+- **Hook:** Your mother-in-law may be watching for her way of caring, but you are learning your baby day by day, and that bond is yours to enjoy.
+- **Explanation:** Her advice can leave you feeling that your care is being measured. Your mother-in-law may hope to share what she knows, while your baby is getting to know your voice, touch and way of being there. Your bond grows through the everyday care you give.
+- **Practise:** At a calm moment, appreciate one thing you have learned about your baby and one caring choice you made today. Share it with your mother-in-law, and tell her that hearing what you are doing well would encourage you.
+- **Closing:** Your baby knows your care in everyday moments.
+
+### 8
+
+**Question:** My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.
+
+- **Hook:** Your care for your son's future has helped you look ahead. His wish to make music shows what draws him, and both hopes deserve a place in the conversation.
+- **Explanation:** His wish to make music is a glimpse of the life he wants to shape. Your worry about earning enough carries your care for his future. Under the arguments are two people wanting his life to go well, each looking from a different place.
+- **Practise:** At a calmer moment, tell your son what you hear in his wish to make music, then share plainly what earning enough means to you. Listen to what music gives him, and let the conversation hold his hopes and your care together.
+- **Closing:** Your care and his music belong in one conversation.
+
+### 9
+
+**Question:** I started learning to swim at 40 and the children in my class learn faster than me.
+
+- **Hook:** The children may be learning faster, but you are discovering your own way through water at forty; enjoy each small new thing your body learns.
+- **Explanation:** You have stepped into the pool at forty and begun learning a skill that was new to you. The children’s quicker pace is one part of the class; your own beginning is another, with each lesson bringing the pleasure of discovering what you can learn.
+- **Practise:** After your next lesson, name one thing your body learned and one effort you are glad you made. Share it with someone who will enjoy hearing about your swimming journey.
+- **Closing:** Your pace is part of your swimming story.
+
+### 10
+
+**Question:** My best friend is getting married and is busy all the time. I miss her and feel left out.
+
+- **Hook:** You have been a close part of your friend's life, and now she is stepping into marriage. There is joy in seeing her begin this new chapter.
+- **Explanation:** You miss your easy time together, and feeling left out shows how much this friendship matters. As your friend prepares for marriage, her days are full of new plans. Your bond has its own history, and there is happiness in watching someone you love begin this new chapter.
+- **Practise:** When a quiet moment comes, send her a warm message saying you miss her and would love to share a little time together. You might also ask what part of the wedding she is most excited about, and let her tell you.
+- **Closing:** Your friendship belongs beside her new beginning.
+
+### 11
+
+**Question:** My father wants me to join his shop, but I want to try working in another city first.
+
+- **Hook:** Your wish to work elsewhere shows a life curious about its own possibilities, while your father's shop holds a chance to build something together; both hopes matter.
+- **Explanation:** Trying work in another city is a way to meet new people, learn how you work, and discover what kind of life feels like yours. Your father's wish to bring you into the shop may come from wanting to share something he has built with you.
+- **Practise:** At a calm moment, tell your father what you hope to learn by working in another city, and listen to what joining his shop means to him. Let that conversation help you see the two paths and the care each one carries.
+- **Closing:** Your path can include both curiosity and your father.
+
+### 12
+
+**Question:** One person in my team makes the same mistake again and again, and I lose my patience.
+
+- **Hook:** You and your teammate may share a wish for work the team can trust. Seeing that wish beside the mistake can help your care stay steady.
+- **Explanation:** The repeated mistake tests your patience because dependable work matters to you and the whole team. Your attention comes from wanting the team to rely on its work. Your teammate may want to contribute well too. Reliable work gives the team something to feel good about.
+- **Practise:** At a calm moment, speak with your teammate about the specific mistake and ask what would help them catch it next time. Agree on one check together, holding the shared goal in view.
+- **Closing:** Shared care for good work can steady your team.
+
+### 13
+
+**Question:** I look after my grandmother every day while my cousins only visit on festivals. It feels unfair.
+
+- **Hook:** Your grandmother may have cared for the family for years; now your daily presence is part of her life. Your cousins bring festival visits; you share ordinary days.
+- **Explanation:** Your daily care is part of the bond you share with your grandmother. Her care for the family may have shaped what you give her now. Festival visits are part of the family’s time with her, while the everyday responsibility rests with you.
+- **Practise:** At a calm family moment, tell your cousins what your grandmother’s care involves each week and ask them to take one regular share. Naming what you already give can help make the load visible while honoring the bond you share with her.
+- **Closing:** Your daily care carries a bond worth sharing.
+
+### 14
+
+**Question:** We moved to a new house and my five-year-old cries to go back to the old one.
+
+- **Hook:** The care you give your five-year-old travels with you into this new house, and together you are beginning to make it part of your shared story.
+- **Explanation:** The old house holds the familiar world your child knew, and their tears show how much it mattered. Your care is part of what makes home; each day together in this new house adds another piece to your shared life. Your child brings that bond along as you discover this place.
+- **Practise:** When your child next says they want to go back, sit close and listen to what they miss. Then share one thing you enjoy about the new house, and bring a small familiar ritual from the old home into your days together.
+- **Closing:** Home is the love you carry together.
+
+### 15
+
+**Question:** My husband works late every day and our dinners have become silent.
+
+- **Hook:** You bring a wish for closeness to the table, and your husband is there sharing dinner with you; your lives still meet in this daily moment.
+- **Explanation:** His workday runs late, and your evenings still meet over dinner. You share the meal and a pause in the day. Your wish for conversation shows how much this ordinary time together matters to you, and the table gives that wish a place in your shared life.
+- **Practise:** At your next dinner, offer one small detail from your day and tell him you’d enjoy hearing one from his. Let that simple exchange give the two of you a way back into each other’s evenings.
+- **Closing:** Dinner keeps a place for both your days.
+
+### 16
+
+**Question:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- **Hook:** Your parents may be watching for first place, but look at how much you have learned already, and enjoy the progress your own effort has made.
+- **Explanation:** Each new idea you understand is a small discovery, and your marks show the care you have put into learning. Your parents may be hoping for a secure future for you. Their hopes and your growing knowledge can both be seen, while the joy of learning belongs to you now.
+- **Practise:** After you finish studying today, name one thing you understand better and one effort you feel proud of. At a calm moment, tell your parents that noticing your effort would encourage you. If that feels hard, share it with a trusted adult.
+- **Closing:** Your learning holds more than a place in class.
+
+### 17
+
+**Question:** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- **Hook:** You spent years helping your daughter grow into her own life. Now she is discovering a wider world, and you are free to find what has been waiting in yours.
+- **Explanation:** The five-minute call feels short because you miss having her woven through each day. You still hear a glimpse of the world she is discovering, and her new life adds stories to the bond you share. The quiet also turns you toward a life that belongs to you.
+- **Practise:** Today, choose one thing you have been curious about or would enjoy doing, and give it a small place in your day. On your next call, tell your daughter what you discovered, and invite her to share one new thing from her world.
+- **Closing:** Your own days are yours to discover anew.
+
+## Run t72, 30 December 2026: questions 1, 6, 12 and 16 after the review points
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** Your daughter's new home is the next part of a bond you still carry; this change also invites you to rediscover what brings you alive.
+- **Explanation:** You keep going into her room because it holds the familiar shape of sharing a home. She is beginning a home of her own, and your bond travels with her in all you have shared. Your own days are yours to rediscover, with old interests and new joys finding their place.
+- **Practise:** The next time you find yourself in her room, let a memory of your life together come to mind, then choose something you have been curious to do for yourself and make a small beginning today.
+- **Closing:** Her room holds memories; your own days await discovery.
+
+### 6
+
+**Question:** My neighbour bought a new car and I keep comparing it with our old scooter.
+
+- **Hook:** Your neighbour may be enjoying their new car, and that happiness takes nothing from yours; your old scooter remains part of your own everyday life.
+- **Explanation:** Each time you compare, the car becomes the measure, and the scooter seems to tell a story of having less. Your neighbour's new car may be a source of delight for them. Their delight is theirs to enjoy, while your life has its own value beyond the things you own.
+- **Practise:** When you notice the comparison, pause and wish your neighbour well in their new car. Then name one thing you genuinely value about your own life today, letting their happiness and your own life both come into view.
+- **Closing:** Your scooter marks a life of your own.
+
+### 12
+
+**Question:** One person in my team makes the same mistake again and again, and I lose my patience.
+
+- **Hook:** Your care for the work shows in how closely you notice what needs attention; seeing the pattern clearly can help you and your teammate discover what the work needs.
+- **Explanation:** A repeated mistake may point to a step that is unclear, a missing check, or training that would help. Your teammate may also want to do the work well. Your attention to the pattern can become a shared chance to understand it and make the work clearer for both of you.
+- **Practise:** At a calm moment, name one specific mistake without blame and ask your teammate which part of the process is proving difficult. Listen together for a check or clearer step that would help the next time.
+- **Closing:** A clearer step can bring the whole team forward.
+
+### 16
+
+**Question:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- **Hook:** Your parents may be looking at the place you come in, but your steady study and good marks show how far you have already come. Take pride in that growth.
+- **Explanation:** Every lesson you study adds to what you know, and your good marks show that effort taking shape. There is real satisfaction in seeing yourself learn and grow. Your parents may want a secure, happy future for you, while you are already building your own abilities today.
+- **Practise:** After your next study session, name one thing you learned and one effort you feel proud of. At a calm moment, tell your parents that hearing them notice your effort would encourage you. If saying this feels difficult, share it with a trusted adult.
+- **Closing:** Your learning is growing beyond the class rank.
+
+## Run t73, 30 December 2026: final run of the 17 questions
+Model: gpt-6-luna, reasoning medium, one run per question.
+
+### 1
+
+**Question:** My daughter got married last month and moved to her husband's home. I keep going to her empty room.
+
+- **Hook:** You gave your daughter years of care as she grew; now she is building a married life of her own, and your own life is yours to rediscover too.
+- **Explanation:** You keep returning to her room because it holds the daily closeness you shared as she grew. Now she is building a married life of her own, carrying your bond with her. You are more than the role you lived, and your own life is yours to discover.
+- **Practise:** At your next conversation, tell her one warm memory from her growing-up years and listen as she shares something she is discovering in married life. The two stories belong to the bond you continue to share.
+- **Closing:** The love that raised her travels with her.
+
+### 2
+
+**Question:** I have been painting for a year. My family says it is a waste of time and I should do something useful.
+
+- **Hook:** Your family may be looking for a practical result, but a year of painting has already grown your eye, patience and skill. Take pride in that.
+- **Explanation:** Painting lets you explore color, shape and what you want to express. Each time you return to it, you build skill and give form to your own way of seeing. Your family may be hoping you build a practical future too; your creative growth belongs in a useful life.
+- **Practise:** After your next painting session, notice one thing your eye or hand has learned and one effort you value. At a calm moment, tell your family that their interest and appreciation would encourage you as you keep learning.
+- **Closing:** Your paintings give usefulness a shape of their own.
+
+### 3
+
+**Question:** I cook for the whole family every day and nobody says a word, but they complain when there is less salt.
+
+- **Hook:** Each day, you turn your time and effort into food for your family; that steady care nourishes them, and you deserve to see its value too.
+- **Explanation:** Cooking for everyone each day is real work and a daily way you care for them. When nobody comments until the salt is low, it makes that care feel unseen. The meal still carries your effort and feeds your family; your wish for warm acknowledgment matters too.
+- **Practise:** At a calm moment, tell them plainly, “I cook for everyone each day, and I feel unseen when the only comment is about salt. It would mean a lot to hear what you enjoy about the meals too.” Let your care and your need for acknowledgment both be heard.
+- **Closing:** Your care belongs at this table, too.
+
+### 4
+
+**Question:** My younger colleague got an award for a project that I also worked very hard on.
+
+- **Hook:** You helped carry this project forward, and your colleague’s award marks a bright moment in its story; your own effort belongs in that story too.
+- **Explanation:** The award gives your colleague's achievement a public moment. You worked hard on the same project, and that effort is part of what you brought to it. Their recognition is worth appreciating, and your own contribution deserves its honest name.
+- **Practise:** At a natural moment, congratulate your colleague on the award, then tell your manager which part you worked hard on and ask how that contribution can be acknowledged. Their good news and your clear self-advocacy belong together.
+- **Closing:** Their award shines, and your work deserves recognition.
+
+### 5
+
+**Question:** I retired from the army last month. At home nobody follows a routine and I keep correcting everyone.
+
+- **Hook:** You have carried discipline and care through your army service; this new chapter invites you to discover how those strengths can serve a home with its own rhythms.
+- **Explanation:** Retirement has changed the shape of your days after army service. At home, your eye for routine meets the ways each person moves through the day. Your steadiness belongs here, alongside discovering who you are beyond service and enjoying family life in its own rhythm.
+- **Practise:** At a relaxed moment today, ask one person at home what part of their day they enjoy doing their own way, and listen with curiosity before correcting. Notice what you learn about them and about the kind of companionship you want in this chapter.
+- **Closing:** Your next chapter has rhythms worth discovering together.
+
+### 6
+
+**Question:** My neighbour bought a new car and I keep comparing it with our old scooter.
+
+- **Hook:** Your neighbour’s new car brings them real happiness, and your own scooter has a place in your life; both kinds of good belong in the picture.
+- **Explanation:** Your neighbour’s new car is a happy moment for them. Your scooter is your own ride, part of your everyday life. Their excitement is something to share, while you notice the practical help your scooter brings. Another person’s good fortune sits beside the value of your own life.
+- **Practise:** Next time you see the car, wish your neighbour well, then notice one useful thing your scooter helps you do. Let their excitement be theirs to enjoy, while you appreciate what your own ride brings to your day.
+- **Closing:** Your neighbour’s joy and your ride each have value.
+
+### 7
+
+**Question:** My mother-in-law keeps telling me how to raise my baby. I feel that nothing I do is right.
+
+- **Hook:** When she gives advice, your mother-in-law may be looking for ways to help your baby thrive, but you are learning your baby's cues each day; cherish that growing bond.
+- **Explanation:** As you care for your baby day by day, you are learning this little person through your own closeness and attention. Your mother-in-law may be offering advice because she wants the baby well. Her experience can sit beside your growing knowledge, while your bond is yours to build.
+- **Practise:** At a calm moment, share one thing you've learned about your baby and tell your mother-in-law that her encouragement of your care would mean a lot. Notice how your own attention is helping you know this little person.
+- **Closing:** Your care is becoming a language your baby knows.
+
+### 8
+
+**Question:** My son wants to be a musician. I am scared he will not earn enough, and we keep fighting about it.
+
+- **Hook:** Your care reaches toward your son's security, while his wish to make music reaches toward a life shaped by what matters to him; both hopes deserve a hearing.
+- **Explanation:** His wish shows how much music matters to him; your worry shows how much you want him to be secure. Music holds the joy of creating and sharing something meaningful, while the question of earning deserves an honest place in your conversations.
+- **Practise:** At a calmer moment, invite him to tell you what becoming a musician means to him, then share the security you hope for him. Listen for what you may not yet know about the future he imagines.
+- **Closing:** Hear the future in the music he loves.
+
+### 9
+
+**Question:** I started learning to swim at 40 and the children in my class learn faster than me.
+
+- **Hook:** You may notice the children learning faster, but you have begun something new at forty; enjoy each small skill your own body is discovering in the water.
+- **Explanation:** Learning to swim at forty is a new experience you chose for yourself. Each time you enter the water, you meet a skill that was once unfamiliar and feel it becoming more yours. The children's pace is theirs; your growing ability belongs to you.
+- **Practise:** After your next class, notice one swimming skill that feels more familiar than it did at the start, and give yourself credit for showing up to learn. Let that be your measure for the day, alongside the children's different pace.
+- **Closing:** The pool is teaching you at your own pace.
+
+### 10
+
+**Question:** My best friend is getting married and is busy all the time. I miss her and feel left out.
+
+- **Hook:** The friendship you have nurtured holds so much care, and now your friend is beginning married life; there is joy in witnessing someone dear step into a new chapter.
+- **Explanation:** You miss her because your friendship has been part of your everyday life. As she gets ready for marriage, you are seeing her step into a new chapter. The care and memories you share are part of this bond, while her happiness gives you something beautiful to witness.
+- **Practise:** When you next message her, tell her warmly that you miss her and that you are happy for her. Share one small memory you love, and enjoy letting your affection reach her amid all the wedding busyness.
+- **Closing:** Her new beginning joins the friendship you cherish.
+
+### 11
+
+**Question:** My father wants me to join his shop, but I want to try working in another city first.
+
+- **Hook:** Your father is offering you a place beside him, and you are ready to discover what you can do elsewhere. Both hopes matter as you choose your first steps.
+- **Explanation:** A job in another city would bring new people, new skills and a clearer sense of what work suits you. Your father's shop may hold care and a future he hopes to share. You can cherish your bond and still discover your own direction.
+- **Practise:** Choose a calm moment to tell your father what you hope to learn by working in another city, and listen to what joining the shop means to him. Let the conversation show you both hopes clearly.
+- **Closing:** Your next chapter can begin beyond the shop.
+
+### 12
+
+**Question:** One person in my team makes the same mistake again and again, and I lose my patience.
+
+- **Hook:** You care about dependable work, and your teammate may want that too. Looking together at how the work is done can bring clarity to both of you.
+- **Explanation:** When a mistake repeats, it may point to unclear steps, a missing check, or training that needs support. That is something to understand together. Your frustration comes from caring about dependable work, and your teammate may also be making an effort. Seeing both gives you a clearer view.
+- **Practise:** At a calm moment, sit with your teammate and walk through one recent task together. Name the result you both want, then ask which step or check would make it easier to get right next time.
+- **Closing:** A repeated mistake may reveal a clearer shared path.
+
+### 13
+
+**Question:** I look after my grandmother every day while my cousins only visit on festivals. It feels unfair.
+
+- **Hook:** Each day, your care gives your grandmother the comfort of your presence; the ordinary moments you share are building a closeness that belongs to both of you.
+- **Explanation:** The daily care is real work, and the unequal share feels unfair. Your grandmother's days include the care you give, while the bond between you grows through that steady presence. Your time and energy matter in this family too.
+- **Practise:** At a calm moment, tell your cousins that caring every day feels uneven, then ask them to take on one specific task or visit. Name what would help your grandmother and give your own time and energy a place in the conversation.
+- **Closing:** Your care is a bond, and your time matters.
+
+### 14
+
+**Question:** We moved to a new house and my five-year-old cries to go back to the old one.
+
+- **Hook:** Your five-year-old is showing how much the old home mattered, and your loving presence can help this new house become a place of shared discoveries.
+- **Explanation:** Your child cries to go back because the old house is familiar and dear. Their words show how much of their little world lived there. As you share this new place, the two of you are beginning a fresh part of your family story, with your closeness coming along.
+- **Practise:** When your child next says they want the old house, sit close and let them tell you what they miss. Then choose together one familiar object to place in the new home, giving a piece of their old world a welcome place here.
+- **Closing:** Your family’s story now has another home.
+
+### 15
+
+**Question:** My husband works late every day and our dinners have become silent.
+
+- **Hook:** You want more than a meal beside your husband; you want the small stories and warmth that make an ordinary evening feel shared and bring you close.
+- **Explanation:** Your wish for conversation shows how much you value being part of each other’s ordinary days. Dinner gives you a shared moment, and the stories, questions and small laughs you hope to exchange are part of the closeness you cherish.
+- **Practise:** At a calm moment, tell him one small thing from your day and say you miss hearing his, then suggest choosing an evening when you can share dinner without rushing, when his work allows.
+- **Closing:** A shared dinner begins with one story offered warmly.
+
+### 16
+
+**Question:** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- **Hook:** Your parents may be looking at the place you could reach, but you have already come far through your own effort. Let yourself take pride in that growth.
+- **Explanation:** Every good mark carries the hours you gave, and each new thing you understand is yours to keep. Your parents may be hoping your hard work will give you a happy future. The learning itself is already helping you discover what you can do.
+- **Practise:** After studying today, notice one thing you understand better and one effort you feel good about. At a calm moment, tell your parents that their appreciation would encourage you. If saying it feels hard, share it with a trusted adult.
+- **Closing:** Your learning holds more than a place in class.
+
+### 17
+
+**Question:** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- **Hook:** You helped your daughter find her way into the world; now, as she builds a life of her own, you can rediscover what has always been yours.
+- **Explanation:** A short call gives you a glimpse of the world she is making, and the quiet afterward shows how much you shared. As she grows into her own life, there are interests and experiences of your own to rediscover, alongside the bond and memories you cherish.
+- **Practise:** Choose one interest or new experience that draws you, and give it a place in your week. When you next speak, tell your daughter what you discovered and enjoy hearing one discovery from her.
+- **Closing:** Your days hold new discoveries that belong to you.
