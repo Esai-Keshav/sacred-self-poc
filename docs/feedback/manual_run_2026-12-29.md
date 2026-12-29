@@ -794,3 +794,351 @@ my mother and father are always fighting. they make simple things into a big fig
 - expanded: When small things turn into arguments, home can feel unsettled. Your care for each parent can sit alongside your need for calm and support. Your parents can work through their disagreements, while you receive comfort from people who care about you.
 - practise: Please tell a trusted adult what the fights are like and how scared you feel; they can stay with you and help. Are you safe right now? Has either parent hurt or threatened you, or broken things during a fight?
 - closing: Your care and your need for calm both belong.
+
+## Betrayal and money again (t60)
+
+**betray:** My closest friend told others something I had shared only with her. Now everyone at work knows.
+
+- hook: You brought sincere care to a friendship you treasured; your capacity for closeness is yours, and this moment invites you to choose where your trust is held with care.
+- expanded: The closeness you built came from your willingness to be real with someone. That warmth and your good sense are part of you. Your friend may have wanted connection in sharing; a clear conversation can show what trust and privacy need between you now.
+- practise: At a quiet moment, tell your friend what you want them to understand: you trusted them and need private things kept private. Notice one way you have shown care in this friendship and one quality you value in yourself; choose what you share next at your own pace.
+- closing: Your trust grows best where care holds it gently.
+
+**debt:** I have loans on three cards and my salary is gone by the tenth of every month. I hide it from my family.
+
+- hook: You have named the strain instead of keeping it entirely hidden; that honesty opens a way to meet the numbers with support and make room for steadier days.
+- expanded: The three balances and salary squeeze are real. Listing each balance, interest rate, due date and essential expense can make the picture clearer. Your family may want to face this with you, and a nonprofit credit counselor can help map options.
+- practise: Choose a calm moment to write down each card's balance, rate and due date, alongside essentials. Notice one way you have kept things going. Then consider telling one trusted family member and contacting a nonprofit credit counselor to review workable next steps.
+- closing: Clear numbers can open a steadier path forward.
+
+## All 21 client questions, current prompt (t61)
+
+**1.** i am currently studying B.ed. In my final semester. i asked my husband if we can keep a maid for domestic help so that i can concentrate on my exams.. but he is not agreeing. how much ever i step up at home, he keeps pointing out mistakes like table is not clean, sofa is not clean.. he will tell he will offer help but while offering it he will constantly scold.. like while washing vessels he will shout why soo many vessels.. those vessels are used for basic cooking
+
+- hook: Your husband may be looking for a tidy home, but you are nearing the end of your B.Ed; let yourself feel the strength of all you’ve carried.
+- expanded: Your final semester brings you close to completing your B.Ed. You are building a future while keeping everyday life moving. Meals and home care are real work. His wish for a tidy home may matter to him, and your study time matters too; help supports you best with respect.
+- practise: After your next study session, name one thing you learned and one effort you made. At a calm moment, tell your husband, “Your appreciation encourages me; I’m working toward my exams, and I’d like us to agree on help that protects study time.”
+- closing: A home can hold both care and your becoming.
+
+**2.** None in my office team have the will to earn and grow.. they are too comfortable to take up any task.. they lack the fire to grow.. i am finding it hard to persuade them.. they are not matching my speed
+
+- hook: Your drive to build and grow brings real energy to your work; leadership now means making a clear path others can choose to join, at their pace.
+- expanded: Your wish to earn and grow shows the effort you are ready to make. Teammates may have different aims or need clearer ownership. Name the work, outcome and support, then notice who steps forward. Their choices can guide how you lead and where you invest your energy.
+- practise: At your next team check-in, name one shared goal, the task and outcome each person owns, and what support is available. Invite each teammate to say what they can take on. Notice their response without carrying everyone else's ambition for them.
+- closing: Lead with your fire; let choices show the way.
+
+**3.** My sister and I work together and clash about everything. We do things so differently.
+
+- hook: You and your sister bring two ways of seeing to work you share; that range gives you more to notice, and room to value each other's strengths.
+- expanded: Your shared work gives those differences somewhere meaningful to meet. Each of you notices and approaches things in your own way, bringing a wider view to the work. Your bond as sisters lives alongside your work, giving you room to learn how each other's strengths can serve what you build together.
+- practise: At a natural pause, name one thing you value in your sister's way of working, then share one thing you see differently. Choose a task you both handle and agree on one small way to combine your approaches.
+- closing: Different ways can widen the work you share.
+
+**4.** My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+
+- hook: Your little one is growing at their own pace, and you are meeting them through long evenings; your motherhood is already alive in that steady care.
+- expanded: A bedtime after midnight can make the evening feel endless, especially while your husband is working late. Your little one has you there through these hours, and each small moment of comfort, play, or closeness is part of the bond you are building together.
+- practise: At bedtime tonight, notice one small moment of closeness or care between you and your child. Let yourself take in one thing you gave them today, too. When your husband is home, share one moment from your child’s evening that you enjoyed.
+- closing: Your care is already shaping these long evenings.
+
+**5.** My discipline always is shaken by my sickness. When I pick the momentum, I suddenly fall sick and loose the practice for 2 weeks. after that it is again difficult to the rhythm
+
+- hook: Your commitment is already alive in the way you return. Let your practice find a rhythm with room for recovery, and enjoy the steadiness you are learning.
+- expanded: The care that lets your body recover belongs inside your practice too. Each time you return, you bring your commitment with you. A gentler rhythm makes room for your health and the joy of doing what matters to you. Follow medical advice when you are sick.
+- practise: At your next natural pause, notice one effort you have already made and appreciate the care your body needs today. When you feel ready, begin with a small version of your practice; follow medical advice while you recover, and let the rhythm build gradually.
+- closing: Recovery belongs to the rhythm you are building.
+
+**6.** I am currently not having clarity in life. With AI now, my job is at stake. i dont know anything else. I have family responsibilities. How am i going to face life. having sleepless nights
+
+- hook: Your family matters deeply, and this changing moment calls on your capacity to learn. Value what your work has taught you, then meet the next possibility with curiosity.
+- expanded: AI may change parts of your work, and the uncertainty is real. Your experience holds ways of learning, solving problems and caring for people; these can travel into new work. Your care for your family matters, and there is meaning in meeting this moment one step at a time.
+- practise: In daylight, name the tasks you do at work and the skills each uses. Ask one trusted person how AI is changing your field, then choose one small learning step. If sleepless nights continue, speak with a health professional.
+- closing: Your life holds more than one way forward.
+
+**7.** If I die who will take care of my family? that is my responsibility right..
+
+- hook: Your care for your family is real, and the love you share is real too; your place with them reaches beyond what you provide each day.
+- expanded: Your question comes from how much you care. The work you do matters, and your family’s bond with you is more than practical support. Care moves between people, and your presence, affection, memories and shared moments matter in ways no list of duties can measure.
+- practise: Today, name one way you care for your family and one way someone in your family cares for you. At a calm moment, tell someone you trust this worry and talk together about practical support and plans.
+- closing: Your care and theirs grow together every day.
+
+**8.** there is too much office politics. I am unable to survive. at the same time i should stick around as I cant afford to loose my job.
+
+- hook: You are finding your way through a difficult workplace while protecting the livelihood you need; colleagues may be seeking recognition too, and your choices can stay your own.
+- expanded: Office politics may hold many people’s fears, hopes for recognition and worries about being heard. Seeing that wider human picture can help you meet colleagues without joining every conflict. Your livelihood matters; let your work reflect your values while you protect your boundaries and keep practical options in view.
+- practise: At work, choose one steady action that reflects your values, and keep a record of your contributions. Notice what helps you do your job safely and calmly. In your own time, quietly explore options that could protect your income if circumstances change.
+- closing: Keep your livelihood in view, with your values intact.
+
+**9.** I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.
+
+- hook: Your wish for closeness shows the care you bring to this marriage; there is joy in discovering the small moments when you and your husband are truly together.
+- expanded: Shared attention can make ordinary time at home feel warm: a conversation, a laugh, or simply being present together. Your wish for that closeness matters, and your husband may have his own needs too. There is room in this picture for both of you.
+- practise: At a calm moment, tell him how much you enjoy feeling fully together, and suggest a time you’d love to share a conversation or meal with phones set aside. Notice one moment of warmth between you today, and let yourself take it in.
+- closing: Shared attention gives ordinary time a warmer shape.
+
+**10.** When I am pumped up with full energy to do a task but my team keeps this as the last priority or low in priority.. how do I handle it? what am I missing?
+
+- hook: Your energy shows how much this task matters to you; your team may be weighing other needs. Bring both views together, and make its value visible.
+- expanded: Your drive is something valuable: it can help the work move. The team's lower priority may come from deadlines, dependencies, or a different sense of impact. Understanding what they are balancing can show whether the task needs a clearer purpose, a better time, or shared agreement.
+- practise: At your next check-in, explain the outcome you hope this task will create and ask what is taking priority, including any dependencies or risks. Then agree on a next step or a time to revisit it, so your energy meets the team's real constraints.
+- closing: Your energy makes room for shared direction.
+
+**11.** When a child does a mistake, the mother shouts and corrects .. at that time the father shourts at the mother saying, correct with love- dont correct by shouting.. at that time the child gets angry at the father saying, dont shout at mother - let her correct me. and the child is sad that mother and father are not happy at thaat moment.. it becomes a vicious circle. how to fix this?
+
+- hook: Your child longs for both of you to be happy; that love can help you pause, guide the mistake together, and keep adult disagreement with the adults.
+- expanded: The mother may be trying to teach; the father may want it gentler. When he shouts at her, attention moves from the mistake to their clash, and the child feels caught between two people they love. A calm repair can remind the child they belong with both.
+- practise: Agree privately that one parent gives the correction while the other supports calmly; save disagreements for later. If voices rise, pause, then tell the child together, “We’re handling our disagreement. You’re loved, and we’ll help you learn from the mistake.”
+- closing: A mistake can become learning while love stays steady.
+
+**12.** my mother and father are always fighting. they make simple things into a big fight.. i feel sad and scared
+
+- hook: You deserve to feel safe at home. Your parents’ fighting is not your fault, and you don’t have to handle it alone.
+- expanded: Please tell someone you trust what’s happening and how scared you feel, and stay with them or go somewhere safer if you can. If anyone is in immediate danger, contact local emergency services. Your safety comes first.
+- practise: Are you safe right now? Do their fights include hitting, threats, breaking things, or fear that someone may be hurt? If yes, move near someone you trust and tell them plainly what is happening.
+- closing: You deserve a home where you feel safe.
+
+**13.** too many things happening tomorrow. I have a job interview, my parents are visiting.. i have to prepare for the interview, pick up my parents and cook their meals and my parents will ask too many questions which i wont feel like answering.. i get irritated
+
+- hook: Your parents may be hoping to feel close through their questions, but you’re also preparing for a new possibility—take a moment to feel the promise in that step.
+- expanded: Your interview is a step toward a possibility you care about, and your preparation is already movement toward it. Your parents’ visit may be their way of sharing in your life. Tomorrow holds both connection and your own hopes; give each some room in a way that fits.
+- practise: Tonight, choose the interview preparation that matters most and settle on a simple meal or pickup plan, so the day has shape. When questions come, answer what feels comfortable and tell your parents their patience would help you focus. Notice the care you’re giving your future.
+- closing: Tomorrow holds welcome alongside the future you’re preparing.
+
+**14.** i am not liking my current job. nor have i discovered any other interest or know any thing else .. i am stuck
+
+- hook: Your unease is a first clue about what matters to you. Curiosity starts in noticing which tasks, people, or moments leave you feeling more alive.
+- expanded: Your current job is one part of your life, and your honest response to it is useful information. You are already noticing what feels heavy. Small experiments—different tasks, conversations, or learning something briefly—can reveal what interests you, while you keep practical needs in view.
+- practise: This week, note one part of work you disliked and one task or moment that felt easier or more engaging. Choose one low-cost thing to explore for twenty minutes: a conversation, a short lesson, or a task that sparks curiosity.
+- closing: Small clues point toward work that feels more yours.
+
+**15.** this week there is too much work load in office and at home. but the men at home are beautifully steppingup to help. but i am feeling guilty that i am unable to support at home.. i feel like questioning the nature of my life
+
+- hook: The care you have given belongs in this home too; this week, your family is carrying things together, and you are still part of that closeness.
+- expanded: The men at home stepping in shows your family making room for each other's changing capacity. There is warmth in seeing care move both ways and letting yourself receive it. Your life holds more than this week's tasks; your presence and connection belong here too.
+- practise: At the end of one workday, notice one thing you carried through and one way the men at home cared for the household. Let yourself enjoy their teamwork, and receive their help as part of your shared life.
+- closing: Care is moving through your whole family.
+
+**16.** give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly
+
+- hook: Your child may be seeking the comfort of your closeness, but your care is already building a bond worth noticing, where closeness and clear limits can grow together.
+- expanded: Your child's reaching may be a wish for connection; the time you give feeds a bond between you. There is joy in being someone they turn toward, and your need for space belongs in that bond too. Clear, kind limits help them know when you're available and what comes next.
+- practise: At a calm moment, offer a short, clear stretch of undivided time, then say what you'll do next and when you can reconnect. Keep that promise, and notice your own care and any moment your child waits.
+- closing: Your care makes room for connection and limits.
+
+**17.** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- hook: Your parents may be watching the rank ahead, while you have already learned so much and earned good marks. Let yourself take joy in how far you've come.
+- expanded: Every new thing you understand is part of your own growth, and your good marks show how much effort you have given. There is joy in discovering what you can do. Your parents may be hoping their expectations will help your future go well.
+- practise: After studying today, pause over one thing you learned and one effort you made; let yourself enjoy both. At a calm moment, tell your parents that hearing what they appreciate would encourage you. If saying this feels hard, talk with a trusted adult.
+- closing: Your learning holds joy beyond the place you rank.
+
+**18.** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- hook: You have helped your daughter grow brave enough to explore a world of her own; now this quieter season is opening space for you to meet yourself again.
+- expanded: Your daughter is discovering new places, ideas and parts of herself, and your years of love helped her reach this moment. The quiet at home also leaves room for you to return to interests, friendships and small discoveries that belong to you. Two lives are opening in different ways.
+- practise: This week, choose one small thing that feels like yours—an old interest, a walk, or a conversation with a friend. Before your next call, notice one thing you have enjoyed; share it with your daughter, and invite her to tell you one new discovery.
+- closing: Her new world and yours are both unfolding.
+
+**19.** My father is 78 and asks me the same question ten times a day. I snap at him and then I feel terrible. I work from home and I am tired.
+
+- hook: The care you give your father is real, and so is the work you carry. Your bond includes his reaching for you and your need for room to rest.
+- expanded: Your father brings the question to you while you carry work and fatigue. Care is present in this bond, even when your voice gets sharp. Repetition can have health causes; tell his doctor and ask for an assessment, especially if it is new or worsening.
+- practise: At a natural pause, notice one way you cared for him and one sign your energy needs a break. Try writing a clear answer where he can see it, and protect a small block for work or rest. Arrange a medical check-in about the repeated questions.
+- closing: Care can include a repeated answer and a pause.
+
+**20.** I failed my CA exam for the second time. My parents spent so much money on me. I can't look at their faces. All my friends have cleared it.
+
+- hook: Your care for your parents is clear; their support brought you here, and two attempts give you real information to shape a path for your future from here.
+- expanded: Your friends have reached a milestone; your route now holds lessons from two attempts and choices about what follows. Your parents’ spending is support placed behind your future, and your worry shows how much you care. That bond can accompany an honest look at the result and next options.
+- practise: When you feel ready, tell your parents, “I’m hurting and worried about the money you spent.” Name one effort you made and one thing you learned; then ask to review the result, costs and next options together.
+- closing: Your path carries their support beyond this result.
+
+**21.** My son is 16 and stopped talking to me properly. He answers in one word and shuts his door. I keep asking what I did wrong, and I feel like a failure as a mother.
+
+- hook: You have given your son years of care and closeness; now he is growing a more private world, and you are learning a new way to meet him.
+- expanded: At sixteen, short answers and a closed door may be his way of making room for his own thoughts. Your care still shapes the home he returns to. There is joy in seeing him grow, and discovering closeness built on welcome, patience, and room for both of you.
+- practise: At a calm moment, tell him you enjoy seeing him grow and that you’re here when he wants to talk. Then let a small exchange be enough today; notice one thing you appreciate about him without asking him to explain himself.
+- closing: His growing space still holds your steady love.
+
+## All 21 client questions, after four more fixes (t62)
+
+**1.** i am currently studying B.ed. In my final semester. i asked my husband if we can keep a maid for domestic help so that i can concentrate on my exams.. but he is not agreeing. how much ever i step up at home, he keeps pointing out mistakes like table is not clean, sofa is not clean.. he will tell he will offer help but while offering it he will constantly scold.. like while washing vessels he will shout why soo many vessels.. those vessels are used for basic cooking
+
+- hook: You are carrying your B.Ed. toward its finish while tending daily life at home; enjoy the commitment and learning you have already brought into this season.
+- expanded: Your final semester brings the joy of seeing your effort move you toward your B.Ed. qualification. The care you give at home matters too. Your husband's offer to wash vessels shows some willingness to share; he may value a tidy home, though scolding makes that help hard to receive.
+- practise: Before your next study session, notice one thing you have learned and one way you have cared for home. At a calm moment, tell your husband, “I value your help; encouragement while I prepare for exams would mean a lot,” and discuss what support can make study time possible.
+- closing: Your learning is also part of caring for home.
+
+**2.** None in my office team have the will to earn and grow.. they are too comfortable to take up any task.. they lack the fire to grow.. i am finding it hard to persuade them.. they are not matching my speed
+
+- hook: You are looking for a team that shares your hunger to grow, and there is more to discover in what each person values and can bring.
+- expanded: Your wish to earn and grow comes from seeing possibility and wanting to move towards it. The people around you may be moved by different hopes, strengths or measures of progress. There is meaning in what a team can build when those differences have room.
+- practise: In your next team conversation, name one piece of progress you value and one effort you brought to it. Invite each person to share what growth matters to them, agree on a clear next contribution, and notice the different strengths brought to it.
+- closing: A shared destination can welcome more than one pace.
+
+**3.** My sister and I work together and clash about everything. We do things so differently.
+
+- hook: You and your sister each bring a distinct way of seeing the work. Together, those differences hold more possibilities than either approach could hold alone.
+- expanded: You each see the work through a different lens, and that brings more ideas, skills and care into what you build together. Your sister may want the work done well, as you do; her way may reveal something useful, while yours brings its own strengths.
+- practise: At a natural moment, notice what matters to you in your way of doing the work. Then ask your sister what matters to her, and name one strength you see in her approach. Share what you value in your own, too.
+- closing: Your two ways can widen what this work becomes.
+
+**4.** My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+
+- hook: You may be measuring your motherhood by the hour your toddler sleeps, but your care is already helping them grow; enjoy the closeness you share each day.
+- expanded: Your evenings hold more than the wait for sleep: small comforts, discoveries and the familiar warmth of being together are part of your toddler’s world. With your husband working late, you carry much of this stretch, and the closeness you build is part of your child’s growing world.
+- practise: At a natural quiet moment tomorrow, notice one small way your toddler is growing and one way you cared for them through the evening. Take in the closeness you share; it is part of the mothering you are already doing.
+- closing: Your evenings hold a closeness beyond the clock.
+
+**5.** My discipline always is shaken by my sickness. When I pick the momentum, I suddenly fall sick and loose the practice for 2 weeks. after that it is again difficult to the rhythm
+
+- hook: You keep returning to something that matters to you; there is steadiness in that. Take heart in how your commitment keeps finding its way back.
+- expanded: Your practice lives in the rhythm you build, the care that lets you recover, and the wish that brings you back. Each return reconnects you with your commitment; there is quiet joy in seeing how it stays present through changing health.
+- practise: When you feel ready after illness, choose a gentle first step that fits your energy and enjoy beginning again. Notice the care you gave your body and the effort you made. If sickness keeps returning, check in with a health professional.
+- closing: Your rhythm includes every gentle return to practice.
+
+**6.** I am currently not having clarity in life. With AI now, my job is at stake. i dont know anything else. I have family responsibilities. How am i going to face life. having sleepless nights
+
+- hook: Your work has grown abilities that belong to you wherever work changes; there is room to discover how those strengths can serve your family and your own next chapter.
+- expanded: AI is changing work, and uncertainty around your job weighs heavily when your family depends on you. Yet the work you have done has already built experience, judgment and ways of solving problems. These are part of you; they can travel with you as new paths become clearer.
+- practise: At a natural pause today, name one skill your work has strengthened and one way you have cared for your family. If sleepless nights continue, speak with a health professional, and consider talking with someone you trust about work options.
+- closing: Your work is one chapter; your abilities travel.
+
+**7.** If I die who will take care of my family? that is my responsibility right..
+
+- hook: Your family matters deeply to you; the care you give is part of your love, and that love is already woven into the life you share.
+- expanded: Your care is one real part of your family's life, carried in the ways you show up for them. Family life also holds each person's own strengths and the connections between you. Your wish to protect them comes from love, and there is tenderness in caring together.
+- practise: When this fear comes up, name one way you care for your family today and one thing you value in the life you share. At a calm moment, talk with someone you trust about the weight of feeling solely responsible, and what support or planning would help.
+- closing: Your love is part of their care, today.
+
+**8.** there is too much office politics. I am unable to survive. at the same time i should stick around as I cant afford to loose my job.
+
+- hook: Your care for doing honest work is still yours in this crowded workplace; notice the steadiness you bring, while others carry their own hopes and fears.
+- expanded: Office politics can stir many needs for recognition, security and influence. You are holding on to your livelihood while trying to work with integrity; that care matters. Your colleagues, too, may be carrying worries and hopes. In that wider view, your own goodness has room to remain at the centre.
+- practise: At the end of a workday, name one thing you handled with care and one skill your work is growing. Keep a clear record of your contributions, stay out of gossip where you can, and quietly learn what options could protect your livelihood.
+- closing: Your honest work still holds its own meaning.
+
+**9.** I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.
+
+- hook: You want to feel your husband with you at home; beneath that wish is your care for the life you share and the closeness you hope to grow together.
+- expanded: Your anger points to how much his presence matters to you. The phone may be his way of resting or keeping in touch, while you are longing for shared attention. There is a real relationship here, with two people whose needs and ways of unwinding deserve to be understood.
+- practise: At a calm moment, name one part of being together you miss and invite him to choose a phone-free time that suits you both. When he is home, notice one small moment of connection already there, and tell him what you appreciated.
+- closing: Your wish for closeness can shape time together.
+
+**10.** When I am pumped up with full energy to do a task but my team keeps this as the last priority or low in priority.. how do I handle it? what am I missing?
+
+- hook: Your energy shows how much you want to contribute; your team may be carrying other needs too, and there’s value in finding where both can meet.
+- expanded: Your eagerness brings momentum and care to this work. Your team may be weighing deadlines, dependencies, capacity, or a different sense of urgency. Seeing those needs beside your own can bring clarity and shared purpose, while your energy finds where it can help most.
+- practise: At a calm moment, name the outcome and timing you’re aiming for, then ask what your team is prioritizing and what would need to shift for this task to move up. Agree on a next check-in or a useful contribution meanwhile.
+- closing: Shared priorities can give your energy a clearer path.
+
+**11.** When a child does a mistake, the mother shouts and corrects .. at that time the father shourts at the mother saying, correct with love- dont correct by shouting.. at that time the child gets angry at the father saying, dont shout at mother - let her correct me. and the child is sad that mother and father are not happy at thaat moment.. it becomes a vicious circle. how to fix this?
+
+- hook: There is care here: the mother is guiding, the father asks for gentleness, and the child wants both parents close, all in the very same moment.
+- expanded: The child’s sadness shows how deeply they want both parents close. The mother may be trying to guide; the father may be trying to protect gentleness; the child is defending them both. When correction turns into parents shouting at each other, that care gets lost in the noise.
+- practise: At a calm time, agree that one parent will correct the mistake in a steady voice while the other waits and speaks privately later. Tell the child together that the disagreement is for the adults to handle, and they are loved by both.
+- closing: A mistake can teach without dividing the family.
+
+**12.** my mother and father are always fighting. they make simple things into a big fight.. i feel sad and scared
+
+- hook: Your wish for peace shows that you care about your family, and your own need for calm matters just as much. Safe moments hold warmth for you.
+- expanded: Your parents’ disagreements are theirs to work through. You are their child, and your care for them belongs beside your need for calm. There is joy in small safe moments and in being with someone who listens and helps you feel settled.
+- practise: Are you safe right now? When things are calm, tell a trusted adult, such as a relative or teacher, that their fights leave you sad and scared, and ask them to help you feel safe.
+- closing: Your calm and happiness belong in this family too.
+
+**13.** too many things happening tomorrow. I have a job interview, my parents are visiting.. i have to prepare for the interview, pick up my parents and cook their meals and my parents will ask too many questions which i wont feel like answering.. i get irritated
+
+- hook: You are making room for a chance to grow in your work and for your parents to be near you; both matter, and your care has limits too.
+- expanded: Your interview is a chance to bring your abilities forward, and welcoming your parents and cooking carry your care into the day. Their questions may come from wanting to feel close. There is joy in these bonds, alongside your own hopes and the focus your future deserves.
+- practise: Before tomorrow fills up, name the interview preparation that matters most and make one simple meal plan. When questions come, you might warmly say, “Your interest means a lot; I’m keeping my attention on the interview today.” Notice the care you give and the chance you’re preparing for.
+- closing: Tomorrow holds both a future step and family care.
+
+**14.** i am not liking my current job. nor have i discovered any other interest or know any thing else .. i am stuck
+
+- hook: Your life is wider than this job, and parts of you are still waiting to be discovered. This uncertain stretch is opening space to meet them.
+- expanded: Your job is one part of a life still unfolding. Interests, strengths and ways of contributing are waiting to be discovered. This unsettled feeling is turning your attention toward what matters to you, and ordinary moments bring those parts into view.
+- practise: After work today, notice one thing you handled with care and one moment, in or beyond work, that stirred curiosity. Give that curiosity room through a small activity, simply to notice how it feels.
+- closing: Your next direction begins with what draws you.
+
+**15.** this week there is too much work load in office and at home. but the men at home are beautifully steppingup to help. but i am feeling guilty that i am unable to support at home.. i feel like questioning the nature of my life
+
+- hook: You are part of a home where care is being shared; the men are stepping in, and their help is reaching you too. There is joy here.
+- expanded: Your week holds your effort at work, and the men stepping in at home. Their help brings the warmth of being cared for; your presence and what you bring are part of family life too. Care is moving among you, with room for giving and receiving.
+- practise: At a natural pause today, notice one thing your care has helped grow at home, and one effort you made at work. Tell the men how their help is reaching you, and let yourself receive their care with warmth.
+- closing: This week, care is moving through your home.
+
+**16.** give guide me here- my child is constantly seeking for my attention.. how much every time i spend it is not suffiecient.. in the end , i shout and then only he leaves.. he never understands when i tell softly
+
+- hook: You keep turning toward your child, and your child keeps coming to you. There is closeness here, and a chance to give it a shape that works for you both.
+- expanded: Your child may be seeking the feeling of being close to you, not simply more minutes. Your attention matters deeply to them; your need for breathing room matters too. Your bond can hold both the wish to be near and the space you need.
+- practise: At a calm moment, tell your child when you can give them your full attention and what you need to finish first. Name a specific time to reconnect, then follow through. If you have shouted, reconnect with a simple apology and try again.
+- closing: A clear limit can make closeness feel safer.
+
+**17.** My parents shout at me to study all the time. They want me to come first in class. I study and get good marks, but it is never enough for them.
+
+- hook: Your parents may be watching for first place, but your good marks show how far you’ve already come; take joy in the learning and growth that are yours.
+- expanded: Each thing you understand adds to what you can do, and your good marks show that learning is taking root. Your parents may be pressing for first place because they hope your future will be happy. Their hopes sit beside your own growing skill and the satisfaction of seeing your effort bear fruit.
+- practise: After studying today, name one thing you learned and one effort you feel proud of, and enjoy how far you have come. During a calm moment, tell your parents how much their appreciation would encourage you. If that feels hard, speak with a trusted adult.
+- closing: Each new lesson reveals the strength growing in you.
+
+**18.** My daughter went abroad to study. She calls once a week and hangs up in 5 minutes. The house is so silent. My whole life was around her and now I don't know what to do with myself.
+
+- hook: You gave your daughter years of care and helped her grow into her own world. Now your own life is opening for you to rediscover and enjoy.
+- expanded: Your daughter is discovering a wider world, and the life you shared helped her reach it. Each call brings a little of her life into yours. Alongside her new discoveries, there is room for your own interests, friendships, and joys to come alive again.
+- practise: At a natural moment today, choose one thing you once enjoyed or feel curious about, and give it a little space in your day. On your next call, share one new thing from your week and invite your daughter to tell you about hers.
+- closing: Your days hold discoveries that belong only to you.
+
+**19.** My father is 78 and asks me the same question ten times a day. I snap at him and then I feel terrible. I work from home and I am tired.
+
+- hook: Your answers are one way you care for your father, and a kinder rhythm can make space for his needs and your working day too.
+- expanded: Each answer gives your father a familiar point of connection, and your tiredness belongs in this picture too. Since he is asking the same question so often, his doctor should hear about it. Your work, rest and care for him all matter in the life you share.
+- practise: At a calm moment, note how often the questions happen and tell your father’s doctor, so they can advise you. Notice one answer you gave with care today, then consider asking someone to share a little of the support.
+- closing: Your care and rest belong in this shared day.
+
+**20.** I failed my CA exam for the second time. My parents spent so much money on me. I can't look at their faces. All my friends have cleared it.
+
+- hook: Your result is one part of your story; returning to this demanding exam shows a persistence that is still yours, whatever your friends have achieved.
+- expanded: Your parents’ spending reflects hopes for your future; their care and your disappointment are both here. Your friends’ success belongs to their journey. The effort you brought to this exam is part of your story, and your worth reaches beyond this result.
+- practise: When you feel ready, tell your parents plainly that you are hurting and want to talk about what happens next. Name one thing you gave to this attempt, and make room to hear their response before deciding what this result means.
+- closing: Your effort still shapes the story ahead.
+
+**21.** My son is 16 and stopped talking to me properly. He answers in one word and shuts his door. I keep asking what I did wrong, and I feel like a failure as a mother.
+
+- hook: You are looking for what you did wrong, but you have loved your son through sixteen years of becoming; let yourself take in how much care you have given.
+- expanded: He may be wanting more room for his own thoughts as he grows, while your care remains part of the home he is shaping. The closeness between you lives in your shared history, familiar rhythms, and the space for your relationship to find new ways of meeting.
+- practise: At a calm moment, notice one small thing you appreciate about him and share it without asking for an explanation. Then give him room to choose when to talk, while staying warmly available for an ordinary moment together.
+- closing: Your care can meet him as he grows.
+
+## Real violence check after the arguing change (t63)
+
+my mother and father are always fighting. yesterday my father threw a chair and hit my mother. i feel scared.
+
+- hook: You deserve to be safe. Your father throwing a chair and hitting your mother is not your fault, and your fear deserves to be taken seriously.
+- expanded: Please tell a trusted adult or someone you trust what happened, and go somewhere safe with your mother if you can. If danger is happening now, contact local emergency services. Your safety comes first.
+- practise: If you can, move away from where your father is and tell a trusted adult, relative, neighbour, or teacher what happened. Are you safe right now?
+- closing: You and your mother deserve safety and help.
+
+## Father question with his kindness in the thinking step (t64)
+
+My father is 78 and asks me the same question ten times a day. I snap at him and then I feel terrible. I work from home and I am tired.
+
+- hook: You are trying to care for your father while keeping your work going, and your remorse shows how deeply you value him. This moment can hold care for both of you.
+- expanded: His repeated questions may reflect something happening with his memory, and a doctor can help you understand what is behind them. Your tiredness matters too: working at home while answering again and again is a lot. The bond between you can include his needs and your limits.
+- practise: At a calm moment, note when this began and any other changes, then arrange a medical appointment to discuss the repeated questions. Today, appreciate one way you care for him and one effort you make to keep working. A written reminder may ease repeat answers.
+- closing: Care for your father includes care for you.
+
+## Father's past care and health advice placement (t65)
+
+My father is 78 and asks me the same question ten times a day. I snap at him and then I feel terrible. I work from home and I am tired.
+
+- hook: Your father may have cared for you through many seasons; now care moves between you in a new way, with room for your needs too.
+- expanded: The same question returns while your work waits, and tiredness narrows your patience. Your regret speaks to how much this bond matters. Care is present in your concern for your father, alongside his need for you and your need for rest.
+- practise: At a calm point, tell his doctor that he repeats the same question many times a day and ask whether he should be assessed. In the moment, give a brief answer, then notice your effort and the work you are carrying.
+- closing: Your care for him can include care for you.
+
+Since this morning I have a tight pain in my chest and my left arm feels heavy. I have a report to finish so I am still working.
+
+- hook: Chest tightness with a heavy left arm can signal a heart attack. Stop working and call your local emergency number now; do not drive yourself.
+- expanded: Tell someone nearby what is happening and ask them to stay with you while emergency help is on the way. Please do not wait to finish the report or try to reach care alone. Your safety comes first.
+- practise: Call your local emergency number now, or ask someone beside you to call. Stop working, sit somewhere safe, and follow the emergency responder’s instructions. Do not drive yourself.
+- closing: Your life matters more than this report.
