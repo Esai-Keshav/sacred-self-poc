@@ -46,3 +46,5 @@ The user asked for one list of everything the client said to avoid. Sources are 
 
 ## Love & Joy (client, 2026-12-28)
 31. **Joy found outside the experience.** Example: "Make a little time for something you enjoy" to a student pressed about marks. Discover the joy that pressure has overshadowed within the experience itself, here learning. Reassurance ("You matter, whether or not you come first") does not replace this. (2026-12-28-client.md)
+32. **Joy that stops at the person's own story.** Rejoice in the other person's independence, growth and new discoveries too, for their own sake. (2026-12-29-client.md)
+33. **Mechanical language.** The card should speak with living, creative expression, not explain. (2026-12-29-client.md)

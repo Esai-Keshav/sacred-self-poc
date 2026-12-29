@@ -76,10 +76,10 @@ class LoveJoyCard(BaseModel):
 
     # The card the person sees.
     hook: str = Field(
-        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'deeper'. When another person judges them, answer that judgement as the hook line in section 4 says."
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'deeper'."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'hidden'. In danger, end with 'Your safety comes first.'"
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'hidden'"
     )
     practise: str = Field(
         description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. Do not ask the person a question unless their safety is unclear."

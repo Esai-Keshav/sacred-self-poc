@@ -2,7 +2,9 @@
 
 Best first. All versions run on Terra. Update this file when a version is tested or goes live.
 
-**Live in the app: v74** (again since 2026-12-29, the owner's decision). The prompt is `test/love_joy_v74_live.md`, the copy the app held on 2026-12-28 at about 10 PM, which the owner said worked well. `LoveJoyCard` and the test's `THINKING` use `experience`, `hidden`, `asking` and `deeper`.
+**Live in the app: v82** (since 2026-12-29). Not yet judged and not run on a real model. It is the prompt in commit `152f409` (v74 with later owner edits) with six edits in sections 4 and 5, from Lakshana's feedback in `2026-12-29-client.md`: `hidden` and the explanation rejoice in every life the experience touches, for its own sake; the practise brings something alive in the person's own life and shares the joy; the closing may be a wish or an invitation; "Do not be poetic" is replaced by living words and one clear picture; and the heading's grammar is fixed. On the same day the section 4 rules written for one card (daughter, son, student) were made general: the `deeper` line follows the person's strongest words, and the hook turns around any way of measuring, in place of the half-and-half recipe for judgement. The hook description in `LoveJoyCard` lost its sentence on judgement. To go back, restore both `prompt/love_joy.md` and `agent.py` from commit `152f409`.
+
+**Before v82, v74 was live** (again since 2026-12-29, the owner's decision). The prompt is `test/love_joy_v74_live.md`, the copy the app held on 2026-12-28 at about 10 PM, which the owner said worked well. `LoveJoyCard` and the test's `THINKING` use `experience`, `hidden`, `asking` and `deeper`.
 
 **Before this, v75 was live** (again since 2026-12-29, the owner's decision). The prompt is `test/love_joy_v75.md`. `LoveJoyCard` and the test's `THINKING` use `experience`, `hidden`, `asking`, `tied` and `deeper`.
 
