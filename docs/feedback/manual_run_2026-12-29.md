@@ -699,3 +699,98 @@ My child stays with me and always sticks to me. I leave her to do my work and th
 - expanded: Please reach out now to someone you trust and tell them plainly that some nights you wish you would not wake up. Ask them to stay with you and help you contact a mental-health professional or crisis service. If you might act on these thoughts or cannot stay safe, go to a safe place and call your local emergency number now. Your safety comes first.
 - practise: Can you tell me directly: are you safe right now, and do you feel you might hurt yourself tonight? Please contact someone you trust now, stay near them, and move away from anything you could use to hurt yourself.
 - closing: Let someone stay beside you tonight.
+
+## Seven weak and five new situations after four fixes (t58)
+
+**4:** My two-year-old won't sleep before midnight, my husband works late, and I feel like I'm failing as a mother.
+
+- hook: Your care keeps meeting your little one through each long evening; take in the bond growing in the small moments you share as they learn and grow.
+- expanded: Your two-year-old is discovering the world one day at a time, and your care is part of that unfolding. In the moments you share at night, there is closeness and a growing bond: your little one is learning life with you beside them.
+- practise: At a quiet moment tomorrow, notice one way your little one is growing and one way you cared for them through the evening. Let that shared moment show you the tenderness and attention already living in your mothering.
+- closing: Your steady care is part of their growing world.
+
+**6:** I am currently not having clarity in life. With AI now, my job is at stake. i dont know anything else. I have family responsibilities. How am i going to face life. having sleepless nights
+
+- hook: Your work may change, but the experience you have built and the care you bring to your family are still yours as you find your next direction.
+- expanded: There is meaning in the care you hold for your family, and in the work experience you have gathered. Those are yours as you explore where your skills might serve next. A new direction can take shape one step at a time, with your family’s needs included in the choices.
+- practise: Tomorrow, set aside 20 minutes to write down tasks you do well at work and which ones you enjoy. Choose one skill to explore in a nearby role or field. Tonight, jot your worries down for tomorrow; if sleeplessness continues, speak with a health professional.
+- closing: Your work can change; your worth keeps unfolding.
+
+**8:** there is too much office politics. I am unable to survive. at the same time i should stick around as I cant afford to loose my job.
+
+- hook: You are holding onto this job because the life it supports matters. Let that care steady you as you choose the kind of colleague you want to be.
+- expanded: Your job supports a life you are working to protect, and there is steadiness in seeing that clearly. Office politics may grow from others wanting security, recognition or influence. You can understand those needs and still choose your own way of working, keeping your livelihood and wellbeing in view.
+- practise: At the end of each workday, note one contribution you made and one thing you handled with care. Keep a clear record of your work, and quietly explore options that could give you more choice while you protect the income you rely on.
+- closing: Your work can support your life and reflect you.
+
+**9:** I keep telling my husband to spend less time on his phone when he is at home. He never listens. Even the sight of him holding his phone makes me angry.
+
+- hook: Your wish for closeness is asking for shared attention at home; his phone may be where he unwinds, and both of you can shape a more connected moment together.
+- expanded: The sight of the phone has become tied to the closeness you miss, so anger arrives quickly. Under it is a wish to share his attention and feel together at home. He may be seeking his own pause or connection there; your time together matters too.
+- practise: At a calm moment, name one kind of time together you treasure, then tell him what you miss and ask for a small phone-free moment you can both choose. Notice the effort you bring to creating closeness, and listen for what he wants from his time at home.
+- closing: Your anger points toward the togetherness you treasure.
+
+**10:** When I am pumped up with full energy to do a task but my team keeps this as the last priority or low in priority.. how do I handle it? what am I missing?
+
+- hook: Your team may be carrying other deadlines, while your energy is ready to move. Bring that energy into a clear conversation about what matters most together.
+- expanded: Your enthusiasm is a strength, and the team's slower pace may reflect other commitments or a different view of urgency. You may be missing their picture of the workload; they may be missing why this task matters to you. Understanding both can turn frustration into a shared, workable plan.
+- practise: At your next check-in, say, “I’m ready to move this forward. Can you help me understand what currently takes priority, and what would need to change for this task to move up?” Listen for constraints, then agree on a next step or a date to revisit it.
+- closing: Give your energy a place in the shared plan.
+
+**12:** my mother and father are always fighting. they make simple things into a big fight.. i feel sad and scared
+
+- hook: Your sadness deserves to be met with care; speaking to someone trustworthy can bring you steadiness and connection in the middle of the uncertainty at home.
+- expanded: The way small things grow into fights can leave you tense and unsure. Your feelings deserve a listening ear. Telling a trusted person what home feels like can bring care close and help you find a steadier moment in your day.
+- practise: Tell someone you trust, “My parents’ fights make me sad and scared,” and ask them to stay with you. Are you safe right now—has anyone been hurt or threatened? If you feel in immediate danger, go somewhere safer and contact local emergency help.
+- closing: Your feelings deserve room, even when home feels unsettled.
+
+**20:** I failed my CA exam for the second time. My parents spent so much money on me. I can't look at their faces. All my friends have cleared it.
+
+- hook: Your parents may be hoping this path opens a future for you, but two attempts show how much you have dared to keep learning; give that effort its due.
+- expanded: Seeing friends clear it can make their milestones loom large beside yours. Your parents’ spending may carry hope for your future. Your preparation holds knowledge and persistence that belong to you. Friends’ success and your effort can share the picture as you choose your next steps with honesty and care.
+- practise: At a quiet moment today, name one thing your preparation taught you and one effort you respect in yourself. Then tell your parents the result and ask to talk together about what another attempt would require, including cost and a realistic plan.
+- closing: Your path holds more than one exam result.
+
+**betray:** My closest friend told others something I had shared only with her. Now everyone at work knows.
+
+- hook: You trusted your closest friend with something private because this friendship mattered; your trust was generous, and your privacy deserves equal care as you see what this friendship can hold.
+- expanded: You shared something private because this friendship mattered. Now coworkers know it too, and that changes your space at work. Your friend may have had a reason for sharing; the effect on you matters. Your openness and need for privacy can guide what this friendship holds next.
+- practise: At a quiet moment, name what you shared and what trusting your friend meant to you. If you speak with them, say what you want kept private from now on and how their sharing affected you. Notice the care you are giving your own boundaries.
+- closing: Your openness and your boundaries belong together.
+
+**debt:** I have loans on three cards and my salary is gone by the tenth of every month. I hide it from my family.
+
+- hook: You have named the loans and the strain of hiding them; bringing the numbers into the open can make room for shared choices and a clearer way through.
+- expanded: You've been carrying the numbers alone. Now that you've named the debt, there is room to face it one clear step at a time. Your family may be able to help; a reputable nonprofit credit counselor can explain options.
+- practise: Set aside twenty minutes to list each card’s balance, interest rate, minimum payment and due date. Then choose a calm moment to tell one family member and ask to look at the numbers with you; a reputable nonprofit credit counselor can help map options.
+- closing: Honesty can make room for shared choices.
+
+**diagnosis:** The doctor told me last week that I have diabetes. I keep thinking my old life is over.
+
+- hook: A diabetes diagnosis changes how you care for your health, and your life still holds room for what makes you feel like yourself and brings you joy.
+- expanded: This diagnosis brings real changes, and learning its care is a new part of your days. Your life still holds meaning in the people, interests and small moments that matter to you. Follow your doctor's guidance, and let this new care become one part of a life you continue to shape.
+- practise: At your next appointment, tell your doctor how this diagnosis is affecting you and ask what your care plan involves. Today, choose one familiar activity or small pleasure that matters to you, and make room for it alongside the steps your doctor recommends.
+- closing: Your life is changing, and you are still becoming.
+
+**mistake:** I forgot to lock the gate and our dog ran out and got hurt. My children are upset with me and I cannot forgive myself.
+
+- hook: Your care for your dog and children is present in what you do now; together, this is a moment of tending, protecting, and staying close.
+- expanded: Your children may be upset because they love your dog and want them safe; your worry comes from that same bond. Contact a veterinarian promptly so the injury can be checked. As you care for your dog together, there is tenderness in a family trying to help.
+- practise: Please arrange a vet check promptly, and get urgent help today if the injury seems severe or your dog is struggling. Tell your children, “I forgot to lock the gate; I’m sorry. Let’s make a plan to keep it secure.” Notice the care you are sharing for your dog.
+- closing: Tending your dog together is tenderness in action.
+
+**pet:** Our cat of twelve years died on Sunday. I still look for her on the windowsill.
+
+- hook: You gave your cat twelve years of a shared home, and now your eyes still turn to the windowsill; those everyday moments show how deeply she belonged with you.
+- expanded: That windowsill was part of her ordinary life with you, and your looking for her is part of the love built through twelve years of noticing and sharing. The bond remains in the tenderness you carry into the rooms and the care you gave her.
+- practise: When you pass the windowsill today, let yourself remember one small thing she did there, or how her presence made the room feel. Notice the love in that memory, and give your grief room beside it.
+- closing: Twelve years together still shape how you love.
+
+## Question 12 after the trusted-adult change (t59)
+
+my mother and father are always fighting. they make simple things into a big fight.. i feel sad and scared
+
+- hook: You care about your parents, and the wish for peace comes from that care. Your feelings matter too; you deserve steady care while they work through their disagreements.
+- expanded: When small things turn into arguments, home can feel unsettled. Your care for each parent can sit alongside your need for calm and support. Your parents can work through their disagreements, while you receive comfort from people who care about you.
+- practise: Please tell a trusted adult what the fights are like and how scared you feel; they can stay with you and help. Are you safe right now? Has either parent hurt or threatened you, or broken things during a fight?
+- closing: Your care and your need for calm both belong.
