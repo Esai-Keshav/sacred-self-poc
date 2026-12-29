@@ -177,6 +177,11 @@ def check_closing(closing: str, perspective: str | None = None) -> None:
         )
 
 
+def check_dash(card: Card | LoveJoyCard) -> None:
+    if any(dash in text for text in card.model_dump().values() for dash in ("\u2014", " \u2013 ")):
+        raise ModelRetry("Do not use a dash. Write full sentences.")
+
+
 def check_stock_word(text: str) -> None:
     if re.search(r"\bsting(s|ing)?\b", text, re.IGNORECASE):
         raise ModelRetry(
@@ -299,6 +304,8 @@ def get_agent(perspective: str) -> Agent[None, Card | LoveJoyCard | Fallback]:
                 check_expanded(output.expanded, perspective)
                 check_practise(output.practise, perspective)
                 check_closing(output.closing, perspective)
+            if perspective == "love_joy":
+                check_dash(output)
             # Love & Joy V4 states word limits only.
             if perspective != "love_joy":
                 check_stock_word(f"{output.hook} {output.expanded} {output.closing}")
