@@ -22,6 +22,7 @@ def build_card_row(
     return {
         "thought": thought,
         "perspective": perspective,
+        "version": config.CARD_VERSION,
         "model": model,
         "hook": card["hook"],
         "expanded": card["expanded"],
@@ -73,6 +74,7 @@ def list_cards() -> list[dict]:
         client()
         .table("cards")
         .select("*")
+        .eq("version", config.CARD_VERSION)
         .order("id", desc=True)
         .limit(config.HISTORY_LIMIT)
         .execute()

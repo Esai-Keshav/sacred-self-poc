@@ -73,8 +73,11 @@ SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
 # SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
 
+# Saved with every card; history lists only this version.
+CARD_VERSION = "v6"
+
 LOCAL_DB = (
-    True  # True: show the live card only; nothing is saved to or read from Supabase
+    False  # True: show the live card only; nothing is saved to or read from Supabase
 )
 
 # True: a second call rewrites each Love & Joy draft the way the client corrects them
@@ -131,7 +134,7 @@ DISPLAY_TZ = timezone(timedelta(hours=5, minutes=30))
 DISPLAY_TZ_LABEL = "IST"
 
 # --- UI text ---
-APP_TITLE = "Sacred Self"
+APP_TITLE = f"Sacred Self - {CARD_VERSION}"
 INPUT_PLACEHOLDER = (
     "My child keeps making the same mistakes despite repeated corrections."
 )

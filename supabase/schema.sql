@@ -3,6 +3,7 @@ create table cards (
   created_at timestamptz not null default now(),
   thought text not null,
   perspective text not null default 'willingness',
+  version text,
   model text not null,
   hook text not null,
   expanded text not null,

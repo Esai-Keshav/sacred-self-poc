@@ -111,7 +111,7 @@ def test_love_joy_limits_are_hard(check, limit):
 
 
 # The hidden thinking fields, which every Love & Joy card must fill.
-THINKING = dict.fromkeys(("experience", "hidden", "asking", "deeper"), "word")
+THINKING = dict.fromkeys(("experience", "beauty", "joy"), "word")
 
 
 def _run_love_joy(ending):

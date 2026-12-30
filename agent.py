@@ -70,16 +70,15 @@ class LoveJoyCard(BaseModel):
     # The writing rules live in sections 4 to 6 of the prompt. Here: field order, word limits and safety only.
     # Written first; the card is built from them. exclude=True keeps them out of model_dump() and model_dump_json().
     experience: str = Field(exclude=True, description=THINK_FIRST.format("experience"))
-    hidden: str = Field(exclude=True, description=THINK_FIRST.format("hidden"))
-    asking: str = Field(exclude=True, description=THINK_FIRST.format("asking"))
-    deeper: str = Field(exclude=True, description=THINK_FIRST.format("deeper"))
+    beauty: str = Field(exclude=True, description=THINK_FIRST.format("beauty"))
+    joy: str = Field(exclude=True, description=THINK_FIRST.format("joy"))
 
     # The card the person sees.
     hook: str = Field(
-        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'deeper'."
+        description=f"{config.hook_words('love_joy')[0]}-{config.hook_words('love_joy')[1]} words. From 'beauty'."
     )
     expanded: str = Field(
-        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'deeper' and 'hidden'."
+        description=f"{config.EXPANDED_MIN_WORDS}-{config.EXPANDED_MAX_WORDS} words. From 'beauty' and 'joy'."
     )
     practise: str = Field(
         description=f"{config.practise_words('love_joy')[0]}-{config.practise_words('love_joy')[1]} words. Do not ask the person a question unless their safety is unclear."
