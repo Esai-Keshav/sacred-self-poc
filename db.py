@@ -74,6 +74,7 @@ def list_cards() -> list[dict]:
         client()
         .table("cards")
         .select("*")
+        .eq("version", config.CARD_VERSION)
         .order("id", desc=True)
         .limit(config.HISTORY_LIMIT)
         .execute()

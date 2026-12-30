@@ -300,3 +300,12 @@ def test_saved_card_has_the_version():
     card = dict.fromkeys(("hook", "expanded", "practise", "closing"), "x")
     row = agent.db.build_card_row("I am tired", card, "test", 1, 1, 0.0, "love_joy")
     assert row["version"] == config.CARD_VERSION == "v5"
+
+
+def test_history_lists_only_this_version(monkeypatch):
+    query = MagicMock()
+    for step in ("table", "select", "eq", "order", "limit"):
+        getattr(query, step).return_value = query
+    monkeypatch.setattr(agent.db, "client", lambda: query)
+    agent.db.list_cards()
+    query.eq.assert_called_once_with("version", "v5")
