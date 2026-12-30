@@ -22,6 +22,7 @@ def build_card_row(
     return {
         "thought": thought,
         "perspective": perspective,
+        "version": config.CARD_VERSION,
         "model": model,
         "hook": card["hook"],
         "expanded": card["expanded"],

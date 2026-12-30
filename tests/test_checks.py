@@ -153,8 +153,6 @@ def test_willingness_limits_keep_slack():
 def _love_joy_cards():
     text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8")
     fields = (*THINKING, "hook", "expanded", "practise", "closing")
-    # Only the client's numbered cards, whether or not their lines are wrapped.
-    text = re.sub(r"\n +", " ", re.sub(r"^- +", "- ", text[text.index("\n## 1. "):], flags=re.M))
     pattern = r"\n".join(rf"- {name}: (.*)" for name in fields)
     return [dict(zip(fields, found)) for found in re.findall(pattern, text)]
 
@@ -296,3 +294,9 @@ def test_the_draft_is_shown_when_not_corrected(monkeypatch, change, calls_expect
 def test_corrected_card_with_a_stub_practise_is_rejected():
     with pytest.raises(ModelRetry):
         agent.check_corrected(agent.CorrectedCard(missed="m", meaning="m", **{**NEW, "practise": "Play together."}))
+
+
+def test_saved_card_has_the_version():
+    card = dict.fromkeys(("hook", "expanded", "practise", "closing"), "x")
+    row = agent.db.build_card_row("I am tired", card, "test", 1, 1, 0.0, "love_joy")
+    assert row["version"] == config.CARD_VERSION == "v5"

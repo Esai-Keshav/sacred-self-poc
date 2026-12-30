@@ -3,6 +3,7 @@ create table cards (
   created_at timestamptz not null default now(),
   thought text not null,
   perspective text not null default 'willingness',
+  version text,
   model text not null,
   hook text not null,
   expanded text not null,
@@ -43,3 +44,6 @@ create policy "anyone can add feedback" on feedback
 
 -- Existing database: run this once before deploying the second perspective.
 -- alter table cards add column perspective text not null default 'willingness';
+
+-- Existing database: run this once before saving cards with a version. Older cards keep an empty version.
+-- alter table cards add column version text;

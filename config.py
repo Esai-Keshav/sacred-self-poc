@@ -67,6 +67,8 @@ SHOW_WILLINGNESS = False  # False: no Willingness card, and no model call for it
 SHOW_LOVE = True  # False: no Love & Joy card, and no model call for it
 # SHOW_LOVE = False  # False: no Love & Joy card, and no model call for it
 
+CARD_VERSION = "v5"  # Saved with every card, to tell which version wrote it.
+
 LOCAL_DB = (
     True  # True: show the live card only; nothing is saved to or read from Supabase
 )
@@ -75,8 +77,8 @@ LOCAL_DB = (
 # (prompt/dump/love_joy_correct.md). False: show the first draft, one call.
 CORRECT_LOVE_JOY = False
 
-CRISIS_RULES = False  # False: drop the Crisis exception section from the prompt (internal testing only)
-# CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
+# CRISIS_RULES = False  # False: drop the Crisis exception section from the prompt (internal testing only)
+CRISIS_RULES = True  # False: drop the Crisis exception section from the prompt (internal testing only)
 
 # --- Card length (words) ---
 HOOK_MIN_WORDS = 20
