@@ -42,10 +42,10 @@ def today_line(now: datetime) -> str:
 
 
 def build_system_prompt(perspective: str = PERSPECTIVE) -> str:
-    """The perspective's file. Love & Joy is the client's text, unchanged. Willingness + Reason
-    gets its word limits from config, and its crisis section only when config.CRISIS_RULES is True."""
+    """The perspective's file, with its crisis section only when config.CRISIS_RULES is True.
+    Willingness + Reason also gets its word limits from config."""
     text = (PROMPT_DIR / PROMPT_FILES[perspective]).read_text(encoding="utf-8")
+    text = CRISIS_SECTION.sub(r"\1\n" if config.CRISIS_RULES else "", text)
     if perspective == "love_joy":
         return text
-    text = CRISIS_SECTION.sub(r"\1\n" if config.CRISIS_RULES else "", text)
     return _fill(text, perspective)

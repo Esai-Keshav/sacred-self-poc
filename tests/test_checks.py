@@ -87,9 +87,14 @@ def test_a_saved_reason_card_still_renders(monkeypatch):
     assert shown == ["Reason"]
 
 
-def test_love_joy_prompt_is_the_client_file():
-    text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8").strip()
-    assert build_system_prompt("love_joy").strip() == text
+@pytest.mark.parametrize("crisis", [True, False])
+def test_love_joy_safety_section_follows_the_setting(monkeypatch, crisis):
+    monkeypatch.setattr(config, "CRISIS_RULES", crisis)
+    prompt = build_system_prompt("love_joy")
+    assert ("# 6. Safety" in prompt) == crisis
+    assert ("Your safety comes first." in prompt) == crisis
+    assert "<!--" not in prompt
+    assert "# 5. Voice" in prompt and "# 7. Output" in prompt and "# 8. Examples" in prompt
 
 
 def test_love_joy_has_no_willingness_voice():
@@ -148,12 +153,14 @@ def test_willingness_limits_keep_slack():
 def _love_joy_cards():
     text = (PROMPT_DIR / "love_joy.md").read_text(encoding="utf-8")
     fields = (*THINKING, "hook", "expanded", "practise", "closing")
+    # Only the client's numbered cards, whether or not their lines are wrapped.
+    text = re.sub(r"\n +", " ", re.sub(r"^- +", "- ", text[text.index("\n## 1. "):], flags=re.M))
     pattern = r"\n".join(rf"- {name}: (.*)" for name in fields)
     return [dict(zip(fields, found)) for found in re.findall(pattern, text)]
 
 
 def test_love_joy_cards_are_found():
-    assert len(_love_joy_cards()) == 15
+    assert len(_love_joy_cards()) == 17
 
 
 @pytest.mark.parametrize("example", _love_joy_cards(), ids=lambda e: e["closing"][:30])

@@ -61,7 +61,9 @@ class Card(BaseModel):
 #         description=f"Under {config.closing_words('love_joy')[1] + 1} words. The Finishing Line: one memorable sentence, a truth about love that grows from the discovery."
 #     )
 # Needs: from pydantic import BaseModel, Field, field_validator
-THINK_FIRST = "Always write this in full, because the card is built from it. As '{}' in section 4. In danger, as section 6 defines it, write only 'Safety first'."
+THINK_FIRST = "Always write this in full, because the card is built from it. As '{}' in section 4."
+if config.CRISIS_RULES:
+    THINK_FIRST += " In danger, as section 6 defines it, write only 'Safety first'."
 
 
 class LoveJoyCard(BaseModel):
